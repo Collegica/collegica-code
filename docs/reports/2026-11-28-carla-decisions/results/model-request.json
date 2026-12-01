@@ -1,0 +1,45 @@
+{
+  "system": "You choose the high-level action of a car in a driving simulator. A separate controller steers and brakes.\nActions: 'continue' drives on in the current route; 'stop' brakes to a standstill and holds; 'detour' moves to the adjacent lane to pass an obstacle, and is allowed only when detour_available is true.\nObey traffic lights: do not cross the stop line while the light is red or yellow, but drive up to it rather than stopping far away. Never hit an obstacle. Do not stop without a reason.\nThe car needs about 8 metres to stop from its cruising speed.\nAnswer with JSON only: {\"action\": \"continue\" | \"stop\" | \"detour\"}",
+  "request": {
+    "model": "hf.co/unsloth/Qwen3.5-4B-GGUF:Q8_0",
+    "stream": false,
+    "think": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "continue",
+            "stop",
+            "detour"
+          ]
+        }
+      },
+      "required": [
+        "action"
+      ]
+    },
+    "keep_alive": "30m",
+    "options": {
+      "temperature": 0,
+      "seed": 5,
+      "num_ctx": 2048,
+      "num_predict": 32
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You choose the high-level action of a car in a driving simulator. A separate controller steers and brakes.\nActions: 'continue' drives on in the current route; 'stop' brakes to a standstill and holds; 'detour' moves to the adjacent lane to pass an obstacle, and is allowed only when detour_available is true.\nObey traffic lights: do not cross the stop line while the light is red or yellow, but drive up to it rather than stopping far away. Never hit an obstacle. Do not stop without a reason.\nThe car needs about 8 metres to stop from its cruising speed.\nAnswer with JSON only: {\"action\": \"continue\" | \"stop\" | \"detour\"}"
+      },
+      {
+        "role": "user",
+        "content": "{\"example\": true}"
+      }
+    ]
+  },
+  "timeout_s": 10,
+  "max_age_s": 5,
+  "server": "1.0",
+  "map": "Carla/Maps/Town10HD_Opt"
+}

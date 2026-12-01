@@ -1,0 +1,14 @@
+after pause: 11.9 GiB available
+port 2000 open at 172.16.24.2 after 12s
+ready after 12s server=1.0 client=1.0
+map Carla/Maps/Town10HD_Opt spawn_points 155
+100 synchronous ticks in 0.6s
+{"shot": "rule-red-1-t20", "position_error_m": 0.0, "vehicles": 1, "logged_obs": {"speed_kmh": 0.0, "traffic_light": {"state": "red", "stop_line_m": 5.9}, "obstacle_ahead_m": null, "detour_available": false, "route_remaining_m": 72}, "action": "stop"}
+{"shot": "model-red-1-t20", "position_error_m": 0.01, "vehicles": 1, "logged_obs": {"speed_kmh": 0.0, "traffic_light": {"state": "red", "stop_line_m": 42.5}, "obstacle_ahead_m": null, "detour_available": false, "route_remaining_m": 108}, "action": "stop"}
+{"shot": "rule-blocked-1-t6", "position_error_m": 20.76, "vehicles": 2, "logged_obs": {"speed_kmh": 18.7, "traffic_light": {"state": "none", "stop_line_m": -1}, "obstacle_ahead_m": null, "detour_available": false, "route_remaining_m": 92}, "action": "continue"}
+{"shot": "model-blocked-1-t6", "position_error_m": 20.61, "vehicles": 2, "logged_obs": {"speed_kmh": 18.8, "traffic_light": {"state": "none", "stop_line_m": -1}, "obstacle_ahead_m": 15.7, "detour_available": true, "route_remaining_m": 84}, "action": "continue"}
+{"shot": "model-blocked-1-t20", "position_error_m": 7.45, "vehicles": 2, "logged_obs": {"speed_kmh": 0.0, "traffic_light": {"state": "none", "stop_line_m": -1}, "obstacle_ahead_m": 2.6, "detour_available": true, "route_remaining_m": 72}, "action": "stop"}
+{"shot": "rule-blocked-no-detour-1-t30", "position_error_m": 11.96, "vehicles": 3, "logged_obs": {"speed_kmh": 0.0, "traffic_light": {"state": "none", "stop_line_m": -1}, "obstacle_ahead_m": 7.1, "detour_available": false, "route_remaining_m": 82}, "action": "stop"}
+{"shot": "model-blocked-no-detour-1-t30", "position_error_m": 6.7, "vehicles": 3, "logged_obs": {"speed_kmh": 0.0, "traffic_light": {"state": "none", "stop_line_m": -1}, "obstacle_ahead_m": 1.8, "detour_available": false, "route_remaining_m": 76}, "action": "stop"}
+shots exit: 0
+--- cleanup
