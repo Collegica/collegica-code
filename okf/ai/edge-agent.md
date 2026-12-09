@@ -503,8 +503,9 @@ Termux is plausible, with Hermes on the same phone pointed at
 experiment for the phone when it arrives, and it will meet the 64K rule
 on the way in.
 
-> **What this means for choosing**
+> **Version note, 8 December 2026.** [Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) describes automatic prompt-cache management. The measured request size and context behavior above remain specific to the Hermes and local-runtime setup used in this test.
 >
+> ## What this means for choosing
 >
 > - **For a phone app that acts — a form filled from speech, a note
 >   classified, a device controlled — start with FunctionGemma or the E2B

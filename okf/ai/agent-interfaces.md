@@ -401,6 +401,8 @@ subprocess: server `onedoor`, protocol version `2025-11-25`, `ask` returning
 the expected text. `server.streamable_http_app()` gives a Starlette app if you
 would rather mount it beside the REST door.
 
+**Version note, 8 December 2026.** [Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) adds a central manager for MCP connections, tools and reconnects. That UI manages MCP servers Hermes consumes. The MCP server shown here is the article’s separate adapter.
+
 ## Door four: AG-UI — the agent inside a front end
 
 [AG-UI](https://github.com/ag-ui-protocol/ag-ui) is CopilotKit's
