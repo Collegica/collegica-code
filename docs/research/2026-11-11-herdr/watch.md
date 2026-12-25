@@ -1,6 +1,8 @@
 # What to check each month
 
-Last checked 2026-11-11, against Herdr 0.9.5.
+Last checked 2026-12-25; 0.9.5 was still the newest stable release. Not read
+then: the issue tracker (including #5888) and the herdr-core and herdr-app
+repositories.
 
 | What | Where | What to look for |
 |---|---|---|

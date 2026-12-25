@@ -1,12 +1,14 @@
 # What to check each month
 
+Last read 25 December 2026. Not read then: Anthropic news.
+
 For the monthly check: read each address, compare against the guide's
 "Last checked" line, and list what moved. The guide's volatile facts are all
 in its section *The moving parts*.
 
 | What | Address | What would change the guide |
 |---|---|---|
-| Claude apps release notes | <https://support.claude.com/en/articles/12138966-release-notes> | A new model, a plan change, memory or projects changing |
+| Claude apps changelog | <https://claude.com/changelog> (the old release-notes address now leads here) | A new model, a plan change, memory or projects changing |
 | Claude Code changelog | <https://code.claude.com/docs/en/changelog> (Markdown: add `.md`) | New default model, permission-mode changes, `CLAUDE.md` or `AGENTS.md` handling |
 | Pricing | <https://claude.com/pricing> | Prices, plan names, what Free includes, the "Model training" row |
 | Default model and effort | <https://code.claude.com/docs/en/model-config.md>, section "`default` model setting" | Which model a new subscriber gets |

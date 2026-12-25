@@ -1,9 +1,12 @@
 # What to check each month
 
+Last read 25 December 2026, in a browser.
+
 For the monthly check: read each address, compare against the guide's
 "Last checked" line, and list what moved. The guide's volatile facts are all
-in its section *The moving parts*. Every learn.chatgpt.com page has a
-Markdown twin: add `.md` to the address. The full index is
+in its section *The moving parts*. Most learn.chatgpt.com pages have a
+Markdown twin: add `.md` to the address (the changelog's gave "not found" on
+25 December 2026; read the page itself). The full index is
 <https://learn.chatgpt.com/llms.txt>.
 
 | What | Address | What would change the guide |
@@ -20,7 +23,7 @@ Markdown twin: add `.md` to the address. The full index is
 | Prompting | <https://learn.chatgpt.com/docs/prompting.md> | The vendor's own advice the guide quotes |
 | Best practices | <https://learn.chatgpt.com/guides/best-practices> (rendered by script) | `AGENTS.md` and planning advice |
 | Non-interactive mode | <https://learn.chatgpt.com/docs/non-interactive-mode.md> | `codex exec` defaults (read-only sandbox) |
-| Data controls (Help Centre) | <https://help.openai.com/en/articles/7730893-data-controls-faq>; <https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance> | Training default and switch. **Blocked to scripts (HTTP 403) on 11 November 2026**: read in a browser |
+| Data controls (Help Centre) | <https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt>; <https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance> | Training default and switch. **Blocked to scripts (HTTP 403) on 11 November 2026**: read in a browser, as on 25 December 2026 |
 | Codex in the Help Centre | <https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex> | Model availability and limits per plan. Also blocked to scripts |
 
 The learn.chatgpt.com pages carry no "updated" date; compare the text. The
