@@ -1,0 +1,96 @@
+<!-- practice:start -->
+<div class="cg-practice" id="export-practice">
+  <style>
+    .cg-practice { border: 1px solid var(--cg-line, #E2E5EE); background: var(--cg-surface, #FBFAF7); padding: 1rem; margin: 1.25rem 0; max-width: 44rem; }
+    .cg-practice table { width: 100%; margin: .75rem 0; font-size: .95rem; }
+    .cg-practice th, .cg-practice td { text-align: left; padding: .3rem .5rem; vertical-align: top; }
+    .cg-practice td { white-space: pre-line; }
+    .cg-practice select { font: inherit; padding: .2rem .4rem; margin-left: .4rem; }
+    .cg-practice .cg-practice-buttons { display: flex; flex-wrap: wrap; gap: .6rem; margin: .5rem 0; }
+    .cg-practice pre { white-space: pre; overflow-x: auto; margin: .5rem 0; padding: .75rem; border: 1px solid var(--cg-line, #E2E5EE); }
+  </style>
+  <label for="practice-status">Show reports with status</label>
+  <select id="practice-status">
+    <option>All</option><option selected>Open</option><option>Closed</option><option>Draft</option>
+  </select>
+  <table>
+    <thead><tr><th scope="col">ID</th><th scope="col">Title</th><th scope="col">Status</th></tr></thead>
+    <tbody id="practice-rows"></tbody>
+  </table>
+  <div class="cg-practice-buttons">
+    <button type="button" class="cg-btn cg-btn-ghost" data-export="A">Export A</button>
+    <button type="button" class="cg-btn cg-btn-ghost" data-export="B">Export B</button>
+    <button type="button" class="cg-btn cg-btn-ghost" data-export="C">Export C</button>
+  </div>
+  <div id="practice-result" role="status" hidden>
+    <p><strong id="practice-name"></strong>. This is the text inside the file:</p>
+    <pre id="practice-file" tabindex="0"></pre>
+    <p><a id="practice-download">Download this file</a> to open it in a spreadsheet.</p>
+  </div>
+  <noscript><p>The practice table needs JavaScript. You can still follow the lesson from the results below it.</p></noscript>
+  <script>
+  (function () {
+    var reports = [
+      ["R-01", "Pump inspection", "Closed"],
+      ["R-02", "Costs, north office", "Open"],
+      ["R-03", "Fire drill", "Closed"],
+      ["R-04", "Roof survey", "Draft"],
+      ["R-05", "Supplier review", "Closed"],
+      ["R-06", "Parking plan", "Draft"],
+      ["R-07", "Site visit\nand follow-up", "Open"],
+      ["R-08", "Staff handbook", "Closed"],
+      ["R-09", "Boiler service", "Closed"],
+      ["R-10", "Energy audit", "Draft"],
+      ["R-11", "Water meter reading", "Open"],
+      ["R-12", "Lift repair", "Closed"]
+    ];
+    var header = ["ID", "Title", "Status"];
+    var byId = function (id) { return document.getElementById(id); };
+    var status = byId("practice-status");
+
+    function shown() {
+      return reports.filter(function (r) { return status.value === "All" || r[2] === status.value; });
+    }
+    function quoted(value) {
+      return /[",\n]/.test(value) ? '"' + value.replace(/"/g, '""') + '"' : value;
+    }
+    function toCsv(rows, cell) {
+      return [header].concat(rows).map(function (r) { return r.map(cell).join(","); }).join("\n") + "\n";
+    }
+    var exports = {
+      A: function () { return toCsv(reports, quoted); },
+      B: function () { return toCsv(shown(), String); },
+      C: function () { return toCsv(shown(), quoted); }
+    };
+    function draw() {
+      var body = byId("practice-rows");
+      body.textContent = "";
+      shown().forEach(function (r) {
+        var row = document.createElement("tr");
+        r.forEach(function (value) {
+          var cell = document.createElement("td");
+          cell.textContent = value;
+          row.appendChild(cell);
+        });
+        body.appendChild(row);
+      });
+      byId("practice-result").hidden = true;
+    }
+    status.addEventListener("change", draw);
+    document.querySelectorAll("#export-practice [data-export]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var name = button.getAttribute("data-export");
+        var csv = exports[name]();
+        byId("practice-name").textContent = "Export " + name;
+        byId("practice-file").textContent = csv;
+        var link = byId("practice-download");
+        link.href = "data:text/csv;charset=utf-8," + encodeURIComponent(csv);
+        link.download = "reports-" + name + ".csv";
+        byId("practice-result").hidden = false;
+      });
+    });
+    draw();
+  })();
+  </script>
+</div>
+<!-- practice:end -->

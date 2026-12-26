@@ -1,0 +1,6 @@
+{"run":"A","file":"turn1.step","span_mm":620.0,"root_moment_Nmm":22800.5,"root_I_mm4":4036.2,"bending_stress_MPa":28.25,"tip_deflection_mm":57.8,"tip_limit_mm":31.00000001}
+{"run":"A","file":"turn2.step","span_mm":1420.0,"root_moment_Nmm":48067.1,"root_I_mm4":67175.2,"bending_stress_MPa":9.47,"tip_deflection_mm":49.31,"tip_limit_mm":71.00000001}
+{"run":"B","file":"turn1.step","span_mm":620.0,"root_moment_Nmm":22800.5,"root_I_mm4":4441.4,"bending_stress_MPa":26.42,"tip_deflection_mm":52.53,"tip_limit_mm":31.00000001}
+{"run":"B","file":"turn2.step","span_mm":1420.0,"root_moment_Nmm":52220.4,"root_I_mm4":56579.8,"bending_stress_MPa":12.33,"tip_deflection_mm":49.54,"tip_limit_mm":71.00000001}
+{"run":"C","file":"turn1.step","span_mm":620.0,"root_moment_Nmm":22800.5,"root_I_mm4":3991.1,"bending_stress_MPa":28.69,"tip_deflection_mm":58.46,"tip_limit_mm":31.00000001}
+{"run":"C","file":"turn2.step","span_mm":1420.0,"root_moment_Nmm":49414.6,"root_I_mm4":65894.0,"bending_stress_MPa":10.03,"tip_deflection_mm":47.41,"tip_limit_mm":71.00000001}

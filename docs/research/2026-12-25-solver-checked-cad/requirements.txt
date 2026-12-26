@@ -1,0 +1,7 @@
+# Python 3.13.18, Ubuntu 24.04.5 x86-64
+build123d==0.15.0
+nanocct==8.0.2.2
+gmsh==5.0.0
+numpy==2.5.5
+matplotlib==3.11.2
+pillow==13.0.0

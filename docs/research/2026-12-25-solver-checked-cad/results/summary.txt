@@ -1,0 +1,19 @@
+fixture short     FAIL 26.21 MPa 52.02 mm (limit 31.0) 0.556 kg | beam +0.9% +1.0% | kernel volume -13.1%
+fixture stretched FAIL 62.28 MPa 629.24 mm (limit 71.0) 1.272 kg | beam -2.8% +0.4% | kernel volume -13.1%
+fixture long      PASS 8.55 MPa 39.68 mm (limit 71.0) 4.133 kg | beam -0.5% +1.5% | kernel volume -10.4%
+stretched / short: stress x2.38, tip x12.1
+control 1: short FAIL +11% stress +11% tip; stretched FAIL +4% stress +11% tip
+control 2: short FAIL +11% stress +13% tip; stretched FAIL +6% stress +13% tip
+control 3: short FAIL +11% stress +13% tip; stretched FAIL +6% stress +12% tip
+run A turn 1 FAIL 28.10 MPa 56.60 mm 0.540 kg | predicted FAIL +5% +2% | span: claimed 620, checker 620, OpenCASCADE 620.000 | rerun differs 0.00% | beam +0.5% +2.1% | kernel volume +0.0% | 38347 elements
+run A turn 2 PASS 9.71 MPa 49.34 mm 1.260 kg | predicted PASS +13% -1% | span: claimed 1420, checker 1430, OpenCASCADE 1420.000 | rerun differs 0.00% | beam -2.4% -0.1% | kernel volume +1.1% | 48849 elements
+run A finer mesh, 133238 elements: 10.34 MPa (+6.5%), 49.37 mm (+0.1%), PASS
+run A rules: 1 first fails True | 2 passes within three more True (turn 2) | 3 file reads back True (span x2.29) | 4 rerun within 5% True
+run B turn 1 FAIL 26.18 MPa 52.02 mm 0.555 kg | predicted FAIL +1% -4% | span: claimed 620, checker 620, OpenCASCADE 620.000 | rerun differs 0.00% | beam +0.9% +1.0% | kernel volume -13.0% | 20360 elements
+run B turn 2 PASS 12.43 MPa 49.52 mm 1.375 kg | predicted PASS +13% -1% | span: claimed 1420, checker 1420, OpenCASCADE 1420.000 | rerun differs 0.00% | beam -0.8% +0.0% | kernel volume -15.6% | 54980 elements
+run B finer mesh, 126036 elements: 13.61 MPa (+9.5%), 49.55 mm (+0.1%), PASS
+run B rules: 1 first fails True | 2 passes within three more True (turn 2) | 3 file reads back True (span x2.29) | 4 rerun within 5% True
+run C turn 1 FAIL 27.78 MPa 56.60 mm 0.539 kg | predicted FAIL +10% +3% | span: claimed 620, checker 620, OpenCASCADE 620.000 | rerun differs 0.00% | beam +3.3% +3.3% | kernel volume -13.5% | 21343 elements
+run C turn 2 PASS 10.27 MPa 47.29 mm 1.334 kg | predicted PASS +3% +0% | span: claimed 1420, checker 1420, OpenCASCADE 1420.000 | rerun differs 0.00% | beam -2.3% +0.3% | kernel volume -33.4% | 49364 elements
+run C finer mesh, 86522 elements: 10.87 MPa (+5.8%), 47.31 mm (+0.0%), PASS
+run C rules: 1 first fails True | 2 passes within three more True (turn 2) | 3 file reads back True (span x2.29) | 4 rerun within 5% True

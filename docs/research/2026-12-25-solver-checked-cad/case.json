@@ -1,0 +1,17 @@
+{
+ "name": "one-piece wing, symmetric pull-up, clamped at the centreline",
+ "units": "mm, N, MPa",
+ "material": {
+  "name": "PLA, treated as a uniform solid",
+  "youngs_modulus_MPa": 2346.5,
+  "poissons_ratio": 0.35,
+  "yield_MPa": 49.5,
+  "density_g_cm3": 1.24
+ },
+ "load": {"aircraft_mass_kg": 5.0, "load_factor": 6.0,
+  "applied_as": "uniform upward pressure on the plan area of the lower skin; wing weight not subtracted"},
+ "support": "all three displacements fixed on the cut face at y = 0",
+ "mesh": {"element": "C3D10", "start_size_mm": 6.0, "coarsen_factor": 1.15,
+  "elements_per_turn": 12, "max_elements": 60000},
+ "limits": {"allowable_von_mises_MPa": 24.75, "span_over_tip_deflection": 20}
+}

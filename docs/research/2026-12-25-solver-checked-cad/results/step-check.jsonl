@@ -1,0 +1,6 @@
+{"run":"A","file":"turn1.step","length_units":["millimetre"],"valid":true,"solids":1,"shells":1,"closed":true,"faces":5,"volume_mm3":425191.930196,"bbox_min":[-0.0,-310.0,-5.00141],"bbox_max":[100.0,310.0,5.00141]}
+{"run":"A","file":"turn2.step","length_units":["millimetre"],"valid":true,"solids":1,"shells":1,"closed":true,"faces":30,"volume_mm3":1014089.977108,"bbox_min":[-71.6,-710.0,-13.3035],"bbox_max":[107.4,710.0,13.3035]}
+{"run":"B","file":"turn1.step","length_units":["millimetre"],"valid":true,"solids":1,"shells":1,"closed":true,"faces":5,"volume_mm3":322256.310952,"bbox_min":[-0.0,-310.0,-5.12197],"bbox_max":[100.0,310.0,5.12197]}
+{"run":"B","file":"turn2.step","length_units":["millimetre"],"valid":true,"solids":1,"shells":1,"closed":true,"faces":18,"volume_mm3":663040.337129,"bbox_min":[-0.0,-710.0,-13.35459],"bbox_max":[150.0,710.0,13.35459]}
+{"run":"C","file":"turn1.step","length_units":["millimetre"],"valid":true,"solids":1,"shells":1,"closed":true,"faces":5,"volume_mm3":308614.993327,"bbox_min":[-0.0,-310.0,-5.00141],"bbox_max":[100.0,310.0,5.00141]}
+{"run":"C","file":"turn2.step","length_units":["millimetre"],"valid":true,"solids":1,"shells":1,"closed":true,"faces":34,"volume_mm3":1076124.773173,"bbox_min":[-0.0,-710.0,-13.4138],"bbox_max":[180.0,710.0,13.4138]}

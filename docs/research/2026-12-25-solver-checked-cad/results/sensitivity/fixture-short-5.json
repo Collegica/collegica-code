@@ -1,0 +1,48 @@
+{
+ "verdict": "FAIL",
+ "stress": {
+  "peak_von_mises_MPa": 26.238,
+  "allowable_MPa": 24.75,
+  "ok": false,
+  "at_mm": [
+   40.91,
+   4.3,
+   4.97
+  ],
+  "peak_beyond_5pct_span_from_root_MPa": 19.855
+ },
+ "tip": {
+  "deflection_mm": 52.046,
+  "limit_mm": 31.0,
+  "ok": false
+ },
+ "geometry": {
+  "solids": 1,
+  "span_mm": 620.0,
+  "volume_mm3": 448324.0009,
+  "kernel_volume_mm3": 389459.6769,
+  "chord_box_mm": 100.0073,
+  "height_box_mm": 10.2545,
+  "mass_kg": 0.5559,
+  "half_planform_mm2": 30985.7
+ },
+ "load": {
+  "half_wing_N": 147.0998,
+  "applied_N": 147.0997,
+  "root_reaction_z_N": -146.7935
+ },
+ "mesh": {
+  "elements": 24125,
+  "nodes": 44324,
+  "size_mm": 5.0,
+  "attempts": 1,
+  "nonlinear_geometry": false
+ },
+ "seconds": {
+  "mesh": 5.4,
+  "solve": 8.4
+ },
+ "step_sha256": "c8fd33a08f00c85a7ebb3e3d33d8969a88cc50521cec974aa41a20d8aea717f9",
+ "case_sha256": "9f2663d49a07b75e69542a24b410b6a020a8b840e64a62f3d6c4ee85e9ec2e80",
+ "check_sha256": "985bea118558dfc1a44b0a3eebde1d5518ab68fb93ef2bcf2d68277537f14574"
+}

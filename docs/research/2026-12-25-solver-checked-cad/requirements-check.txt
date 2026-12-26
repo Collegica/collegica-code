@@ -1,0 +1,2 @@
+# The separate environment for beam.py and check_step.py
+cadquery-ocp==8.0.1.1.0
