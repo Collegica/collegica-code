@@ -291,7 +291,7 @@ def complete_months(lo, hi):
 
 def signature(desc):
     """Same standing payment month to month, reference numbers stripped:
-    'Mortgage payment #498539-3' == 'Mortgage payment Term Life ...'"""
+    'Mortgage payment #123456-7' == 'Mortgage payment Term Life ...'"""
     d = re.sub(r'[#\d]{3,}', '', desc.lower())
     return ' '.join(re.sub(r'[^a-z ]', ' ', d).split()[:2])
 
