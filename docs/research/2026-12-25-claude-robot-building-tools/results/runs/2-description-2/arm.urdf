@@ -1,0 +1,139 @@
+<?xml version="1.0"?>
+<!-- Made by make_description.py from parts/*.step. Metres, kilograms, radians. -->
+<robot name="arm">
+  <!-- Only MuJoCo reads this block; other tools skip it. -->
+  <mujoco><compiler strippath="false" discardvisual="false" fusestatic="false" balanceinertia="false"/></mujoco>
+
+  <link name="base_link"/>
+
+  <link name="link1">
+    <inertial>
+      <origin xyz="0.062638543 0 0" rpy="0 0 0"/>
+      <mass value="0.0592144992"/>
+      <inertia ixx="5.62451359e-06" ixy="0" ixz="0" iyy="0.000116082382" iyz="0" izz="0.000120285747"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/link1.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="link1_colour"><color rgba="0.20 0.45 0.80 1"/></material>
+    </visual>
+    <collision>
+      <origin xyz="0.06 0 0" rpy="0 0 0"/>
+      <geometry><box size="0.15 0.03 0.012"/></geometry>
+    </collision>
+  </link>
+  <joint name="shoulder" type="revolute">
+    <parent link="base_link"/>
+    <child link="link1"/>
+    <origin xyz="0 0 0.136" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.0943951" upper="2.0943951" effort="5" velocity="6"/>
+  </joint>
+
+  <link name="link2">
+    <inertial>
+      <origin xyz="0.049550801 0 0" rpy="0 0 0"/>
+      <mass value="0.0468302572"/>
+      <inertia ixx="3.29774132e-06" ixy="0" ixz="0" iyy="6.02427828e-05" iyz="0" izz="6.2416598e-05"/>
+    </inertial>
+    <visual>
+      <origin xyz="0.05 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/link2.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="link2_colour"><color rgba="0.95 0.60 0.15 1"/></material>
+    </visual>
+    <collision>
+      <origin xyz="0.05 0 0" rpy="0 0 0"/>
+      <geometry><box size="0.126 0.026 0.012"/></geometry>
+    </collision>
+  </link>
+  <joint name="elbow" type="revolute">
+    <parent link="link1"/>
+    <child link="link2"/>
+    <origin xyz="0.12 0 0.014" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-2.61799388" upper="2.61799388" effort="3" velocity="6"/>
+  </joint>
+
+  <link name="carriage">
+    <inertial>
+      <origin xyz="0 0 0.00674242424" rpy="0 0 0"/>
+      <mass value="0.0220968"/>
+      <inertia ixx="1.31356396e-05" ixy="0" ixz="0" iyy="8.01721718e-06" iyz="0" izz="6.1509456e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/carriage.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="carriage_colour"><color rgba="0.35 0.70 0.40 1"/></material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><box size="0.018 0.06 0.014"/></geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0 0.0445" rpy="0 0 0"/>
+      <geometry><box size="0.006 0.006 0.075"/></geometry>
+    </collision>
+  </link>
+  <joint name="lift" type="prismatic">
+    <parent link="link2"/>
+    <child link="carriage"/>
+    <origin xyz="0.1 0 -0.038" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-0.055" upper="0" effort="20" velocity="0.5"/>
+  </joint>
+
+  <link name="finger_left">
+    <inertial>
+      <origin xyz="0 0 -0.023" rpy="0 0 0"/>
+      <mass value="0.00547584"/>
+      <inertia ixx="9.8200064e-07" ixy="0" ixz="0" iyy="1.08239104e-06" iyz="0" izz="1.3324544e-07"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/finger.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="finger_left_colour"><color rgba="0.80 0.25 0.25 1"/></material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.023" rpy="0 0 0"/>
+      <geometry><box size="0.016 0.006 0.046"/></geometry>
+    </collision>
+  </link>
+  <joint name="grip_left" type="prismatic">
+    <parent link="carriage"/>
+    <child link="finger_left"/>
+    <origin xyz="0 0.023 -0.007" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="0" upper="0.014" effort="10" velocity="0.2"/>
+  </joint>
+
+  <link name="finger_right">
+    <inertial>
+      <origin xyz="0 0 -0.023" rpy="0 0 0"/>
+      <mass value="0.00547584"/>
+      <inertia ixx="9.8200064e-07" ixy="0" ixz="0" iyy="1.08239104e-06" iyz="0" izz="1.3324544e-07"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/finger.stl" scale="0.001 0.001 0.001"/></geometry>
+      <material name="finger_right_colour"><color rgba="0.80 0.25 0.25 1"/></material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.023" rpy="0 0 0"/>
+      <geometry><box size="0.016 0.006 0.046"/></geometry>
+    </collision>
+  </link>
+  <joint name="grip_right" type="prismatic">
+    <parent link="carriage"/>
+    <child link="finger_right"/>
+    <origin xyz="0 -0.023 -0.007" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0" upper="0.014" effort="10" velocity="0.2"/>
+  </joint>
+
+  <link name="tip"/>
+  <joint name="tip_fixed" type="fixed">
+    <parent link="carriage"/>
+    <child link="tip"/>
+    <origin xyz="0 0 -0.053" rpy="0 0 0"/>
+  </joint>
+</robot>

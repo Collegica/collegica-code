@@ -1,0 +1,95 @@
+[
+ {
+  "urdf_loads": true,
+  "urdf_moving_joints": 5,
+  "urdf_wrong": [],
+  "mjcf_loads": true,
+  "mjcf_moving_joints": 5,
+  "mjcf_wrong": [],
+  "mjcf_moves": {
+   "shoulder": [
+    0.599999999999998,
+    true
+   ],
+   "elbow": [
+    -0.8999999999999981,
+    true
+   ],
+   "lift": [
+    -0.03006484111775999,
+    true
+   ],
+   "grip_left": [
+    0.00999999999999998,
+    true
+   ],
+   "grip_right": [
+    0.00999999999999998,
+    true
+   ]
+  },
+  "passed": true
+ },
+ {
+  "urdf_loads": true,
+  "urdf_moving_joints": 5,
+  "urdf_wrong": [],
+  "mjcf_loads": true,
+  "mjcf_moving_joints": 5,
+  "mjcf_wrong": [],
+  "mjcf_moves": {
+   "shoulder": [
+    0.5999999999999976,
+    true
+   ],
+   "elbow": [
+    -0.8999999999999978,
+    true
+   ],
+   "lift": [
+    -0.030032420558879953,
+    true
+   ],
+   "grip_left": [
+    0.009999999999999976,
+    true
+   ],
+   "grip_right": [
+    0.009999999999999976,
+    true
+   ]
+  },
+  "passed": true
+ },
+ {
+  "urdf_loads": true,
+  "urdf_moving_joints": 5,
+  "urdf_wrong": [],
+  "mjcf_loads": true,
+  "mjcf_moving_joints": 5,
+  "mjcf_wrong": [],
+  "mjcf_moves": {
+   "shoulder": [
+    0.5999999999999961,
+    true
+   ],
+   "elbow": [
+    -0.8999999999999968,
+    true
+   ],
+   "lift": [
+    -0.03006484111775999,
+    true
+   ],
+   "grip_left": [
+    0.009999999999999997,
+    true
+   ],
+   "grip_right": [
+    0.009999999999999997,
+    true
+   ]
+  },
+  "passed": true
+ }
+]

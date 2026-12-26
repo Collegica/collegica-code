@@ -1,0 +1,13 @@
+{
+ "shoulder_max_deg": 88.8075,
+ "lift_travel_mm": 3224.4071,
+ "lowest_volts": 10.7559,
+ "energy_wh": 3.9183,
+ "delay_median_ms": 52.24,
+ "delay_max_ms": 427.2782,
+ "frames_without_detection": 177,
+ "max_tilt_deg": 8.5909,
+ "driver_gap_s": 7.6,
+ "fault_code": "E17",
+ "messages": 66742
+}

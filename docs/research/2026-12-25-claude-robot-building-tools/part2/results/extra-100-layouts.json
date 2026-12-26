@@ -1,0 +1,121 @@
+{
+ "7-blocks-orp-1": {
+  "finished": 100,
+  "of": 100,
+  "not_finished": {}
+ },
+ "7-blocks-orp-2": {
+  "finished": 98,
+  "of": 100,
+  "not_finished": {
+   "2066": "off_target",
+   "2082": "slipped"
+  }
+ },
+ "7-blocks-orp-3": {
+  "finished": 100,
+  "of": 100,
+  "not_finished": {}
+ },
+ "7-blocks-plain-1": {
+  "finished": 100,
+  "of": 100,
+  "not_finished": {}
+ },
+ "7-blocks-plain-2": {
+  "finished": 94,
+  "of": 100,
+  "not_finished": {
+   "2015": "not_released",
+   "2019": "not_released",
+   "2023": "not_released",
+   "2027": "not_released",
+   "2065": "not_released",
+   "2094": "not_released"
+  }
+ },
+ "7-blocks-plain-3": {
+  "finished": 100,
+  "of": 100,
+  "not_finished": {}
+ },
+ "7-blocks-ras-1": {
+  "finished": 100,
+  "of": 100,
+  "not_finished": {}
+ },
+ "7-blocks-ras-2": {
+  "finished": 100,
+  "of": 100,
+  "not_finished": {}
+ },
+ "7-blocks-ras-3": {
+  "finished": 99,
+  "of": 100,
+  "not_finished": {
+   "2070": "slipped"
+  }
+ },
+ "shipped-example": {
+  "finished": 44,
+  "of": 100,
+  "not_finished": {
+   "2009": "off_target",
+   "2010": "slipped",
+   "2011": "slipped",
+   "2012": "slipped",
+   "2013": "slipped",
+   "2015": "slipped",
+   "2020": "slipped",
+   "2021": "slipped",
+   "2022": "slipped",
+   "2023": "not_released",
+   "2026": "slipped",
+   "2030": "off_target",
+   "2031": "slipped",
+   "2033": "slipped",
+   "2034": "slipped",
+   "2035": "slipped",
+   "2036": "slipped",
+   "2038": "off_target",
+   "2039": "slipped",
+   "2042": "slipped",
+   "2043": "slipped",
+   "2044": "slipped",
+   "2047": "not_released",
+   "2048": "slipped",
+   "2049": "slipped",
+   "2051": "slipped",
+   "2052": "slipped",
+   "2055": "off_target",
+   "2057": "slipped",
+   "2058": "slipped",
+   "2060": "slipped",
+   "2062": "slipped",
+   "2064": "slipped",
+   "2065": "slipped",
+   "2066": "slipped",
+   "2067": "slipped",
+   "2068": "slipped",
+   "2069": "slipped",
+   "2070": "slipped",
+   "2071": "slipped",
+   "2073": "slipped",
+   "2076": "slipped",
+   "2078": "slipped",
+   "2081": "slipped",
+   "2082": "slipped",
+   "2084": "slipped",
+   "2085": "slipped",
+   "2086": "slipped",
+   "2087": "slipped",
+   "2088": "slipped",
+   "2090": "slipped",
+   "2092": "not_released",
+   "2093": "slipped",
+   "2094": "slipped",
+   "2095": "slipped",
+   "2098": "slipped"
+  }
+ }
+}

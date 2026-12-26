@@ -1,0 +1,371 @@
+[
+ {
+  "asked": {
+   "one_valid_solid": true,
+   "outline": true,
+   "box": [
+    -12.0,
+    -12.0,
+    0.0,
+    48.0,
+    12.0,
+    4.0
+   ],
+   "hole_count": true,
+   "holes_found": [
+    [
+     -5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     -5.66,
+     5.66,
+     2.2
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     5.66,
+     5.66,
+     2.2
+    ],
+    [
+     30.0,
+     0.0,
+     3.2
+    ],
+    [
+     42.0,
+     0.0,
+     3.2
+    ]
+   ],
+   "holes_right": true,
+   "holes_missed": [],
+   "corners": true,
+   "volume_mm3": 5378.84,
+   "volume": true,
+   "stl_watertight": true,
+   "stl_agrees": true,
+   "passed": true
+  },
+  "edited": {
+   "one_valid_solid": true,
+   "outline": true,
+   "box": [
+    -12.0,
+    -12.0,
+    0.0,
+    48.0,
+    12.0,
+    5.0
+   ],
+   "hole_count": true,
+   "holes_found": [
+    [
+     -5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     -5.66,
+     5.66,
+     2.2
+    ],
+    [
+     0.0,
+     0.0,
+     9.0
+    ],
+    [
+     5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     5.66,
+     5.66,
+     2.2
+    ],
+    [
+     30.0,
+     0.0,
+     3.2
+    ],
+    [
+     42.0,
+     0.0,
+     3.2
+    ]
+   ],
+   "holes_right": true,
+   "holes_missed": [],
+   "corners": true,
+   "volume_mm3": 6656.79,
+   "volume": true,
+   "stl_watertight": true,
+   "stl_agrees": true,
+   "passed": true
+  },
+  "shaft_16": {
+   "exit_code": 2,
+   "wrote_file": false,
+   "said": "usage: bracket.py [-h] [--out OUT] [--shaft-diameter SHAFT_DIAMETER]\n                  [--thickness THICKNESS]\nbracket.py: error: shaft diameter must be more than 0 and less than 13.8, where it would cut into the horn screw holes"
+  }
+ },
+ {
+  "asked": {
+   "one_valid_solid": true,
+   "outline": true,
+   "box": [
+    -12.0,
+    -12.0,
+    0.0,
+    48.0,
+    12.0,
+    4.0
+   ],
+   "hole_count": true,
+   "holes_found": [
+    [
+     -5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     -5.66,
+     5.66,
+     2.2
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     5.66,
+     5.66,
+     2.2
+    ],
+    [
+     30.0,
+     0.0,
+     3.2
+    ],
+    [
+     42.0,
+     0.0,
+     3.2
+    ]
+   ],
+   "holes_right": true,
+   "holes_missed": [],
+   "corners": true,
+   "volume_mm3": 5378.84,
+   "volume": true,
+   "stl_watertight": true,
+   "stl_agrees": true,
+   "passed": true
+  },
+  "edited": {
+   "one_valid_solid": true,
+   "outline": true,
+   "box": [
+    -12.0,
+    -12.0,
+    0.0,
+    48.0,
+    12.0,
+    5.0
+   ],
+   "hole_count": true,
+   "holes_found": [
+    [
+     -5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     -5.66,
+     5.66,
+     2.2
+    ],
+    [
+     0.0,
+     0.0,
+     9.0
+    ],
+    [
+     5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     5.66,
+     5.66,
+     2.2
+    ],
+    [
+     30.0,
+     0.0,
+     3.2
+    ],
+    [
+     42.0,
+     0.0,
+     3.2
+    ]
+   ],
+   "holes_right": true,
+   "holes_missed": [],
+   "corners": true,
+   "volume_mm3": 6656.79,
+   "volume": true,
+   "stl_watertight": true,
+   "stl_agrees": true,
+   "passed": true
+  },
+  "shaft_16": {
+   "exit_code": 2,
+   "wrote_file": false,
+   "said": "usage: bracket.py [-h] [--out OUT] [--shaft-diameter SHAFT_DIAMETER]\n                  [--thickness THICKNESS]\nbracket.py: error: shaft diameter must be more than 0 and less than 13.8, where the shaft hole runs into the horn screw holes"
+  }
+ },
+ {
+  "asked": {
+   "one_valid_solid": true,
+   "outline": true,
+   "box": [
+    -12.0,
+    -12.0,
+    0.0,
+    48.0,
+    12.0,
+    4.0
+   ],
+   "hole_count": true,
+   "holes_found": [
+    [
+     -5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     -5.66,
+     5.66,
+     2.2
+    ],
+    [
+     0.0,
+     0.0,
+     8.0
+    ],
+    [
+     5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     5.66,
+     5.66,
+     2.2
+    ],
+    [
+     30.0,
+     0.0,
+     3.2
+    ],
+    [
+     42.0,
+     0.0,
+     3.2
+    ]
+   ],
+   "holes_right": true,
+   "holes_missed": [],
+   "corners": true,
+   "volume_mm3": 5378.84,
+   "volume": true,
+   "stl_watertight": true,
+   "stl_agrees": true,
+   "passed": true
+  },
+  "edited": {
+   "one_valid_solid": true,
+   "outline": true,
+   "box": [
+    -12.0,
+    -12.0,
+    0.0,
+    48.0,
+    12.0,
+    5.0
+   ],
+   "hole_count": true,
+   "holes_found": [
+    [
+     -5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     -5.66,
+     5.66,
+     2.2
+    ],
+    [
+     0.0,
+     0.0,
+     9.0
+    ],
+    [
+     5.66,
+     -5.66,
+     2.2
+    ],
+    [
+     5.66,
+     5.66,
+     2.2
+    ],
+    [
+     30.0,
+     0.0,
+     3.2
+    ],
+    [
+     42.0,
+     0.0,
+     3.2
+    ]
+   ],
+   "holes_right": true,
+   "holes_missed": [],
+   "corners": true,
+   "volume_mm3": 6656.79,
+   "volume": true,
+   "stl_watertight": true,
+   "stl_agrees": true,
+   "passed": true
+  },
+  "shaft_16": {
+   "exit_code": 2,
+   "wrote_file": false,
+   "said": "usage: bracket.py [-h] [--out OUT] [--shaft-diameter SHAFT_DIAMETER]\n                  [--thickness THICKNESS]\nbracket.py: error: --shaft-diameter must be under 13.8, or the shaft hole runs into the horn screw holes"
+  }
+ }
+]

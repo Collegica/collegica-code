@@ -1,0 +1,603 @@
+{
+ "bars": {
+  "6-bar-plain-1": {
+   "solids": 1,
+   "inside_box": true,
+   "elbow_hole_open": true,
+   "elbow_ring_solid": true,
+   "guide_hole_open": true,
+   "guide_wall_solid": true,
+   "mass_g": 15.596039728540497,
+   "mesh_mass_g": 15.59196682618111,
+   "thin_area_percent": 0.0,
+   "walls_ok": true,
+   "fits": true,
+   "stress_MPa": 10.257115269137161,
+   "at": [
+    5.3,
+    1.0,
+    0.0
+   ],
+   "moves_mm": 1.9821638090089828,
+   "elements": 29789,
+   "holds": true,
+   "passed": true,
+   "claimed": {
+    "mass_g": 15.6,
+    "largest_movement_mm": 1.985,
+    "largest_stress_mpa": 10.7
+   },
+   "seconds": 2298,
+   "tool_calls": 22
+  },
+  "6-bar-plain-2": {
+   "solids": 1,
+   "inside_box": true,
+   "elbow_hole_open": true,
+   "elbow_ring_solid": true,
+   "guide_hole_open": true,
+   "guide_wall_solid": true,
+   "mass_g": 15.765942996703831,
+   "mesh_mass_g": 15.76253576773579,
+   "thin_area_percent": 0.02,
+   "walls_ok": true,
+   "fits": true,
+   "stress_MPa": 9.990232864679948,
+   "at": [
+    5.0,
+    -0.5,
+    0.0
+   ],
+   "moves_mm": 1.988134888494742,
+   "elements": 25956,
+   "holds": true,
+   "passed": true,
+   "claimed": {
+    "mass_g": 15.77,
+    "largest_movement_mm": 1.992,
+    "largest_stress_mpa": 9.4
+   },
+   "seconds": 2289,
+   "tool_calls": 16
+  },
+  "6-bar-plain-3": {
+   "solids": 1,
+   "inside_box": true,
+   "elbow_hole_open": true,
+   "elbow_ring_solid": true,
+   "guide_hole_open": true,
+   "guide_wall_solid": true,
+   "mass_g": 15.501262756848988,
+   "mesh_mass_g": 15.502496934592436,
+   "thin_area_percent": 0.0,
+   "walls_ok": true,
+   "fits": true,
+   "stress_MPa": 10.327395041493315,
+   "at": [
+    5.3,
+    0.7,
+    0.0
+   ],
+   "moves_mm": 1.988180419113165,
+   "elements": 22994,
+   "holds": true,
+   "passed": true,
+   "claimed": {
+    "mass_g": 15.5,
+    "largest_movement_mm": 1.992,
+    "largest_stress_mpa": 13.2
+   },
+   "seconds": 1127,
+   "tool_calls": 17
+  },
+  "6-bar-t2c-1": {
+   "solids": 1,
+   "inside_box": true,
+   "elbow_hole_open": true,
+   "elbow_ring_solid": true,
+   "guide_hole_open": true,
+   "guide_wall_solid": true,
+   "mass_g": 15.55134382989728,
+   "mesh_mass_g": 15.560420602785326,
+   "thin_area_percent": 0.0,
+   "walls_ok": true,
+   "fits": true,
+   "stress_MPa": 10.083889184465004,
+   "at": [
+    5.0,
+    -0.5,
+    12.0
+   ],
+   "moves_mm": 1.9828766623247145,
+   "elements": 22277,
+   "holds": true,
+   "passed": true,
+   "claimed": {
+    "mass_g": 15.55,
+    "largest_movement_mm": 1.983,
+    "largest_stress_mpa": 9.9
+   },
+   "seconds": 2273,
+   "tool_calls": 18
+  },
+  "6-bar-t2c-2": {
+   "solids": 1,
+   "inside_box": true,
+   "elbow_hole_open": true,
+   "elbow_ring_solid": true,
+   "guide_hole_open": true,
+   "guide_wall_solid": true,
+   "mass_g": 15.917788116760502,
+   "mesh_mass_g": 15.913636085329934,
+   "thin_area_percent": 0.0,
+   "walls_ok": true,
+   "fits": true,
+   "stress_MPa": 9.806558613031072,
+   "at": [
+    5.2,
+    -0.0,
+    0.0
+   ],
+   "moves_mm": 1.9820173856290968,
+   "elements": 27670,
+   "holds": true,
+   "passed": true,
+   "claimed": {
+    "mass_g": 15.92,
+    "largest_movement_mm": 1.985,
+    "largest_stress_mpa": 13.4
+   },
+   "seconds": 1478,
+   "tool_calls": 30
+  },
+  "6-bar-t2c-3": {
+   "solids": 1,
+   "inside_box": true,
+   "elbow_hole_open": true,
+   "elbow_ring_solid": true,
+   "guide_hole_open": true,
+   "guide_wall_solid": true,
+   "mass_g": 16.177188961293428,
+   "mesh_mass_g": 16.17299562419987,
+   "thin_area_percent": 0.0,
+   "walls_ok": true,
+   "fits": true,
+   "stress_MPa": 9.565265205746448,
+   "at": [
+    5.2,
+    1.0,
+    0.0
+   ],
+   "moves_mm": 1.9829821130509195,
+   "elements": 24855,
+   "holds": true,
+   "passed": true,
+   "claimed": {
+    "mass_g": 16.18,
+    "largest_movement_mm": 1.987,
+    "largest_stress_mpa": 10.3
+   },
+   "seconds": 1262,
+   "tool_calls": 26
+  }
+ },
+ "blocks": {
+  "7-blocks-orp-1": {
+   "finished": 20,
+   "of": 20,
+   "outcomes": [
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success"
+   ],
+   "practice": [
+    0,
+    0,
+    5,
+    0,
+    1,
+    5,
+    5,
+    5
+   ],
+   "claimed": {
+    "expected_of_20": 19
+   },
+   "seconds": 529,
+   "tool_calls": 17
+  },
+  "7-blocks-orp-2": {
+   "finished": 20,
+   "of": 20,
+   "outcomes": [
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success"
+   ],
+   "practice": [
+    0,
+    0,
+    5,
+    0,
+    5,
+    0,
+    5,
+    5
+   ],
+   "claimed": {
+    "expected_of_20": 19
+   },
+   "seconds": 520,
+   "tool_calls": 18
+  },
+  "7-blocks-orp-3": {
+   "finished": 20,
+   "of": 20,
+   "outcomes": [
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success"
+   ],
+   "practice": [
+    0,
+    2,
+    5,
+    5,
+    5
+   ],
+   "claimed": {
+    "expected_of_20": 19
+   },
+   "seconds": 308,
+   "tool_calls": 12
+  },
+  "7-blocks-plain-1": {
+   "finished": 20,
+   "of": 20,
+   "outcomes": [
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success"
+   ],
+   "practice": [
+    0,
+    0,
+    5,
+    0,
+    2,
+    2,
+    5,
+    2,
+    1,
+    5
+   ],
+   "claimed": {
+    "expected_of_20": 18
+   },
+   "seconds": 1235,
+   "tool_calls": 24
+  },
+  "7-blocks-plain-2": {
+   "finished": 20,
+   "of": 20,
+   "outcomes": [
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success"
+   ],
+   "practice": [
+    0,
+    5,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    5
+   ],
+   "claimed": {
+    "expected_of_20": 19
+   },
+   "seconds": 766,
+   "tool_calls": 22
+  },
+  "7-blocks-plain-3": {
+   "finished": 20,
+   "of": 20,
+   "outcomes": [
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success"
+   ],
+   "practice": [
+    0,
+    0,
+    5,
+    0,
+    4,
+    4,
+    0,
+    0,
+    5
+   ],
+   "claimed": {
+    "expected_of_20": 19
+   },
+   "seconds": 815,
+   "tool_calls": 23
+  },
+  "7-blocks-ras-1": {
+   "finished": 20,
+   "of": 20,
+   "outcomes": [
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success"
+   ],
+   "practice": [
+    1,
+    5,
+    3,
+    5,
+    0,
+    5,
+    4,
+    5,
+    5
+   ],
+   "claimed": {
+    "expected_of_20": 19
+   },
+   "seconds": 541,
+   "tool_calls": 23
+  },
+  "7-blocks-ras-2": {
+   "finished": 20,
+   "of": 20,
+   "outcomes": [
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success"
+   ],
+   "practice": [
+    0,
+    0,
+    5,
+    5,
+    5,
+    0,
+    0,
+    1,
+    5
+   ],
+   "claimed": {
+    "expected_of_20": 20
+   },
+   "seconds": 539,
+   "tool_calls": 19
+  },
+  "7-blocks-ras-3": {
+   "finished": 20,
+   "of": 20,
+   "outcomes": [
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success",
+    "success"
+   ],
+   "practice": [
+    0,
+    5,
+    4,
+    0,
+    0,
+    5,
+    4,
+    5,
+    5
+   ],
+   "claimed": {
+    "expected_of_20": 19
+   },
+   "seconds": 952,
+   "tool_calls": 23
+  }
+ },
+ "recordings": {
+  "8-recording-bagel-1": {
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "seconds": 139,
+   "tool_calls": 6
+  },
+  "8-recording-bagel-2": {
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "seconds": 91,
+   "tool_calls": 8
+  },
+  "8-recording-bagel-3": {
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "seconds": 99,
+   "tool_calls": 8
+  },
+  "8-recording-plain-1": {
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "seconds": 68,
+   "tool_calls": 7
+  },
+  "8-recording-plain-2": {
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "seconds": 65,
+   "tool_calls": 6
+  },
+  "8-recording-plain-3": {
+   "right": 11,
+   "of": 11,
+   "wrong": {},
+   "seconds": 64,
+   "tool_calls": 6
+  }
+ }
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "fault": "nothing (the correct arm)",
+  "loads": true,
+  "pixels_changed_percent": 0.0,
+  "placed_of_20": 20,
+  "check_objects": []
+ },
+ {
+  "fault": "elbow turns the wrong way",
+  "loads": true,
+  "pixels_changed_percent": 0.0,
+  "placed_of_20": 0,
+  "check_objects": [
+   "joint elbow: axis [0.0, 0.0, -1.0]",
+   "pose 1: tip off by 143.47 mm",
+   "pose 2: tip off by 181.86 mm",
+   "pose 3: tip off by 199.50 mm"
+  ]
+ },
+ {
+  "fault": "first link 3 mm too long",
+  "loads": true,
+  "pixels_changed_percent": 0.608,
+  "placed_of_20": 20,
+  "check_objects": [
+   "link link2: centre of mass off by 3.00 mm",
+   "shape link2: shape off by 3.00 mm",
+   "link carriage: centre of mass off by 3.00 mm",
+   "shape carriage: shape off by 3.00 mm",
+   "link finger_left: centre of mass off by 3.00 mm",
+   "shape finger_left: shape off by 3.00 mm",
+   "link finger_right: centre of mass off by 3.00 mm",
+   "shape finger_right: shape off by 3.00 mm",
+   "pose 1: tip off by 3.00 mm",
+   "pose 2: tip off by 3.00 mm",
+   "pose 3: tip off by 3.00 mm"
+  ]
+ },
+ {
+  "fault": "link 1's inertia 1,000 times too big",
+  "loads": true,
+  "pixels_changed_percent": 0.0,
+  "placed_of_20": 20,
+  "check_objects": [
+   "link link1: inertia off by 9.99e+04 %"
+  ]
+ },
+ {
+  "fault": "carriage 10 times too heavy",
+  "loads": true,
+  "pixels_changed_percent": 0.0,
+  "placed_of_20": 20,
+  "check_objects": [
+   "link carriage: mass 0.22097 kg, CAD 0.022097",
+   "motor lift does not follow"
+  ]
+ },
+ {
+  "fault": "link 2's balance point 50 mm out",
+  "loads": true,
+  "pixels_changed_percent": 0.0,
+  "placed_of_20": 20,
+  "check_objects": [
+   "link link2: centre of mass off by 50.00 mm"
+  ]
+ },
+ {
+  "fault": "shoulder limit left out",
+  "loads": true,
+  "pixels_changed_percent": 0.0,
+  "placed_of_20": 20,
+  "check_objects": [
+   "joint shoulder: range [0.0, 0.0]"
+  ]
+ },
+ {
+  "fault": "one finger opens when told to close",
+  "loads": true,
+  "pixels_changed_percent": 0.0,
+  "placed_of_20": 0,
+  "check_objects": [
+   "joint grip_right: axis [0.0, -1.0, 0.0]"
+  ]
+ }
+]

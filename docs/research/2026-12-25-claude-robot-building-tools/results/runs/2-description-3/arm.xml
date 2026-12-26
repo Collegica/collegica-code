@@ -1,0 +1,53 @@
+<!-- Written by build.py from parts/*.step. Units: m, kg, rad. -->
+<mujoco model="arm">
+  <compiler angle="radian" meshdir="meshes" autolimits="true"/>
+  <option timestep="0.001" gravity="0 0 -9.81" integrator="implicitfast"/>
+  <default>
+    <!-- The meshes are for show only: they do not collide. -->
+    <geom type="mesh" contype="0" conaffinity="0" group="2"/>
+  </default>
+  <asset>
+    <mesh name="link1" file="link1.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="link2" file="link2.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="carriage" file="carriage.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="finger" file="finger.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+  <worldbody>
+    <light pos="0.1 -0.3 0.8" dir="0 0.3 -0.8"/>
+    <body name="base_link">
+      <body name="link1" pos="0 0 0.136">
+        <inertial pos="0.062638543 0 0" mass="0.0592144992" fullinertia="5.62451359e-06 0.000116082382 0.000120285747 0 0 0"/>
+        <joint name="shoulder" type="hinge" axis="0 0 1" range="-2.0943951 2.0943951"/>
+        <geom name="link1" mesh="link1" pos="0 0 0" rgba="0.20 0.45 0.75 1"/>
+        <body name="link2" pos="0.12 0 0.014">
+          <inertial pos="0.049550801 0 0" mass="0.0468302572" fullinertia="3.29774132e-06 6.02427828e-05 6.2416598e-05 0 0 0"/>
+          <joint name="elbow" type="hinge" axis="0 0 1" range="-2.61799388 2.61799388"/>
+          <geom name="link2" mesh="link2" pos="0.05 0 0" rgba="0.95 0.60 0.15 1"/>
+          <body name="carriage" pos="0.1 0 -0.038">
+            <inertial pos="0 0 0.00674242424" mass="0.0220968" fullinertia="1.31356396e-05 8.01721718e-06 6.1509456e-06 0 0 0"/>
+            <joint name="lift" type="slide" axis="0 0 1" range="-0.055 0"/>
+            <geom name="carriage" mesh="carriage" pos="0 0 0" rgba="0.35 0.65 0.35 1"/>
+            <site name="tip" pos="0 0 -0.053" size="0.003" rgba="1 0 0 1"/>
+            <body name="finger_left" pos="0 0.023 -0.007">
+              <inertial pos="0 0 -0.023" mass="0.00547584" fullinertia="9.8200064e-07 1.08239104e-06 1.3324544e-07 0 0 0"/>
+              <joint name="grip_left" type="slide" axis="0 -1 0" range="0 0.014"/>
+              <geom name="finger_left" mesh="finger" pos="0 0 0" rgba="0.80 0.25 0.25 1"/>
+            </body>
+            <body name="finger_right" pos="0 -0.023 -0.007">
+              <inertial pos="0 0 -0.023" mass="0.00547584" fullinertia="9.8200064e-07 1.08239104e-06 1.3324544e-07 0 0 0"/>
+              <joint name="grip_right" type="slide" axis="0 1 0" range="0 0.014"/>
+              <geom name="finger_right" mesh="finger" pos="0 0 0" rgba="0.80 0.25 0.25 1"/>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="shoulder" joint="shoulder" kp="10" kv="0.8" ctrlrange="-2.0943951 2.0943951" forcerange="-3 3"/>
+    <position name="elbow" joint="elbow" kp="5" kv="0.3" ctrlrange="-2.61799388 2.61799388" forcerange="-1.5 1.5"/>
+    <position name="lift" joint="lift" kp="5000" kv="40" ctrlrange="-0.055 0" forcerange="-20 20"/>
+    <position name="grip_left" joint="grip_left" kp="1500" kv="8" ctrlrange="0 0.014" forcerange="-10 10"/>
+    <position name="grip_right" joint="grip_right" kp="1500" kv="8" ctrlrange="0 0.014" forcerange="-10 10"/>
+  </actuator>
+</mujoco>

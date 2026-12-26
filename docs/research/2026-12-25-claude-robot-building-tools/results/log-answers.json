@@ -1,0 +1,14 @@
+{
+ "rows": [
+  5915,
+  1200,
+  16
+ ],
+ "lowest_real_volts": 10.397,
+ "zero_readings": 3,
+ "below_11v5_for_1s_from_s": 66.90000009536743,
+ "placed": 7,
+ "failed_peg": 6,
+ "fastest_shoulder_deg_s": 114.00542606555514,
+ "gap_s": 1.72
+}

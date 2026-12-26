@@ -1,0 +1,322 @@
+[
+ {
+  "seed": 1000,
+  "ok": false,
+  "error_mm": 12.59,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1001,
+  "ok": false,
+  "error_mm": 269.78,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1002,
+  "ok": true,
+  "error_mm": 2.2,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1003,
+  "ok": false,
+  "error_mm": 5.66,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1004,
+  "ok": true,
+  "error_mm": 1.24,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1005,
+  "ok": true,
+  "error_mm": 3.66,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1006,
+  "ok": false,
+  "error_mm": 12.42,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1007,
+  "ok": false,
+  "error_mm": 233.49,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1008,
+  "ok": true,
+  "error_mm": 0.41,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1009,
+  "ok": true,
+  "error_mm": 1.99,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1010,
+  "ok": true,
+  "error_mm": 1.0,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1011,
+  "ok": false,
+  "error_mm": 40.61,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1012,
+  "ok": true,
+  "error_mm": 2.67,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1013,
+  "ok": false,
+  "error_mm": 5.24,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1014,
+  "ok": false,
+  "error_mm": 13.95,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1015,
+  "ok": false,
+  "error_mm": 191.2,
+  "standing": false,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1016,
+  "ok": true,
+  "error_mm": 0.43,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1017,
+  "ok": true,
+  "error_mm": 4.11,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1018,
+  "ok": false,
+  "error_mm": 5.78,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1019,
+  "ok": true,
+  "error_mm": 2.82,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1020,
+  "ok": false,
+  "error_mm": 13.47,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1021,
+  "ok": false,
+  "error_mm": 359.03,
+  "standing": false,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1022,
+  "ok": false,
+  "error_mm": 6.38,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1023,
+  "ok": true,
+  "error_mm": 4.57,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1024,
+  "ok": false,
+  "error_mm": 317.57,
+  "standing": false,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1025,
+  "ok": false,
+  "error_mm": 12.23,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1026,
+  "ok": false,
+  "error_mm": 180.33,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1027,
+  "ok": false,
+  "error_mm": 12.54,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1028,
+  "ok": true,
+  "error_mm": 3.22,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1029,
+  "ok": false,
+  "error_mm": 52.36,
+  "standing": false,
+  "touching_gripper": true,
+  "note": ""
+ },
+ {
+  "seed": 1030,
+  "ok": false,
+  "error_mm": 13.09,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1031,
+  "ok": true,
+  "error_mm": 1.18,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1032,
+  "ok": false,
+  "error_mm": 100.13,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1033,
+  "ok": true,
+  "error_mm": 4.9,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1034,
+  "ok": false,
+  "error_mm": 362.74,
+  "standing": false,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1035,
+  "ok": true,
+  "error_mm": 0.2,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1036,
+  "ok": true,
+  "error_mm": 0.89,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1037,
+  "ok": true,
+  "error_mm": 3.64,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1038,
+  "ok": true,
+  "error_mm": 1.92,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ },
+ {
+  "seed": 1039,
+  "ok": false,
+  "error_mm": 5.01,
+  "standing": true,
+  "touching_gripper": false,
+  "note": ""
+ }
+]

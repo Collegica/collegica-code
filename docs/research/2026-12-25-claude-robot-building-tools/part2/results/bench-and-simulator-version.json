@@ -1,0 +1,61 @@
+{
+ "program": "harness/examples/tracker_pick_place/policy.py in robotics-agent-skills 86d468d",
+ "runs": [
+  {
+   "mujoco": "4.2.0",
+   "task": "stack-blocks",
+   "rig": "mujoco-panda-bench",
+   "finished": 0,
+   "of": 5,
+   "outcomes": {
+    "1": "off_target",
+    "2": "never_grasped",
+    "3": "off_target",
+    "4": "slipped",
+    "5": "off_target"
+   }
+  },
+  {
+   "mujoco": "4.2.0",
+   "task": "transfer-blocks",
+   "rig": "mujoco-panda-bench",
+   "finished": 0,
+   "of": 5,
+   "outcomes": {
+    "1": "off_target",
+    "2": "never_grasped",
+    "3": "off_target",
+    "4": "slipped",
+    "5": "off_target"
+   }
+  },
+  {
+   "mujoco": "4.1.0",
+   "task": "stack-blocks",
+   "rig": "mujoco-panda-bench",
+   "finished": 5,
+   "of": 5,
+   "outcomes": {
+    "1": "success",
+    "2": "success",
+    "3": "success",
+    "4": "success",
+    "5": "success"
+   }
+  },
+  {
+   "mujoco": "4.0.1",
+   "task": "stack-blocks",
+   "rig": "mujoco-panda-bench",
+   "finished": 5,
+   "of": 5,
+   "outcomes": {
+    "1": "success",
+    "2": "success",
+    "3": "success",
+    "4": "success",
+    "5": "success"
+   }
+  }
+ ]
+}

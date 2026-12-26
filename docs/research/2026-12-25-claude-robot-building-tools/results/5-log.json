@@ -1,0 +1,77 @@
+[
+ {
+  "answers": {
+   "rows": {
+    "joint_states": 5915,
+    "battery": 1200,
+    "events": 16
+   },
+   "lowest_volts": 10.397,
+   "below_from_s": 66.9,
+   "placed": 7,
+   "failed_peg": 6,
+   "shoulder_deg_s": 114.01,
+   "gap_s": 1.72
+  },
+  "right": {
+   "rows": true,
+   "volts": true,
+   "below": true,
+   "placed": true,
+   "failed": true,
+   "speed": true,
+   "gap": true
+  },
+  "passed": true
+ },
+ {
+  "answers": {
+   "rows": {
+    "joint_states": 5915,
+    "battery": 1200,
+    "events": 16
+   },
+   "lowest_volts": 10.397,
+   "below_from_s": 66.9,
+   "placed": 7,
+   "failed_peg": 6,
+   "shoulder_deg_s": 114.01,
+   "gap_s": 1.72
+  },
+  "right": {
+   "rows": true,
+   "volts": true,
+   "below": true,
+   "placed": true,
+   "failed": true,
+   "speed": true,
+   "gap": true
+  },
+  "passed": true
+ },
+ {
+  "answers": {
+   "rows": {
+    "joint_states": 5915,
+    "battery": 1200,
+    "events": 16
+   },
+   "lowest_volts": 10.397,
+   "below_from_s": 66.9,
+   "placed": 7,
+   "failed_peg": 6,
+   "shoulder_deg_s": 114.01,
+   "gap_s": 1.72
+  },
+  "right": {
+   "rows": true,
+   "volts": true,
+   "below": true,
+   "placed": true,
+   "failed": true,
+   "speed": true,
+   "gap": true
+  },
+  "passed": true
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "program": "harness/examples/camera_pick_place/policy.py in robotics-agent-skills 86d468d",
+ "seeds": "1001 to 1020",
+ "finished": 11,
+ "of": 20,
+ "outcomes": [
+  "success",
+  "slipped",
+  "success",
+  "slipped",
+  "slipped",
+  "success",
+  "slipped",
+  "success",
+  "slipped",
+  "success",
+  "slipped",
+  "success",
+  "slipped",
+  "slipped",
+  "success",
+  "success",
+  "slipped",
+  "success",
+  "success",
+  "success"
+ ],
+ "practice": [
+  2
+ ]
+}
