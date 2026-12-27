@@ -226,7 +226,7 @@ Four things to take from the three sets together.
   reproduce, not the row in the marketing table.
 - **The claimed number was still the useful starting point.** It named
   the right order of magnitude and the right shape of the trade-off
-  (GPU roughly six times CPU prefill here, and about five times in
+  (GPU roughly six times CPU prefill here, and about 6.8 times in
   Google's own table); it was the absolute figure that did not survive
   contact with a real S26 Ultra, running Google's own app.
 
@@ -503,9 +503,10 @@ Termux is plausible, with Hermes on the same phone pointed at
 experiment for the phone when it arrives, and it will meet the 64K rule
 on the way in.
 
-> **Version note, 8 December 2026.** [Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) describes automatic prompt-cache management. The measured request size and context behavior above remain specific to the Hermes and local-runtime setup used in this test.
+**Version note, 8 December 2026.** [Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) describes automatic prompt-cache management. The measured request size and context behavior above remain specific to the Hermes and local-runtime setup used in this test.
+
+> **What this means for choosing**
 >
-> ## What this means for choosing
 >
 > - **For a phone app that acts — a form filled from speech, a note
 >   classified, a device controlled — start with FunctionGemma or the E2B

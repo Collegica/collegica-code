@@ -326,9 +326,10 @@ validates, catches what a model will not. And the ambiguous merchant stayed
 `unsure`, because the instruction to say so was in the prompt the tool
 wrote, not left to the model's judgement.
 
-> **Version note, 8 December 2026.** [Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) describes automatic prompt-cache management. The timings and context-size observations above describe the original model, server and client configuration. The Olympus release was not part of those measurements.
+**Version note, 8 December 2026.** [Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) describes automatic prompt-cache management. The timings and context-size observations above describe the original model, server and client configuration. The Olympus release was not part of those measurements.
+
+> **What this means for choosing**
 >
-> ## What this means for choosing
 >
 > - **For chat, drafting, and questions about your own documents**, a local
 >   12B on 24 GB is fine, and private. Twelve tokens a second is not the

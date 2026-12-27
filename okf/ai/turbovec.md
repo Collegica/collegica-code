@@ -236,11 +236,12 @@ Axion for ARM, Sapphire Rapids for x86), against FAISS `IndexPQ` for
 recall and `IndexPQFastScan` for speed with sub-quantizer counts matched to
 turbovec's bit rate. The README also says, of its own choice of baseline,
 that FAISS PQ "is a stronger baseline than the custom u8-LUT PQ in the
-TurboQuant paper." Its headline results: recall@1 within a point or two of
-FAISS PQ either way on the OpenAI sets, and behind it at 2 bits on
-low-dimensional GloVe; search 3.4× faster than FastScan at 4 bits and
-about 20–26% faster at 2 bits; single inserts in microseconds against
-FAISS's milliseconds, and deletes in a microsecond against FAISS's
+TurboQuant paper." Its headline results, calibrated: recall@1 between 0.7
+points behind FAISS PQ and 2.9 ahead on the OpenAI sets, and 0.8 to 1.9
+ahead on low-dimensional GloVe, where FAISS edges in front at 2 bits from
+the top eight on; search 3.4× faster than FastScan at 4 bits and
+about 20–26% faster at 2 bits; single inserts in 6 to 20 microseconds against
+FAISS's 62 to 273, and deletes in a microsecond against FAISS's
 `remove_ids`, which repacks and takes up to a second at 100K.
 
 ## The argument about who got there first
@@ -316,14 +317,15 @@ Hugging Face. Two real embedding sets came from a public mirror of the
 ann-benchmarks files: **GloVe-100**, word vectors at 100 dimensions (the
 low-dimensional regime the README calls harder), and **DBpedia/OpenAI-1536**,
 `text-embedding-ada-002` vectors of Wikipedia entities (the regime the pitch
-is written for). 100,000 vectors and 1,000 queries each, normalised, with
-exact ground truth recomputed by brute force. Against turbovec at 2, 3 and
+is written for). 100,000 vectors each, with 1,000 queries for GloVe and
+the 973 its file holds for DBpedia, normalised, with exact ground truth
+recomputed by brute force. Against turbovec at 2, 3 and
 4 bits, calibrated and not, stood FAISS 1.15.0: `IndexPQ` with 256-entry
 codebooks and `IndexPQFastScan` with 4-bit codes, each at sub-quantizer
 counts matched to turbovec's bit rate as the README does; scalar
 quantization at 8 and 4 bits; an HNSW graph over float32 for context; and
 exact float32 as the reference. Search is the median of five passes over
-the thousand queries, k = 64, one thread; every quantized method also gets
+all the queries, k = 64, one thread; every quantized method also gets
 a **rerank** column, where its top 64 are rescored against the float32
 vectors, because that is how compressed indexes are used. The
 [script](https://github.com/Collegica/collegica-code/blob/main/docs/research/2026-09-14-turbovec/notes/bench.py)
@@ -341,9 +343,9 @@ has every cell.
 | FAISS PQ, 8-bit codebooks, 4-bit rate | 78 MB | 87.7 s | 33.5 ms | 0.936 | 0.941 | 1.000 |
 | FAISS PQ FastScan, 4-bit rate | 77 MB | 18.3 s | 2.09 ms | 0.855 | 0.880 | 1.000 |
 | FAISS scalar 4-bit | 77 MB | 0.6 s | 22.2 ms | 0.864 | 0.889 | — |
-| **turbovec 2-bit, calibrated** | **40 MB** | 2.8 s | 0.98 ms | 0.817 | 0.869 | **1.000** |
+| **turbovec 2-bit, calibrated** | **40 MB** | 2.7 s | 0.98 ms | 0.817 | 0.869 | **1.000** |
 | FAISS PQ, 8-bit codebooks, 2-bit rate | 40 MB | 52.7 s | 16.1 ms | 0.780 | 0.829 | 1.000 |
-| FAISS PQ FastScan, 2-bit rate | 39 MB | 8.6 s | 0.97 ms | 0.756 | 0.806 | 1.000 |
+| FAISS PQ FastScan, 2-bit rate | 38 MB | 8.6 s | 0.97 ms | 0.756 | 0.806 | 1.000 |
 | FAISS scalar 8-bit | 154 MB | 0.7 s | 17.1 ms | 0.987 | 0.992 | — |
 | FAISS HNSW, float32 | 642 MB | 42.5 s | 1.05 ms | 0.944 | 0.965 | — |
 
@@ -371,13 +373,14 @@ What the tables say:
   79 MB at 4 bits and 40 MB at 2 — 7.8× and 15.5×, the remainder being one
   scale per vector. The README's headline "31 GB → 4 GB" is 10 million
   768-dimensional vectors at 4 bits; at 1536 dimensions the same corpus is
-  61 GB in float32, 7.8 GB at 4 bits and 3.9 GB at 2.
+  61 GB in float32 and, at the sizes measured here, 7.9 GB at 4 bits and
+  4.0 GB at 2.
 - **On the embeddings it was built for, turbovec wins its own comparison.**
   At 1536 dimensions and equal bytes, calibrated 4-bit turbovec beats FAISS
   PQ on recall (0.970 against 0.936 at @1) and beats it on speed by 42×,
   because the 256-entry lookup tables of 8-bit PQ do not fit in registers;
   against FastScan, the register-resident 4-bit PQ that is FAISS's fast
-  path, it is 2.7× faster and eleven recall points better. At 2 bits it is
+  path, it is 2.6× faster and eleven recall points better. At 2 bits it is
   four points ahead of PQ and level with FastScan on speed. The README's
   x86 figure of 3.4× at 4 bits is in the same range on a slower chip.
 - **Calibration is worth having.** TQ+ added 2.8 points of recall@1 on the
@@ -442,8 +445,8 @@ dimensions took 0.07 ms per query.
 A flat quantized scan is the simplest possible index, and its simplicity
 is exactly what the README sells: no training, no parameters, no
 rebuilds, microsecond adds and deletes, a file you can `sync`. The cost is
-that every query scores every vector. At 100,000 vectors that is a few
-milliseconds and nobody cares. At 10 million — the README's headline
+that every query scores every vector. At 100,000 vectors that is about a
+millisecond and nobody cares. At 10 million — the README's headline
 number — a 4 GB scan per query is a different proposition, and the
 standard answer is to put something in front of the quantizer: an
 inverted file of a few thousand clusters (FAISS's IVF, Milvus's
