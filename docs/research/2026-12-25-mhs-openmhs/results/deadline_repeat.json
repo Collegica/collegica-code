@@ -1,0 +1,8 @@
+{
+ "sdk_version": "0.9.2",
+ "seconds": 6.5,
+ "result": {
+  "unknown MHS.OUTCOME.TIMEOUT arm_moved=True": 85,
+  "rejected MHS.OUTCOME.TIMEOUT arm_moved=False": 115
+ }
+}

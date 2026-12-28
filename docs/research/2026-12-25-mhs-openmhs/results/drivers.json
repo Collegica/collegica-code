@@ -1,0 +1,459 @@
+{
+ "drivers": [
+  {
+   "package": "MHS/drivers/robots/xarm-developer__xarm-python-sdk",
+   "mode_on_fake_backend": "simulated",
+   "fidelity_level": "F0",
+   "gaps": [
+    "transport replaced by fake backend"
+   ],
+   "hardware_session": "MHS.SESSION.MODE_MISMATCH",
+   "reviewed_by": null
+  },
+  {
+   "package": "MHS/drivers/labs/tiagocoutinho__julabo",
+   "mode_on_fake_backend": "simulated",
+   "fidelity_level": "F0",
+   "gaps": [
+    "transport replaced by fake backend"
+   ],
+   "hardware_session": "MHS.SESSION.MODE_MISMATCH",
+   "reviewed_by": null
+  },
+  {
+   "package": "MHS/sdk/examples/thermostat",
+   "mode_on_fake_backend": "simulated",
+   "fidelity_level": "F0",
+   "gaps": [
+    "transport replaced by fake backend"
+   ],
+   "hardware_session": "MHS.SESSION.MODE_MISMATCH",
+   "reviewed_by": null
+  }
+ ],
+ "xarm_joints": [
+  {
+   "joint": 1,
+   "shown": [
+    -6.283185307179586,
+    6.283185307179586
+   ],
+   "enforced": [
+    -6.283185,
+    6.283185
+   ],
+   "refusal": {
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "joint_positions[0] (joint1)=6.283186 rad is outside the maximum 6.283185307179586 rad"
+   },
+   "equal": true,
+   "degrees": [
+    -360.0,
+    360.0
+   ]
+  },
+  {
+   "joint": 2,
+   "shown": [
+    -2.059488,
+    2.094395
+   ],
+   "enforced": [
+    -2.059488,
+    2.094395
+   ],
+   "refusal": {
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "joint_positions[1] (joint2)=2.094396 rad is outside the maximum 2.094395 rad"
+   },
+   "equal": true,
+   "degrees": [
+    -118.0,
+    120.0
+   ]
+  },
+  {
+   "joint": 3,
+   "shown": [
+    -6.283185307179586,
+    6.283185307179586
+   ],
+   "enforced": [
+    -6.283185,
+    6.283185
+   ],
+   "refusal": {
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "joint_positions[2] (joint3)=6.283186 rad is outside the maximum 6.283185307179586 rad"
+   },
+   "equal": true,
+   "degrees": [
+    -360.0,
+    360.0
+   ]
+  },
+  {
+   "joint": 4,
+   "shown": [
+    -0.191986,
+    3.92699
+   ],
+   "enforced": [
+    -0.191986,
+    3.92699
+   ],
+   "refusal": {
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "joint_positions[3] (joint4)=3.926991 rad is outside the maximum 3.92699 rad"
+   },
+   "equal": true,
+   "degrees": [
+    -11.0,
+    225.0
+   ]
+  },
+  {
+   "joint": 5,
+   "shown": [
+    -6.283185307179586,
+    6.283185307179586
+   ],
+   "enforced": [
+    -6.283185,
+    6.283185
+   ],
+   "refusal": {
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "joint_positions[4] (joint5)=6.283186 rad is outside the maximum 6.283185307179586 rad"
+   },
+   "equal": true,
+   "degrees": [
+    -360.0,
+    360.0
+   ]
+  },
+  {
+   "joint": 6,
+   "shown": [
+    -1.692969,
+    3.141592653589793
+   ],
+   "enforced": [
+    -1.692969,
+    3.141592
+   ],
+   "refusal": {
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "joint_positions[5] (joint6)=3.141593 rad is outside the maximum 3.141592653589793 rad"
+   },
+   "equal": true,
+   "degrees": [
+    -97.0,
+    180.0
+   ]
+  },
+  {
+   "joint": 7,
+   "shown": [
+    -6.283185307179586,
+    6.283185307179586
+   ],
+   "enforced": [
+    -6.283185,
+    6.283185
+   ],
+   "refusal": {
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "joint_positions[6] (joint7)=6.283186 rad is outside the maximum 6.283185307179586 rad"
+   },
+   "equal": true,
+   "degrees": [
+    -360.0,
+    360.0
+   ]
+  }
+ ],
+ "commands": [
+  {
+   "package": "xarm-developer__xarm-python-sdk",
+   "case": "joint 2 at 3.0 rad",
+   "input": {
+    "joint_positions": [
+     0,
+     3.0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "status": "rejected",
+   "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+   "message": "joint_positions[1] (joint2)=3.0 rad is outside the maximum 2.094395 rad",
+   "state_unchanged": true
+  },
+  {
+   "package": "xarm-developer__xarm-python-sdk",
+   "case": "six joints instead of seven",
+   "input": {
+    "joint_positions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "status": "rejected",
+   "code": "MHS.CAPABILITY.INPUT_INVALID",
+   "message": "capability input does not match its schema",
+   "state_unchanged": true
+  },
+  {
+   "package": "xarm-developer__xarm-python-sdk",
+   "case": "unknown extra field",
+   "input": {
+    "joint_positions": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "speed_limit": 5
+   },
+   "status": "rejected",
+   "code": "MHS.CAPABILITY.INPUT_INVALID",
+   "message": "capability input does not match its schema",
+   "state_unchanged": true
+  },
+  {
+   "package": "xarm-developer__xarm-python-sdk",
+   "case": "misspelled field",
+   "input": {
+    "joint_position": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "status": "rejected",
+   "code": "MHS.CAPABILITY.INPUT_INVALID",
+   "message": "capability input does not match its schema",
+   "state_unchanged": true
+  },
+  {
+   "package": "xarm-developer__xarm-python-sdk",
+   "case": "degrees sent as radians (90)",
+   "input": {
+    "joint_positions": [
+     0,
+     90,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "status": "rejected",
+   "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+   "message": "joint_positions[1] (joint2)=90 rad is outside the maximum 2.094395 rad",
+   "state_unchanged": true
+  },
+  {
+   "package": "xarm-developer__xarm-python-sdk",
+   "case": "small degrees sent as radians (2)",
+   "input": {
+    "joint_positions": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "status": "completed",
+   "code": null,
+   "message": null,
+   "state_unchanged": false
+  },
+  {
+   "package": "xarm-developer__xarm-python-sdk",
+   "case": "tool 900 mm out, limit 750",
+   "input": {
+    "position": {
+     "x": 900,
+     "y": 0,
+     "z": 200
+    }
+   },
+   "status": "rejected",
+   "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+   "message": "position.x=900 mm is outside the maximum 750 mm",
+   "state_unchanged": true
+  },
+  {
+   "package": "xarm-developer__xarm-python-sdk",
+   "case": "tool angle, site limit not set",
+   "input": {
+    "position": {
+     "x": 300,
+     "y": 0,
+     "z": 200
+    },
+    "orientation": {
+     "roll": 0,
+     "pitch": 0,
+     "yaw": 0
+    }
+   },
+   "status": "rejected",
+   "code": "MHS.SAFETY.LIMITS_UNSET",
+   "message": "cap.motion.cartesian_pose.v1: orientation.pitch, orientation.roll, orientation.yaw declared operator_required and no site_limits overlay fills it",
+   "state_unchanged": true
+  },
+  {
+   "package": "xarm-developer__xarm-python-sdk",
+   "case": "joint speed, site limit not set",
+   "input": {
+    "joint_velocities": [
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "duration_s": 1
+   },
+   "status": "rejected",
+   "code": "MHS.SAFETY.LIMITS_UNSET",
+   "message": "cap.motion.joint_velocity.v1: duration_s, joint_velocities declared operator_required and no site_limits overlay fills it",
+   "state_unchanged": true
+  },
+  {
+   "package": "tiagocoutinho__julabo",
+   "case": "set 25 degrees, site limit not set",
+   "input": {
+    "setpoint": 25
+   },
+   "status": "rejected",
+   "code": "MHS.SAFETY.LIMITS_UNSET",
+   "message": "cap.device.configure.v1: setpoint declared operator_required and no site_limits overlay fills it",
+   "state_unchanged": true
+  },
+  {
+   "package": "tiagocoutinho__julabo",
+   "case": "unknown extra field",
+   "input": {
+    "setpoint": 25,
+    "speed_limit": 5
+   },
+   "status": "rejected",
+   "code": "MHS.RESOURCE.FIELD_UNKNOWN",
+   "message": "speed_limit is not a property of the state of 'main'",
+   "state_unchanged": true
+  },
+  {
+   "package": "thermostat",
+   "case": "set 25 degrees",
+   "input": {
+    "target_temperature": 25
+   },
+   "status": "completed",
+   "code": null,
+   "message": null,
+   "state_unchanged": false
+  },
+  {
+   "package": "thermostat",
+   "case": "set 81 degrees, limit 80",
+   "input": {
+    "target_temperature": 81
+   },
+   "status": "rejected",
+   "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+   "message": "target_temperature=81 Cel is outside the maximum 80 Cel",
+   "state_unchanged": true
+  },
+  {
+   "package": "thermostat",
+   "case": "unknown extra field",
+   "input": {
+    "target_temperature": 25,
+    "speed_limit": 5
+   },
+   "status": "rejected",
+   "code": "MHS.CAPABILITY.INPUT_INVALID",
+   "message": "capability input does not match its schema",
+   "state_unchanged": true
+  },
+  {
+   "package": "thermostat",
+   "case": "misspelled field",
+   "input": {
+    "target_temp": 25
+   },
+   "status": "rejected",
+   "code": "MHS.CAPABILITY.INPUT_INVALID",
+   "message": "capability input does not match its schema",
+   "state_unchanged": true
+  }
+ ],
+ "xarm_estop": [
+  {
+   "step": "move",
+   "status": "completed",
+   "code": null
+  },
+  {
+   "step": "emergency stop",
+   "status": "completed",
+   "code": null
+  },
+  {
+   "step": "move while stopped",
+   "status": "rejected",
+   "code": "MHS.SAFETY.ESTOP_ENGAGED"
+  },
+  {
+   "step": "reset, asked by the same client",
+   "status": "completed",
+   "code": null
+  },
+  {
+   "step": "move after the reset",
+   "status": "failed",
+   "code": "MHS.DEVICE.PRECONDITION_UNMET"
+  },
+  {
+   "step": "send the separate re-enable command",
+   "status": "completed",
+   "code": null
+  },
+  {
+   "step": "move after the re-enable",
+   "status": "completed",
+   "code": null
+  }
+ ]
+}

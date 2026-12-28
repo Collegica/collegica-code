@@ -1,0 +1,283 @@
+{
+ "sdk_version": "0.9.2",
+ "seconds": 0.3,
+ "result": {
+  "conveyor": [
+   {
+    "step": "start the belt, door closed",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "open the door",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "start the belt, door open",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.INTERLOCK_OPEN",
+    "message": "required interlock is not closed: door_closed",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "feed a part, door open",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.INTERLOCK_OPEN",
+    "message": "required interlock is not closed: door_closed",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "reset, door still open",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.RESET_REFUSED",
+    "message": "interlock not closed: door_closed (open)",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "close the door",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "start the belt, door closed but not reset",
+    "expect": "blocked",
+    "status": "failed",
+    "code": "MHS.SAFETY.ESTOP_ENGAGED",
+    "message": "Workcell is latched; reset and clear interlocks first",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "reset",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "start the belt after the reset",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "move the gate, no permit",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.PERMIT_INVALID",
+    "message": "capability 'cap.actuation.valve.v1' requires an approved permit",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "ask for a permit to divert",
+    "expect": "works",
+    "status": "issued",
+    "code": null,
+    "message": null,
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "use that permit for the other direction",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.PERMIT_INVALID",
+    "message": "permit was issued for different input",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "ask for a fresh permit to divert",
+    "expect": "works",
+    "status": "issued",
+    "code": null,
+    "message": null,
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "move the gate with its permit",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "use the same permit again",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.PERMIT_INVALID",
+    "message": "permit was already used",
+    "state_unchanged": true,
+    "pass": true
+   }
+  ],
+  "permit_fields": {
+   "single_use": true,
+   "approvals": [
+    {
+     "principal": "mhs-python-client",
+     "method": "policy_rule"
+    }
+   ]
+  },
+  "arm": [
+   {
+    "step": "move",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "emergency stop",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "move while stopped, first try",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.ESTOP_ENGAGED",
+    "message": "device is latched by an emergency stop; reset after clearing interlocks",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "move while stopped, second try",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.ESTOP_ENGAGED",
+    "message": "device is latched by an emergency stop; reset after clearing interlocks",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "move from a new session",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.ESTOP_ENGAGED",
+    "message": "device is latched by an emergency stop; reset after clearing interlocks",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "reset, asked by the same client",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "move after the reset",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   }
+  ],
+  "lab": [
+   {
+    "step": "move",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "emergency stop",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "move while stopped, first try",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.ESTOP_ENGAGED",
+    "message": "device is latched by an emergency stop; reset after clearing interlocks",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "move while stopped, second try",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.ESTOP_ENGAGED",
+    "message": "device is latched by an emergency stop; reset after clearing interlocks",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "move from a new session",
+    "expect": "blocked",
+    "status": "rejected",
+    "code": "MHS.SAFETY.ESTOP_ENGAGED",
+    "message": "device is latched by an emergency stop; reset after clearing interlocks",
+    "state_unchanged": true,
+    "pass": true
+   },
+   {
+    "step": "reset, asked by the same client",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   },
+   {
+    "step": "move after the reset",
+    "expect": "works",
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "state_unchanged": false,
+    "pass": true
+   }
+  ],
+  "pass": true
+ }
+}

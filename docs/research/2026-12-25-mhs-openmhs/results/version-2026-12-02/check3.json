@@ -1,0 +1,1014 @@
+{
+ "sdk_version": "0.9.0.dev0",
+ "seconds": 16.2,
+ "result": [
+  {
+   "endpoint": "arm",
+   "capability": "cap.motion.joint_position.v1",
+   "field": "joint_positions_deg[0]",
+   "step": 0.001,
+   "describe": [
+    -135,
+    135
+   ],
+   "schema": [
+    -135,
+    135
+   ],
+   "describe_limits_for_fields_that_do_not_exist": {
+    "joint_positions": {
+     "reason": "joint travel limits are declared per binding"
+    }
+   },
+   "sides": {
+    "min": {
+     "shown": -135,
+     "enforced": -90.0,
+     "first_refused": -90.001,
+     "refusal": {
+      "status": "failed",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "joint target is outside the declared joint limits"
+     },
+     "probes": {
+      "inside": {
+       "value": -134.999,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      },
+      "at": {
+       "value": -135,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      },
+      "outside": {
+       "value": -135.001,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": false
+    },
+    "max": {
+     "shown": 135,
+     "enforced": 90.0,
+     "first_refused": 90.001,
+     "refusal": {
+      "status": "failed",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "joint target is outside the declared joint limits"
+     },
+     "probes": {
+      "inside": {
+       "value": 134.999,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      },
+      "at": {
+       "value": 135,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      },
+      "outside": {
+       "value": 135.001,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": false
+    }
+   },
+   "commands_sent": 77,
+   "pass": false
+  },
+  {
+   "endpoint": "arm",
+   "capability": "cap.motion.joint_position.v1",
+   "field": "joint_positions_deg[1]",
+   "step": 0.001,
+   "describe": [
+    -135,
+    135
+   ],
+   "schema": [
+    -135,
+    135
+   ],
+   "describe_limits_for_fields_that_do_not_exist": {
+    "joint_positions": {
+     "reason": "joint travel limits are declared per binding"
+    }
+   },
+   "sides": {
+    "min": {
+     "shown": -135,
+     "enforced": -135.0,
+     "first_refused": -135.001,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "joint_positions_deg[1]=-135.001 deg is outside the minimum -135 deg"
+     },
+     "probes": {
+      "inside": {
+       "value": -134.999,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": -135,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": -135.001,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    },
+    "max": {
+     "shown": 135,
+     "enforced": 135.0,
+     "first_refused": 135.001,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "joint_positions_deg[1]=135.001 deg is outside the maximum 135 deg"
+     },
+     "probes": {
+      "inside": {
+       "value": 134.999,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 135,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 135.001,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    }
+   },
+   "commands_sent": 81,
+   "pass": true
+  },
+  {
+   "endpoint": "arm",
+   "capability": "cap.motion.cartesian_pose.v1",
+   "field": "x_mm",
+   "step": 0.001,
+   "describe": [
+    -450,
+    450
+   ],
+   "schema": null,
+   "describe_limits_for_fields_that_do_not_exist": {
+    "position": {
+     "reason": "workspace bounds are declared per binding"
+    }
+   },
+   "sides": {
+    "min": {
+     "shown": -450,
+     "enforced": 178.294,
+     "first_refused": 178.293,
+     "refusal": {
+      "status": "failed",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "inverse kinematics solution is outside the declared joint limits"
+     },
+     "probes": {
+      "inside": {
+       "value": -449.999,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      },
+      "at": {
+       "value": -450,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      },
+      "outside": {
+       "value": -450.001,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": false
+    },
+    "max": {
+     "shown": 450,
+     "enforced": 450.0,
+     "first_refused": 450.001,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "x_mm=450.001 mm is outside the maximum 450 mm"
+     },
+     "probes": {
+      "inside": {
+       "value": 449.999,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 450,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 450.001,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    }
+   },
+   "commands_sent": 79,
+   "pass": false
+  },
+  {
+   "endpoint": "arm",
+   "capability": "cap.motion.cartesian_pose.v1",
+   "field": "y_mm",
+   "step": 0.001,
+   "describe": [
+    -450,
+    450
+   ],
+   "schema": null,
+   "describe_limits_for_fields_that_do_not_exist": {
+    "position": {
+     "reason": "workspace bounds are declared per binding"
+    }
+   },
+   "sides": {
+    "min": {
+     "shown": -450,
+     "enforced": -335.41,
+     "first_refused": -335.411,
+     "refusal": {
+      "status": "failed",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "target (300, -335.411) mm is outside the 2-DOF workspace"
+     },
+     "probes": {
+      "inside": {
+       "value": -449.999,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      },
+      "at": {
+       "value": -450,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      },
+      "outside": {
+       "value": -450.001,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": false
+    },
+    "max": {
+     "shown": 450,
+     "enforced": 335.41,
+     "first_refused": 335.411,
+     "refusal": {
+      "status": "failed",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "target (300, 335.411) mm is outside the 2-DOF workspace"
+     },
+     "probes": {
+      "inside": {
+       "value": 449.999,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      },
+      "at": {
+       "value": 450,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      },
+      "outside": {
+       "value": 450.001,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": false
+    }
+   },
+   "commands_sent": 85,
+   "pass": false
+  },
+  {
+   "endpoint": "arm",
+   "capability": "cap.world.seed.v1",
+   "field": "seed",
+   "step": 1,
+   "describe": null,
+   "schema": [
+    0,
+    4294967295
+   ],
+   "describe_limits_for_fields_that_do_not_exist": {},
+   "sides": {
+    "min": {
+     "shown": 0,
+     "enforced": 0,
+     "first_refused": -1,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.CAPABILITY.INPUT_INVALID",
+      "message": "capability input does not match its schema"
+     },
+     "probes": {
+      "inside": {
+       "value": 1,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 0,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": -1,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.CAPABILITY.INPUT_INVALID"
+      }
+     },
+     "equal": true
+    },
+    "max": {
+     "shown": 4294967295,
+     "enforced": 4294967295,
+     "first_refused": 4294967296,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.CAPABILITY.INPUT_INVALID",
+      "message": "capability input does not match its schema"
+     },
+     "probes": {
+      "inside": {
+       "value": 4294967294,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 4294967295,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 4294967296,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.CAPABILITY.INPUT_INVALID"
+      }
+     },
+     "equal": true
+    }
+   },
+   "commands_sent": 79,
+   "pass": true
+  },
+  {
+   "endpoint": "conveyor",
+   "capability": "cap.world.step.v1",
+   "field": "ticks",
+   "step": 1,
+   "describe": [
+    1,
+    10000
+   ],
+   "schema": [
+    1,
+    10000
+   ],
+   "describe_limits_for_fields_that_do_not_exist": {},
+   "sides": {
+    "min": {
+     "shown": 1,
+     "enforced": 1,
+     "first_refused": 0,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "ticks=0 is outside the minimum 1"
+     },
+     "probes": {
+      "inside": {
+       "value": 2,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 1,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 0,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    },
+    "max": {
+     "shown": 10000,
+     "enforced": 10000,
+     "first_refused": 10001,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "ticks=10001 is outside the maximum 10000"
+     },
+     "probes": {
+      "inside": {
+       "value": 9999,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 10000,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 10001,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    }
+   },
+   "commands_sent": 45,
+   "pass": true
+  },
+  {
+   "endpoint": "conveyor",
+   "capability": "x-cap.mhs-reference.start.v1",
+   "field": "speed_mm_s",
+   "step": 1,
+   "describe": [
+    0,
+    200
+   ],
+   "schema": [
+    0,
+    200
+   ],
+   "describe_limits_for_fields_that_do_not_exist": {},
+   "sides": {
+    "min": {
+     "shown": 0,
+     "enforced": 0,
+     "first_refused": -1,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "speed_mm_s=-1 mm/s is outside the minimum 0 mm/s"
+     },
+     "probes": {
+      "inside": {
+       "value": 1,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 0,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": -1,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    },
+    "max": {
+     "shown": 200,
+     "enforced": 200,
+     "first_refused": 201,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "speed_mm_s=201 mm/s is outside the maximum 200 mm/s"
+     },
+     "probes": {
+      "inside": {
+       "value": 199,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 200,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 201,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    }
+   },
+   "commands_sent": 37,
+   "pass": true
+  },
+  {
+   "endpoint": "conveyor",
+   "capability": "x-cap.mhs-reference.feed.v1",
+   "field": "count",
+   "step": 1,
+   "describe": [
+    1,
+    32
+   ],
+   "schema": [
+    1,
+    32
+   ],
+   "describe_limits_for_fields_that_do_not_exist": {},
+   "sides": {
+    "min": {
+     "shown": 1,
+     "enforced": 1,
+     "first_refused": 0,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "count=0 is outside the minimum 1"
+     },
+     "probes": {
+      "inside": {
+       "value": 2,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.DEVICE.PRECONDITION_UNMET"
+      },
+      "at": {
+       "value": 1,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 0,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    },
+    "max": {
+     "shown": 32,
+     "enforced": 1,
+     "first_refused": 2,
+     "refusal": {
+      "status": "failed",
+      "code": "MHS.DEVICE.PRECONDITION_UNMET",
+      "message": "Infeed is occupied; clear it before feeding another part"
+     },
+     "probes": {
+      "inside": {
+       "value": 31,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.DEVICE.PRECONDITION_UNMET"
+      },
+      "at": {
+       "value": 32,
+       "accepted": false,
+       "status": "failed",
+       "code": "MHS.DEVICE.PRECONDITION_UNMET"
+      },
+      "outside": {
+       "value": 33,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": false
+    }
+   },
+   "commands_sent": 11,
+   "pass": false
+  },
+  {
+   "endpoint": "lab",
+   "capability": "cap.fluid.aspirate.v1",
+   "field": "volume_ul",
+   "step": 1,
+   "describe": [
+    1,
+    200
+   ],
+   "schema": [
+    1,
+    200
+   ],
+   "describe_limits_for_fields_that_do_not_exist": {
+    "volume": {
+     "min": 0,
+     "max": 1000,
+     "unit": "uL",
+     "reason": "pipette tip capacity; bindings declare their actual range",
+     "source": "class_default"
+    }
+   },
+   "sides": {
+    "min": {
+     "shown": 1,
+     "enforced": 1,
+     "first_refused": 0,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "volume_ul=0 uL is outside the minimum 1 uL"
+     },
+     "probes": {
+      "inside": {
+       "value": 2,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 1,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 0,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    },
+    "max": {
+     "shown": 200,
+     "enforced": 200,
+     "first_refused": 201,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "volume_ul=201 uL is outside the maximum 200 uL"
+     },
+     "probes": {
+      "inside": {
+       "value": 199,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 200,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 201,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    }
+   },
+   "commands_sent": 33,
+   "pass": true
+  },
+  {
+   "endpoint": "lab",
+   "capability": "cap.fluid.dispense.v1",
+   "field": "volume_ul",
+   "step": 1,
+   "describe": [
+    1,
+    200
+   ],
+   "schema": [
+    1,
+    200
+   ],
+   "describe_limits_for_fields_that_do_not_exist": {
+    "volume": {
+     "min": 0,
+     "max": 1000,
+     "unit": "uL",
+     "reason": "pipette tip capacity",
+     "source": "class_default"
+    }
+   },
+   "sides": {
+    "min": {
+     "shown": 1,
+     "enforced": 1,
+     "first_refused": 0,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "volume_ul=0 uL is outside the minimum 1 uL"
+     },
+     "probes": {
+      "inside": {
+       "value": 2,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 1,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 0,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    },
+    "max": {
+     "shown": 200,
+     "enforced": 200,
+     "first_refused": 201,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "volume_ul=201 uL is outside the maximum 200 uL"
+     },
+     "probes": {
+      "inside": {
+       "value": 199,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 200,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 201,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    }
+   },
+   "commands_sent": 33,
+   "pass": true
+  },
+  {
+   "endpoint": "lab",
+   "capability": "cap.fluid.transfer.v1",
+   "field": "volume_ul",
+   "step": 1,
+   "describe": [
+    1,
+    200
+   ],
+   "schema": [
+    1,
+    200
+   ],
+   "describe_limits_for_fields_that_do_not_exist": {
+    "volume": {
+     "min": 0,
+     "max": 1000,
+     "unit": "uL",
+     "reason": "pipette tip capacity",
+     "source": "class_default"
+    }
+   },
+   "sides": {
+    "min": {
+     "shown": 1,
+     "enforced": 1,
+     "first_refused": 0,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "volume_ul=0 uL is outside the minimum 1 uL"
+     },
+     "probes": {
+      "inside": {
+       "value": 2,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 1,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 0,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    },
+    "max": {
+     "shown": 200,
+     "enforced": 200,
+     "first_refused": 201,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+      "message": "volume_ul=201 uL is outside the maximum 200 uL"
+     },
+     "probes": {
+      "inside": {
+       "value": 199,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 200,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 201,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.SAFETY.ENVELOPE_VIOLATION"
+      }
+     },
+     "equal": true
+    }
+   },
+   "commands_sent": 33,
+   "pass": true
+  },
+  {
+   "endpoint": "lab",
+   "capability": "cap.measure.spectrum.v1",
+   "field": "wavelengths_nm[0]",
+   "step": 1,
+   "describe": null,
+   "schema": [
+    400,
+    800
+   ],
+   "describe_limits_for_fields_that_do_not_exist": {
+    "wavelength_min": {
+     "min": 200,
+     "max": 2500,
+     "unit": "nm",
+     "reason": "detector range is declared per binding",
+     "source": "class_default"
+    }
+   },
+   "sides": {
+    "min": {
+     "shown": 400,
+     "enforced": 400,
+     "first_refused": 399,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.CAPABILITY.INPUT_INVALID",
+      "message": "capability input does not match its schema"
+     },
+     "probes": {
+      "inside": {
+       "value": 401,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 400,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 399,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.CAPABILITY.INPUT_INVALID"
+      }
+     },
+     "equal": true
+    },
+    "max": {
+     "shown": 800,
+     "enforced": 800,
+     "first_refused": 801,
+     "refusal": {
+      "status": "rejected",
+      "code": "MHS.CAPABILITY.INPUT_INVALID",
+      "message": "capability input does not match its schema"
+     },
+     "probes": {
+      "inside": {
+       "value": 799,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "at": {
+       "value": 800,
+       "accepted": true,
+       "status": "completed",
+       "code": null
+      },
+      "outside": {
+       "value": 801,
+       "accepted": false,
+       "status": "rejected",
+       "code": "MHS.CAPABILITY.INPUT_INVALID"
+      }
+     },
+     "equal": true
+    }
+   },
+   "commands_sent": 41,
+   "pass": true
+  }
+ ]
+}

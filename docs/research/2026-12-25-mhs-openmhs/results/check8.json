@@ -1,0 +1,62 @@
+{
+ "sdk_version": "0.9.2",
+ "seconds": 0.1,
+ "result": [
+  {
+   "device": "robot/arm-2dof",
+   "mode": "simulated",
+   "fidelity_level": "F0",
+   "gaps": [
+    "Planar 2-DOF rigid-link kinematics only: no dynamics, inertia, gravity or contact",
+    "Cartesian targets that need an elbow flip may be rejected by joint limits"
+   ],
+   "hardware_session": "MHS.SESSION.MODE_MISMATCH",
+   "pass": true
+  },
+  {
+   "device": "lab/conveyor-workcell",
+   "mode": "simulated",
+   "fidelity_level": "F0",
+   "gaps": [
+    "No contact physics",
+    "No sensor noise model",
+    "Parts are points, not rigid bodies",
+    "The safety door and e-stop are simulated, not a safety-rated channel"
+   ],
+   "hardware_session": "MHS.SESSION.MODE_MISMATCH",
+   "pass": true
+  },
+  {
+   "device": "lab/liquid-handler",
+   "mode": "simulated",
+   "fidelity_level": "F0",
+   "gaps": [
+    "Analytic fluid bookkeeping only: no viscosity, bubbles, droplet formation or evaporation",
+    "No cross-contamination model",
+    "Shared plate state is restored per device, not atomically across the endpoint"
+   ],
+   "hardware_session": "MHS.SESSION.MODE_MISMATCH",
+   "pass": true
+  },
+  {
+   "device": "lab/plate-reader",
+   "mode": "simulated",
+   "fidelity_level": "F0",
+   "gaps": [
+    "Analytic photometry only: no optical noise, stray light or path-length variation"
+   ],
+   "hardware_session": "MHS.SESSION.MODE_MISMATCH",
+   "pass": true
+  },
+  {
+   "device": "lab/sample-mover",
+   "mode": "simulated",
+   "fidelity_level": "F0",
+   "gaps": [
+    "Point-to-point transfer only: no trajectory dynamics or collision geometry"
+   ],
+   "hardware_session": "MHS.SESSION.MODE_MISMATCH",
+   "pass": true
+  }
+ ]
+}

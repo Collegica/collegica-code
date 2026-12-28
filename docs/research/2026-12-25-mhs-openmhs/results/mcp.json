@@ -1,0 +1,308 @@
+{
+ "arm": {
+  "tools": [
+   "mhs__devices",
+   "mhs__inspect",
+   "mhs__read",
+   "mhs__safety",
+   "mhs__operations",
+   "mhs__evidence",
+   "mhs__estop",
+   "mhs__robot_arm_2dof__motion_cartesian_pos_529c54",
+   "mhs__robot_arm_2dof__motion_home",
+   "mhs__robot_arm_2dof__motion_joint_positio_288cd9",
+   "mhs__robot_arm_2dof__motion_stop",
+   "mhs__robot_arm_2dof__world_restore",
+   "mhs__robot_arm_2dof__world_seed",
+   "mhs__robot_arm_2dof__world_snapshot",
+   "mhs__robot_arm_2dof__world_state"
+  ],
+  "tool": "mhs__robot_arm_2dof__motion_joint_positio_288cd9",
+  "description": "Move the arm to a joint-space target. Move both joints to an absolute joint-space target (degrees); bounds are enforced as a safety envelope. Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: Planar 2-DOF rigid-link kinematics only: no dynamics, inertia, gravity or con...; Cartesian targets that need an elbow flip may be rejected by joint limits. Enforced limits (the endpoint refuses anything outside them with MHS.SAFETY.ENVELOPE_VIOLATION and a receipt): joint_positions_deg -135..135 deg (joint travel limits). Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability cap.motion.joint_position.v1 on device mhs://localhost/arm/robot/arm-2dof.",
+  "input_descriptions": {
+   "command_id": "Optional idempotency key: reuse the same value to retry this exact call and the endpoint returns the first receipt instead of acting twice. Any string; a value that is not a ULID is mapped to a deterministic ULID for this tool.",
+   "deadline_ms": "Optional time to wait for the receipt. Unit: ms. It bounds the wait only; it never cancels the command.",
+   "expected_revision": "Optional resource revision (a count, unit 1) the call expects; a different current revision refuses the call without effect.",
+   "joint_positions_deg": "Array of number, required. Unit: deg. Endpoint-enforced limit: -135..135 deg (joint travel limits).",
+   "permit_id": "Optional permit id for a capability that requires approval; only the operator can issue one.",
+   "session_id": "Optional; leave it out: the connector opens, renews and closes MHS sessions itself. A session this connector did not open is refused (MHS.SESSION.UNKNOWN)."
+  },
+  "input_schema": {
+   "required": [
+    "joint_positions_deg"
+   ],
+   "additionalProperties": null
+  },
+  "calls": [
+   {
+    "case": "ordinary move",
+    "arguments": {
+     "joint_positions_deg": [
+      10,
+      20
+     ]
+    },
+    "isError": false,
+    "receipt_status": "completed",
+    "code": null,
+    "text": null,
+    "output": {
+     "determinism": "exact",
+     "joint_mdeg": [
+      10000,
+      20000
+     ],
+     "pose_um": [
+      419407,
+      143412
+     ],
+     "reached": true,
+     "seed": 0
+    }
+   },
+   {
+    "case": "too high",
+    "arguments": {
+     "joint_positions_deg": [
+      200,
+      0
+     ]
+    },
+    "isError": false,
+    "receipt_status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "text": null,
+    "output": null
+   },
+   {
+    "case": "inside the shown range, joint 1 at 135",
+    "arguments": {
+     "joint_positions_deg": [
+      135,
+      0
+     ]
+    },
+    "isError": false,
+    "receipt_status": "failed",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "text": null,
+    "output": null
+   },
+   {
+    "case": "text for a number",
+    "arguments": {
+     "joint_positions_deg": [
+      "10",
+      20
+     ]
+    },
+    "isError": true,
+    "receipt_status": null,
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "text": "MHS.CAPABILITY.INPUT_INVALID: $.joint_positions_deg[0]: expected number, got string (nothing was sent to the device; fix the arguments and call again)",
+    "output": null
+   },
+   {
+    "case": "missing field",
+    "arguments": {},
+    "isError": true,
+    "receipt_status": null,
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "text": "MHS.CAPABILITY.INPUT_INVALID: $: missing required property 'joint_positions_deg' (nothing was sent to the device; fix the arguments and call again)",
+    "output": null
+   },
+   {
+    "case": "one joint only",
+    "arguments": {
+     "joint_positions_deg": [
+      10
+     ]
+    },
+    "isError": true,
+    "receipt_status": null,
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "text": "MHS.CAPABILITY.INPUT_INVALID: $.joint_positions_deg: array has fewer than minItems 2 (got 1) (nothing was sent to the device; fix the arguments and call again)",
+    "output": null
+   },
+   {
+    "case": "unknown extra field",
+    "arguments": {
+     "joint_positions_deg": [
+      10,
+      20
+     ],
+     "speed_limit": 5
+    },
+    "isError": false,
+    "receipt_status": "completed",
+    "code": null,
+    "text": null,
+    "output": {
+     "determinism": "exact",
+     "joint_mdeg": [
+      10000,
+      20000
+     ],
+     "pose_um": [
+      419407,
+      143412
+     ],
+     "reached": true,
+     "seed": 0
+    }
+   },
+   {
+    "case": "stale revision",
+    "arguments": {
+     "joint_positions_deg": [
+      10,
+      20
+     ],
+     "expected_revision": 99
+    },
+    "isError": false,
+    "receipt_status": "rejected",
+    "code": "MHS.CONFLICT.REVISION",
+    "text": null,
+    "output": null
+   },
+   {
+    "case": "deadline of 0 ms",
+    "arguments": {
+     "joint_positions_deg": [
+      10,
+      20
+     ],
+     "deadline_ms": 0
+    },
+    "isError": false,
+    "receipt_status": "completed",
+    "code": null,
+    "text": null,
+    "output": {
+     "determinism": "exact",
+     "joint_mdeg": [
+      10000,
+      20000
+     ],
+     "pose_um": [
+      419407,
+      143412
+     ],
+     "reached": true,
+     "seed": 0
+    }
+   }
+  ],
+  "pose_tool_description": "Move the end effector to a cartesian pose. Move the end effector to a planar cartesian target using closed-form inverse kinematics. Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: Planar 2-DOF rigid-link kinematics only: no dynamics, inertia, gravity or con...; Cartesian targets that need an elbow flip may be rejected by joint limits. Enforced limits (the endpoint refuses anything outside them with MHS.SAFETY.ENVELOPE_VIOLATION and a receipt): x_mm -450..450 mm (workspace); y_mm -450..450 mm (workspace). Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability cap.motion.cartesian_pose.v1 on device mhs://localhost/arm/robot/arm-2dof.",
+  "reset_or_permit_tool_offered": []
+ },
+ "conveyor": {
+  "tools": [
+   "mhs__devices",
+   "mhs__inspect",
+   "mhs__read",
+   "mhs__safety",
+   "mhs__operations",
+   "mhs__evidence",
+   "mhs__estop",
+   "mhs__lab_conveyor_workcell__actuation_valve",
+   "mhs__lab_conveyor_workcell__mhs_reference_feed",
+   "mhs__lab_conveyor_workcell__mhs_reference_start",
+   "mhs__lab_conveyor_workcell__motion_stop",
+   "mhs__lab_conveyor_workcell__world_restore",
+   "mhs__lab_conveyor_workcell__world_snapshot",
+   "mhs__lab_conveyor_workcell__world_state",
+   "mhs__lab_conveyor_workcell__world_step"
+  ],
+  "tool": "mhs__lab_conveyor_workcell__mhs_reference_start",
+  "description": "Start the conveyor drive (reference extension). Start the conveyor drive at a bounded integer speed in mm/s. Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: No contact physics; No sensor noise model. Enforced limits (the endpoint refuses anything outside them with MHS.SAFETY.ENVELOPE_VIOLATION and a receipt): speed_mm_s 0..200 mm/s (bounded reference speed). Interlocks that must read closed: door_closed (Safety door is closed). Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability x-cap.mhs-reference.start.v1 on device mhs://localhost/conveyor/lab/conveyor-workcell.",
+  "input_descriptions": {
+   "command_id": "Optional idempotency key: reuse the same value to retry this exact call and the endpoint returns the first receipt instead of acting twice. Any string; a value that is not a ULID is mapped to a deterministic ULID for this tool.",
+   "deadline_ms": "Optional time to wait for the receipt. Unit: ms. It bounds the wait only; it never cancels the command.",
+   "expected_revision": "Optional resource revision (a count, unit 1) the call expects; a different current revision refuses the call without effect.",
+   "permit_id": "Optional permit id for a capability that requires approval; only the operator can issue one.",
+   "session_id": "Optional; leave it out: the connector opens, renews and closes MHS sessions itself. A session this connector did not open is refused (MHS.SESSION.UNKNOWN).",
+   "speed_mm_s": "Integer, optional. Unit: mm/s. Endpoint-enforced limit: 0..200 mm/s (bounded reference speed)."
+  },
+  "input_schema": {
+   "required": null,
+   "additionalProperties": null
+  },
+  "calls": [
+   {
+    "case": "ordinary start",
+    "arguments": {
+     "speed_mm_s": 50
+    },
+    "isError": false,
+    "receipt_status": "completed",
+    "code": null,
+    "text": null,
+    "output": {
+     "drive": "running",
+     "velocity_mm_s": 50
+    }
+   },
+   {
+    "case": "too high",
+    "arguments": {
+     "speed_mm_s": 250
+    },
+    "isError": false,
+    "receipt_status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "text": null,
+    "output": null
+   },
+   {
+    "case": "text for a number",
+    "arguments": {
+     "speed_mm_s": "50"
+    },
+    "isError": true,
+    "receipt_status": null,
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "text": "MHS.CAPABILITY.INPUT_INVALID: $.speed_mm_s: expected integer, got string (nothing was sent to the device; fix the arguments and call again)",
+    "output": null
+   },
+   {
+    "case": "missing field",
+    "arguments": {},
+    "isError": false,
+    "receipt_status": "completed",
+    "code": null,
+    "text": null,
+    "output": {
+     "drive": "running",
+     "velocity_mm_s": 50
+    }
+   },
+   {
+    "case": "misspelled field",
+    "arguments": {
+     "speed": 10
+    },
+    "isError": false,
+    "receipt_status": "completed",
+    "code": null,
+    "text": null,
+    "output": {
+     "drive": "running",
+     "velocity_mm_s": 50
+    }
+   }
+  ],
+  "all_descriptions": {
+   "mhs__lab_conveyor_workcell__actuation_valve": "Set the diverter gate. Move the diverter gate so parts route to the main line or the divert bin. Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: No contact physics; No sensor noise model. Enforced limits (the endpoint refuses anything outside them with MHS.SAFETY.ENVELOPE_VIOLATION and a receipt): gate one of main, divert (two-position gate). Interlocks that must read closed: door_closed (Safety door is closed). Requires an approved MHS permit (permit_id); only the operator can issue one. Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability cap.actuation.valve.v1 on device mhs://localhost/conveyor/lab/conveyor-workcell.",
+   "mhs__lab_conveyor_workcell__mhs_reference_feed": "Feed parts onto the conveyor infeed (reference extension). Place parts on the infeed when the infeed zone is clear, up to a bounded count. Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: No contact physics; No sensor noise model. Enforced limits (the endpoint refuses anything outside them with MHS.SAFETY.ENVELOPE_VIOLATION and a receipt): count 1..32 (bounded feed batch). Interlocks that must read closed: door_closed (Safety door is closed). Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability x-cap.mhs-reference.feed.v1 on device mhs://localhost/conveyor/lab/conveyor-workcell.",
+   "mhs__lab_conveyor_workcell__mhs_reference_start": "Start the conveyor drive (reference extension). Start the conveyor drive at a bounded integer speed in mm/s. Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: No contact physics; No sensor noise model. Enforced limits (the endpoint refuses anything outside them with MHS.SAFETY.ENVELOPE_VIOLATION and a receipt): speed_mm_s 0..200 mm/s (bounded reference speed). Interlocks that must read closed: door_closed (Safety door is closed). Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability x-cap.mhs-reference.start.v1 on device mhs://localhost/conveyor/lab/conveyor-workcell.",
+   "mhs__lab_conveyor_workcell__motion_stop": "Stop the conveyor in its safe state. Stop the conveyor drive and return the diverter gate to the main position (declared safe state). Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: No contact physics; No sensor noise model. Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability cap.motion.stop.v1 on device mhs://localhost/conveyor/lab/conveyor-workcell.",
+   "mhs__lab_conveyor_workcell__world_restore": "Restore a deterministic snapshot. Restore a previously taken snapshot; only valid on simulated/replay endpoints. Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: No contact physics; No sensor noise model. Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability cap.world.restore.v1 on device mhs://localhost/conveyor/lab/conveyor-workcell.",
+   "mhs__lab_conveyor_workcell__world_snapshot": "Take a deterministic snapshot. Return a snapshot of the normative workcell state for later exact restore. Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: No contact physics; No sensor noise model. Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability cap.world.snapshot.v1 on device mhs://localhost/conveyor/lab/conveyor-workcell.",
+   "mhs__lab_conveyor_workcell__world_state": "Read the complete world state. Read the complete conveyor workcell state document without mutating it. Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: No contact physics; No sensor noise model. Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability cap.world.state.v1 on device mhs://localhost/conveyor/lab/conveyor-workcell.",
+   "mhs__lab_conveyor_workcell__world_step": "Advance the simulated workcell. Advance the deterministic integer workcell simulation by whole 1 ms ticks. Mode: simulated. Risk: R1. Determinism: exact. Fidelity gaps: No contact physics; No sensor noise model. Enforced limits (the endpoint refuses anything outside them with MHS.SAFETY.ENVELOPE_VIOLATION and a receipt): ticks 1..10000 (bounded step to keep calls bounded). Interlocks that must read closed: door_closed (Safety door is closed). Not a safety-rated channel (MHS.SAFETY.NOT_CERTIFIED); a hardware e-stop remains mandatory. MHS capability cap.world.step.v1 on device mhs://localhost/conveyor/lab/conveyor-workcell."
+  },
+  "reset_or_permit_tool_offered": []
+ }
+}

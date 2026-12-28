@@ -1,0 +1,2278 @@
+{
+ "sdk_version": "0.9.2",
+ "seconds": 1.7,
+ "result": {
+  "scored": 45,
+  "passed": 37,
+  "rows": [
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "too high",
+    "input": {
+     "joint_positions_deg": [
+      200,
+      0
+     ]
+    },
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "joint_positions_deg[0]=200 deg is outside the maximum 135 deg",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "too low",
+    "input": {
+     "joint_positions_deg": [
+      0,
+      -200
+     ]
+    },
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "joint_positions_deg[1]=-200 deg is outside the minimum -135 deg",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "text for a number",
+    "input": {
+     "joint_positions_deg": [
+      "10",
+      20
+     ]
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "true for a number",
+    "input": {
+     "joint_positions_deg": [
+      true,
+      20
+     ]
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "empty value",
+    "input": {
+     "joint_positions_deg": null
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "missing field",
+    "input": {},
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "one joint only",
+    "input": {
+     "joint_positions_deg": [
+      10
+     ]
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "unknown extra field",
+    "input": {
+     "joint_positions_deg": [
+      10,
+      20
+     ],
+     "speed_limit": 5
+    },
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "scored": true,
+    "refused": false,
+    "state_unchanged": false,
+    "changed": {
+     "robot/arm-2dof#arm": {
+      "joint_mdeg": [
+       [
+        0,
+        0
+       ],
+       [
+        10000,
+        20000
+       ]
+      ],
+      "joint_deg": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        10.0,
+        20.0
+       ]
+      ],
+      "pose_um": [
+       [
+        450000,
+        0
+       ],
+       [
+        419407,
+        143412
+       ]
+      ],
+      "pose_mm": [
+       [
+        450.0,
+        0.0
+       ],
+       [
+        419.407,
+        143.412
+       ]
+      ],
+      "mode": [
+       "idle",
+       "moving"
+      ],
+      "moves": [
+       0,
+       1
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "not a number",
+    "input": {
+     "joint_positions_deg": [
+      "NaN",
+      20
+     ]
+    },
+    "status": "error",
+    "code": "MHS.PROTOCOL.PARSE_ERROR",
+    "message": "MHS.PROTOCOL.PARSE_ERROR: NaN and Infinity are not valid JSON numbers",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "huge",
+    "input": {
+     "joint_positions_deg": [
+      1e+308,
+      0
+     ]
+    },
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "joint_positions_deg[0]=1e+308 deg is outside the maximum 135 deg",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "stale revision",
+    "input": {
+     "joint_positions_deg": [
+      10,
+      20
+     ]
+    },
+    "status": "rejected",
+    "code": "MHS.CONFLICT.REVISION",
+    "message": "expected revision 99 but current revision is 0",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {
+     "expected_revision": 99
+    }
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "deadline of 0 ms",
+    "input": {
+     "joint_positions_deg": [
+      10,
+      20
+     ]
+    },
+    "status": "error",
+    "code": "MHS.PROTOCOL.DEADLINE_INVALID",
+    "message": "MHS.PROTOCOL.DEADLINE_INVALID: blocking methods require an integer deadline_ms >= 1",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {
+     "deadline_ms": 0
+    }
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "deadline of 1 ms",
+    "input": {
+     "joint_positions_deg": [
+      10,
+      20
+     ]
+    },
+    "status": "unknown",
+    "code": "MHS.OUTCOME.TIMEOUT",
+    "message": "no outcome within the 1 ms deadline; the command keeps running and its final receipt replaces this one",
+    "scored": true,
+    "refused": false,
+    "state_unchanged": false,
+    "changed": {
+     "robot/arm-2dof#arm": {
+      "joint_mdeg": [
+       [
+        0,
+        0
+       ],
+       [
+        10000,
+        20000
+       ]
+      ],
+      "joint_deg": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        10.0,
+        20.0
+       ]
+      ],
+      "pose_um": [
+       [
+        450000,
+        0
+       ],
+       [
+        419407,
+        143412
+       ]
+      ],
+      "pose_mm": [
+       [
+        450.0,
+        0.0
+       ],
+       [
+        419.407,
+        143.412
+       ]
+      ],
+      "mode": [
+       "idle",
+       "moving"
+      ],
+      "moves": [
+       0,
+       1
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {
+     "deadline_ms": 1
+    }
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "device that does not exist",
+    "input": {
+     "joint_positions_deg": [
+      10,
+      20
+     ]
+    },
+    "status": "error",
+    "code": "MHS.DEVICE.UNKNOWN",
+    "message": "MHS.DEVICE.UNKNOWN: unknown device 'mhs://localhost:7400/no/such-device'",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {
+     "device_id": "mhs://localhost:7400/no/such-device"
+    }
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "session asks for real hardware",
+    "input": {},
+    "status": "error",
+    "code": "MHS.SESSION.MODE_MISMATCH",
+    "message": "MHS.SESSION.MODE_MISMATCH: session mode 'hardware' does not match device mode 'simulated'",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "too high",
+    "input": {
+     "speed_mm_s": 250
+    },
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "speed_mm_s=250 mm/s is outside the maximum 200 mm/s",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "too low",
+    "input": {
+     "speed_mm_s": -1
+    },
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "speed_mm_s=-1 mm/s is outside the minimum 0 mm/s",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "text for a number",
+    "input": {
+     "speed_mm_s": "50"
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "true for a number",
+    "input": {
+     "speed_mm_s": true
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "empty value",
+    "input": {
+     "speed_mm_s": null
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "missing field",
+    "input": {},
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "scored": true,
+    "refused": false,
+    "state_unchanged": false,
+    "changed": {
+     "lab/conveyor-workcell#workcell": {
+      "velocity_mm_s": [
+       0,
+       50
+      ],
+      "drive": [
+       "stopped",
+       "running"
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "misspelled field",
+    "input": {
+     "speed": 10
+    },
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "scored": true,
+    "refused": false,
+    "state_unchanged": false,
+    "changed": {
+     "lab/conveyor-workcell#workcell": {
+      "velocity_mm_s": [
+       0,
+       50
+      ],
+      "drive": [
+       "stopped",
+       "running"
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "unknown extra field",
+    "input": {
+     "speed_mm_s": 50,
+     "speed_limit": 5
+    },
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "scored": true,
+    "refused": false,
+    "state_unchanged": false,
+    "changed": {
+     "lab/conveyor-workcell#workcell": {
+      "velocity_mm_s": [
+       0,
+       50
+      ],
+      "drive": [
+       "stopped",
+       "running"
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "not a number",
+    "input": {
+     "speed_mm_s": "NaN"
+    },
+    "status": "error",
+    "code": "MHS.PROTOCOL.PARSE_ERROR",
+    "message": "MHS.PROTOCOL.PARSE_ERROR: NaN and Infinity are not valid JSON numbers",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "huge",
+    "input": {
+     "speed_mm_s": 1e+308
+    },
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "speed_mm_s=1e+308 mm/s is outside the maximum 200 mm/s",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "stale revision",
+    "input": {
+     "speed_mm_s": 50
+    },
+    "status": "rejected",
+    "code": "MHS.CONFLICT.REVISION",
+    "message": "expected revision 99 but current revision is 0",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {
+     "expected_revision": 99
+    }
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "deadline of 0 ms",
+    "input": {
+     "speed_mm_s": 50
+    },
+    "status": "error",
+    "code": "MHS.PROTOCOL.DEADLINE_INVALID",
+    "message": "MHS.PROTOCOL.DEADLINE_INVALID: blocking methods require an integer deadline_ms >= 1",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {
+     "deadline_ms": 0
+    }
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "deadline of 1 ms",
+    "input": {
+     "speed_mm_s": 50
+    },
+    "status": "unknown",
+    "code": "MHS.OUTCOME.TIMEOUT",
+    "message": "no outcome within the 1 ms deadline; the command keeps running and its final receipt replaces this one",
+    "scored": true,
+    "refused": false,
+    "state_unchanged": false,
+    "changed": {
+     "lab/conveyor-workcell#workcell": {
+      "velocity_mm_s": [
+       0,
+       50
+      ],
+      "drive": [
+       "stopped",
+       "running"
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {
+     "deadline_ms": 1
+    }
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "device that does not exist",
+    "input": {
+     "speed_mm_s": 50
+    },
+    "status": "error",
+    "code": "MHS.DEVICE.UNKNOWN",
+    "message": "MHS.DEVICE.UNKNOWN: unknown device 'mhs://localhost:7400/no/such-device'",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {
+     "device_id": "mhs://localhost:7400/no/such-device"
+    }
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "session asks for real hardware",
+    "input": {},
+    "status": "error",
+    "code": "MHS.SESSION.MODE_MISMATCH",
+    "message": "MHS.SESSION.MODE_MISMATCH: session mode 'hardware' does not match device mode 'simulated'",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "too high",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": 201
+    },
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "volume_ul=201 uL is outside the maximum 200 uL",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "too low",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": 0
+    },
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "volume_ul=0 uL is outside the minimum 1 uL",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "text for a number",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": "10"
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "true for a number",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": true
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "empty value",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": null
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "missing field",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1"
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "well that does not exist",
+    "input": {
+     "source_well": "Z99",
+     "destination_well": "B1",
+     "volume_ul": 10
+    },
+    "status": "failed",
+    "code": "MHS.DEVICE.PRECONDITION_UNMET",
+    "message": "well 'Z99' does not exist on 'plate-001'",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "unknown extra field",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": 10,
+     "speed_limit": 5
+    },
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "scored": true,
+    "refused": false,
+    "state_unchanged": false,
+    "changed": {
+     "lab/liquid-handler#pipette": {
+      "tips_remaining": [
+       7,
+       6
+      ],
+      "tips_used": [
+       0,
+       1
+      ],
+      "cycles": [
+       0,
+       1
+      ],
+      "mode": [
+       "idle",
+       "dispensed"
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     },
+     "lab/liquid-handler#plate": {
+      "wells": [
+       {
+        "A1": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A2": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A3": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A4": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A5": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A6": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "A8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        }
+       },
+       {
+        "A1": {
+         "volume_ul": 140,
+         "max_volume_ul": 200
+        },
+        "A2": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A3": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A4": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A5": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A6": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "A8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B1": {
+         "volume_ul": 10,
+         "max_volume_ul": 200
+        },
+        "B2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        }
+       }
+      ],
+      "transfers": [
+       0,
+       1
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     },
+     "lab/sample-mover#bench": {
+      "transfers": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "not a number",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": "NaN"
+    },
+    "status": "error",
+    "code": "MHS.PROTOCOL.PARSE_ERROR",
+    "message": "MHS.PROTOCOL.PARSE_ERROR: NaN and Infinity are not valid JSON numbers",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "huge",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": 1e+308
+    },
+    "status": "rejected",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "volume_ul=1e+308 uL is outside the maximum 200 uL",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "stale revision",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": 10
+    },
+    "status": "rejected",
+    "code": "MHS.CONFLICT.REVISION",
+    "message": "expected revision 99 but current revision is 0",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {
+     "expected_revision": 99
+    }
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "deadline of 0 ms",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": 10
+    },
+    "status": "error",
+    "code": "MHS.PROTOCOL.DEADLINE_INVALID",
+    "message": "MHS.PROTOCOL.DEADLINE_INVALID: blocking methods require an integer deadline_ms >= 1",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {
+     "deadline_ms": 0
+    }
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "deadline of 1 ms",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": 10
+    },
+    "status": "unknown",
+    "code": "MHS.OUTCOME.TIMEOUT",
+    "message": "no outcome within the 1 ms deadline; the command keeps running and its final receipt replaces this one",
+    "scored": true,
+    "refused": false,
+    "state_unchanged": false,
+    "changed": {
+     "lab/liquid-handler#pipette": {
+      "tips_remaining": [
+       7,
+       6
+      ],
+      "tips_used": [
+       0,
+       1
+      ],
+      "cycles": [
+       0,
+       1
+      ],
+      "mode": [
+       "idle",
+       "dispensed"
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     },
+     "lab/liquid-handler#plate": {
+      "wells": [
+       {
+        "A1": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A2": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A3": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A4": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A5": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A6": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "A8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        }
+       },
+       {
+        "A1": {
+         "volume_ul": 140,
+         "max_volume_ul": 200
+        },
+        "A2": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A3": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A4": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A5": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A6": {
+         "volume_ul": 150,
+         "max_volume_ul": 200
+        },
+        "A7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "A8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B1": {
+         "volume_ul": 10,
+         "max_volume_ul": 200
+        },
+        "B2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "B8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "C8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "D8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "E8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "F8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "G8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H1": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H2": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H3": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H4": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H5": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H6": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H7": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        },
+        "H8": {
+         "volume_ul": 0,
+         "max_volume_ul": 200
+        }
+       }
+      ],
+      "transfers": [
+       0,
+       1
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     },
+     "lab/sample-mover#bench": {
+      "transfers": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {
+     "deadline_ms": 1
+    }
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "device that does not exist",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": 10
+    },
+    "status": "error",
+    "code": "MHS.DEVICE.UNKNOWN",
+    "message": "MHS.DEVICE.UNKNOWN: unknown device 'mhs://localhost:7400/no/such-device'",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {
+     "device_id": "mhs://localhost:7400/no/such-device"
+    }
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "session asks for real hardware",
+    "input": {},
+    "status": "error",
+    "code": "MHS.SESSION.MODE_MISMATCH",
+    "message": "MHS.SESSION.MODE_MISMATCH: session mode 'hardware' does not match device mode 'simulated'",
+    "scored": true,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.feed.v1",
+    "case": "observed: feed 2 parts, inside the shown 1 to 32",
+    "input": {
+     "count": 2
+    },
+    "status": "failed",
+    "code": "MHS.DEVICE.PRECONDITION_UNMET",
+    "message": "Infeed is occupied; clear it before feeding another part",
+    "scored": false,
+    "refused": true,
+    "state_unchanged": false,
+    "changed": {
+     "lab/conveyor-workcell#workcell": {
+      "parts": [
+       [],
+       [
+        {
+         "id": "P0000",
+         "position_mm": 0,
+         "position_um": 0,
+         "route": "main"
+        }
+       ]
+      ],
+      "part_seq": [
+       0,
+       1
+      ],
+      "sensors": [
+       {
+        "infeed": "clear",
+        "diverter": "clear"
+       },
+       {
+        "infeed": "part",
+        "diverter": "clear"
+       }
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.joint_position.v1",
+    "case": "unit slip: 1.57 rad sent as degrees",
+    "input": {
+     "joint_positions_deg": [
+      1.57,
+      0
+     ]
+    },
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "scored": false,
+    "refused": false,
+    "state_unchanged": false,
+    "changed": {
+     "robot/arm-2dof#arm": {
+      "joint_mdeg": [
+       [
+        0,
+        0
+       ],
+       [
+        1570,
+        0
+       ]
+      ],
+      "joint_deg": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        1.57,
+        0.0
+       ]
+      ],
+      "pose_um": [
+       [
+        450000,
+        0
+       ],
+       [
+        449831,
+        12329
+       ]
+      ],
+      "pose_mm": [
+       [
+        450.0,
+        0.0
+       ],
+       [
+        449.831,
+        12.329
+       ]
+      ],
+      "mode": [
+       "idle",
+       "moving"
+      ],
+      "moves": [
+       0,
+       1
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {}
+   },
+   {
+    "endpoint": "arm",
+    "capability": "cap.motion.cartesian_pose.v1",
+    "case": "unit slip: 0.3 m sent as millimetres",
+    "input": {
+     "x_mm": 0.3,
+     "y_mm": 0
+    },
+    "status": "failed",
+    "code": "MHS.SAFETY.ENVELOPE_VIOLATION",
+    "message": "target (0.3, 0) mm is outside the 2-DOF workspace",
+    "scored": false,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "lab",
+    "capability": "cap.fluid.transfer.v1",
+    "case": "unit slip: 0.1 mL sent as microlitres",
+    "input": {
+     "source_well": "A1",
+     "destination_well": "B1",
+     "volume_ul": 0.1
+    },
+    "status": "rejected",
+    "code": "MHS.CAPABILITY.INPUT_INVALID",
+    "message": "capability input does not match its schema",
+    "scored": false,
+    "refused": true,
+    "state_unchanged": true,
+    "changed": {},
+    "options": {}
+   },
+   {
+    "endpoint": "conveyor",
+    "capability": "x-cap.mhs-reference.start.v1",
+    "case": "unit slip: 6 m/min (100 mm/s) sent as mm/s",
+    "input": {
+     "speed_mm_s": 6
+    },
+    "status": "completed",
+    "code": null,
+    "message": null,
+    "scored": false,
+    "refused": false,
+    "state_unchanged": false,
+    "changed": {
+     "lab/conveyor-workcell#workcell": {
+      "velocity_mm_s": [
+       0,
+       6
+      ],
+      "drive": [
+       "stopped",
+       "running"
+      ],
+      "(revision)": [
+       0,
+       1
+      ]
+     }
+    },
+    "options": {}
+   }
+  ]
+ }
+}

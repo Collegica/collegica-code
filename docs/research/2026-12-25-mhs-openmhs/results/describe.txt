@@ -1,0 +1,69 @@
+mhs://localhost:7400/robot/arm-2dof  2-DOF planar arm (simulated)
+  mode: simulated   risk: R1
+  trust: not certified (MHS.SAFETY.NOT_CERTIFIED); conformance claimed: none
+  e-stop: software, latching, physical No physical e-stop exists on a simulated arm; MHS never replaces one.
+  safe state: Arm stationary at its current pose; no further motion (by cap.motion.stop.v1)
+  capabilities:
+    invoke  cap.motion.joint_position.v1  [arm]  limits: joint_positions; joint_positions_deg -135..135 deg
+    invoke  cap.motion.cartesian_pose.v1  [arm]  limits: position; x_mm -450..450 mm; y_mm -450..450 mm
+    invoke  cap.motion.home.v1  [arm]
+    invoke  cap.motion.stop.v1  [arm]
+    read    cap.world.state.v1  [arm]
+    invoke  cap.world.snapshot.v1  [arm]
+    invoke  cap.world.restore.v1  [arm]
+    write   cap.world.seed.v1  [arm]
+  fidelity: analytic F0, determinism exact; gaps: Planar 2-DOF rigid-link kinematics only: no dynamics, inertia, gravity or contact; Cartesian targets that need an elbow flip may be rejected by joint limits
+
+mhs://localhost:7400/lab/conveyor-workcell  Deterministic conveyor workcell (simulated)
+  mode: simulated   risk: R1
+  trust: not certified (MHS.SAFETY.NOT_CERTIFIED); conformance claimed: none
+  e-stop: software, latching, physical No physical e-stop exists on a simulated workcell; MHS never replaces one.
+  safe state: Conveyor stopped, diverter gate in main position, no parts moving (by cap.motion.stop.v1)
+  interlock: door_closed (needed by cap.actuation.*, cap.actuation.*, cap.world.step.v1, x-cap.mhs-reference.start.v1, x-cap.mhs-reference.feed.v1, cap.world.step.v1, cap.actuation.valve.v1, x-cap.mhs-reference.feed.v1)
+  capabilities:
+    invoke  cap.world.step.v1  [workcell]  limits: ticks 1..10000
+    read    cap.world.state.v1  [workcell]
+    write   cap.actuation.valve.v1  [workcell]  limits: gate in ["main", "divert"]  (permit)
+    invoke  cap.motion.stop.v1  [workcell]
+    invoke  cap.world.snapshot.v1  [workcell]
+    invoke  cap.world.restore.v1  [workcell]
+    invoke  x-cap.mhs-reference.start.v1  [workcell]  limits: speed_mm_s 0..200 mm/s
+    invoke  x-cap.mhs-reference.feed.v1  [workcell]  limits: count 1..32
+  fidelity: custom-integer F0, determinism exact; gaps: No contact physics; No sensor noise model; Parts are points, not rigid bodies; The safety door and e-stop are simulated, not a safety-rated channel
+
+mhs://localhost:7400/lab/liquid-handler  Analytic pipette (simulated)
+  mode: simulated   risk: R2
+  trust: not certified (MHS.SAFETY.NOT_CERTIFIED); conformance claimed: none
+  e-stop: software, latching
+  safe state: Tip stationary with no pending transfer (by cap.motion.stop.v1)
+  interlock: door_closed (needed by cap.fluid.*)
+  interlock: plate_loaded (needed by cap.fluid.*)
+  capabilities:
+    invoke  cap.fluid.aspirate.v1  [pipette]  limits: volume 0..1000 uL; volume_ul 1..200 uL
+    invoke  cap.fluid.dispense.v1  [pipette]  limits: volume 0..1000 uL; volume_ul 1..200 uL
+    invoke  cap.fluid.transfer.v1  [pipette]  limits: volume 0..1000 uL; volume_ul 1..200 uL
+    read    cap.fluid.level.v1  [plate]
+    invoke  cap.motion.stop.v1  [pipette]
+  fidelity: analytic F0, determinism exact; gaps: Analytic fluid bookkeeping only: no viscosity, bubbles, droplet formation or evaporation; No cross-contamination model; Shared plate state is restored per device, not atomically across the endpoint
+
+mhs://localhost:7400/lab/plate-reader  Absorbance plate reader (simulated)
+  mode: simulated   risk: R0
+  trust: not certified (MHS.SAFETY.NOT_CERTIFIED); conformance claimed: none
+  e-stop: software, latching
+  safe state: Reader idle: no measurement running, nothing moving
+  interlock: door_closed (needed by cap.measure.*)
+  interlock: plate_loaded (needed by cap.measure.*)
+  capabilities:
+    invoke  cap.measure.spectrum.v1  [reader]  limits: wavelength_min 200..2500 nm
+  fidelity: analytic F0, determinism exact; gaps: Analytic photometry only: no optical noise, stray light or path-length variation
+
+mhs://localhost:7400/lab/sample-mover  Sample mover (simulated)
+  mode: simulated   risk: R1
+  trust: not certified (MHS.SAFETY.NOT_CERTIFIED); conformance claimed: none
+  e-stop: software, latching
+  safe state: Plate held still at a declared bench location (by cap.motion.stop.v1)
+  interlock: door_closed (needed by cap.sample.*)
+  capabilities:
+    invoke  cap.sample.move.v1  [bench]  limits: to in ["liquid_handler", "reader", "output"]
+    invoke  cap.motion.stop.v1  [bench]
+  fidelity: analytic F0, determinism exact; gaps: Point-to-point transfer only: no trajectory dynamics or collision geometry

@@ -1,0 +1,3 @@
+$ python3 -m mhs call -e "stdio:python3 -m mhs.reference arm --stdio" -c cap.motion.joint_position.v1 -i '{"joint_positions_deg": [90, 90]}'
+completed  receipt 01MATCW43CRE6RRNFZHW7CB1MY  mhs://localhost/arm/robot/arm-2dof  cap.motion.joint_position.v1
+{"determinism": "exact", "joint_mdeg": [90000, 90000], "pose_um": [-200000, 250000], "reached": true, "seed": 0}
