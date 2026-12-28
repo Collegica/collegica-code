@@ -1,0 +1,102 @@
+[
+ {
+  "run": 0,
+  "start_height_m": 0.17000003159046173,
+  "chest_points_up_at_start": true,
+  "upright_from_s": 3.299999999999952,
+  "height_after_getup_m": 0.7458065587353704,
+  "gravity_z_after_getup": -0.9999353867463034,
+  "fell_after_handover_at_s": null,
+  "walked_m": 3.915282726216723
+ },
+ {
+  "run": 1,
+  "start_height_m": 0.17000003159046173,
+  "chest_points_up_at_start": true,
+  "upright_from_s": 3.299999999999952,
+  "height_after_getup_m": 0.7455055929631766,
+  "gravity_z_after_getup": -0.9999436145756486,
+  "fell_after_handover_at_s": null,
+  "walked_m": 3.9461652554725255
+ },
+ {
+  "run": 2,
+  "start_height_m": 0.17000003159046173,
+  "chest_points_up_at_start": true,
+  "upright_from_s": 3.299999999999952,
+  "height_after_getup_m": 0.7459558517676459,
+  "gravity_z_after_getup": -0.9999279935078522,
+  "fell_after_handover_at_s": null,
+  "walked_m": 3.950372560130791
+ },
+ {
+  "run": 3,
+  "start_height_m": 0.17000003159046173,
+  "chest_points_up_at_start": true,
+  "upright_from_s": 3.299999999999952,
+  "height_after_getup_m": 0.7457202710003059,
+  "gravity_z_after_getup": -0.9999424602657341,
+  "fell_after_handover_at_s": null,
+  "walked_m": 3.940050713007722
+ },
+ {
+  "run": 4,
+  "start_height_m": 0.17000003159046173,
+  "chest_points_up_at_start": true,
+  "upright_from_s": 3.299999999999952,
+  "height_after_getup_m": 0.7458304999008611,
+  "gravity_z_after_getup": -0.9999426322133023,
+  "fell_after_handover_at_s": null,
+  "walked_m": 3.939784305899556
+ },
+ {
+  "run": 5,
+  "start_height_m": 0.17000003159046173,
+  "chest_points_up_at_start": true,
+  "upright_from_s": 3.299999999999952,
+  "height_after_getup_m": 0.745429124626473,
+  "gravity_z_after_getup": -0.9999232272411782,
+  "fell_after_handover_at_s": null,
+  "walked_m": 3.9192597683853654
+ },
+ {
+  "run": 6,
+  "start_height_m": 0.17000003159046173,
+  "chest_points_up_at_start": true,
+  "upright_from_s": 3.299999999999952,
+  "height_after_getup_m": 0.7450923242415121,
+  "gravity_z_after_getup": -0.9999415763756386,
+  "fell_after_handover_at_s": null,
+  "walked_m": 3.851718035631805
+ },
+ {
+  "run": 7,
+  "start_height_m": 0.17000003159046173,
+  "chest_points_up_at_start": true,
+  "upright_from_s": 3.299999999999952,
+  "height_after_getup_m": 0.7456804691029725,
+  "gravity_z_after_getup": -0.9999443253673989,
+  "fell_after_handover_at_s": null,
+  "walked_m": 3.9288213800922827
+ },
+ {
+  "run": 8,
+  "start_height_m": 0.17000003159046173,
+  "chest_points_up_at_start": true,
+  "upright_from_s": 3.299999999999952,
+  "height_after_getup_m": 0.7455047660072686,
+  "gravity_z_after_getup": -0.9999518494593345,
+  "fell_after_handover_at_s": null,
+  "walked_m": 3.931650986417001
+ },
+ {
+  "run": 9,
+  "start_height_m": 0.17000003159046173,
+  "chest_points_up_at_start": true,
+  "upright_from_s": 3.299999999999952,
+  "height_after_getup_m": 0.7458200542660829,
+  "gravity_z_after_getup": -0.9999436860906452,
+  "fell_after_handover_at_s": null,
+  "walked_m": 3.9476444764491605
+ }
+]

@@ -1,0 +1,67 @@
+loaded: nq 30, nv 29, motors 23, mass 33.76 kg, step 0.005, base z 0.75
+
+1. motor order equals hinge order
+   True
+
+2. policy-to-joint mapping is a permutation, and matches the training code's own list
+   True
+   policy  0 -> joint  0 left_thigh_yaw_joint
+   policy  1 -> joint  6 right_thigh_yaw_joint
+   policy  2 -> joint 12 torso_joint
+   policy  3 -> joint  1 left_thigh_roll_joint
+   policy  4 -> joint  7 right_thigh_roll_joint
+   policy  5 -> joint 13 left_arm_pitch_joint
+   policy  6 -> joint 18 right_arm_pitch_joint
+   policy  7 -> joint  2 left_thigh_pitch_joint
+   policy  8 -> joint  8 right_thigh_pitch_joint
+   policy  9 -> joint 14 left_arm_roll_joint
+   policy 10 -> joint 19 right_arm_roll_joint
+   policy 11 -> joint  3 left_knee_joint
+   policy 12 -> joint  9 right_knee_joint
+   policy 13 -> joint 15 left_arm_yaw_joint
+   policy 14 -> joint 20 right_arm_yaw_joint
+   policy 15 -> joint  4 left_ankle_pitch_joint
+   policy 16 -> joint 10 right_ankle_pitch_joint
+   policy 17 -> joint 16 left_elbow_pitch_joint
+   policy 18 -> joint 21 right_elbow_pitch_joint
+   policy 19 -> joint  5 left_ankle_roll_joint
+   policy 20 -> joint 11 right_ankle_roll_joint
+   policy 21 -> joint 17 left_elbow_yaw_joint
+   policy 22 -> joint 22 right_elbow_yaw_joint
+
+3. default pose, base held in the air: set angles, then 3 s on the gains
+   left_thigh_yaw_joint       default +0.00  after 3 s +0.0001
+   left_thigh_roll_joint      default +0.00  after 3 s -0.0006
+   left_thigh_pitch_joint     default -0.10  after 3 s -0.0978
+   left_knee_joint            default +0.30  after 3 s +0.2953
+   left_ankle_pitch_joint     default -0.20  after 3 s -0.1990
+   left_ankle_roll_joint      default +0.00  after 3 s -0.0002
+   right_thigh_yaw_joint      default +0.00  after 3 s +0.0001
+   right_thigh_roll_joint     default +0.00  after 3 s +0.0006
+   right_thigh_pitch_joint    default -0.10  after 3 s -0.0978
+   right_knee_joint           default +0.30  after 3 s +0.2953
+   right_ankle_pitch_joint    default -0.20  after 3 s -0.1990
+   right_ankle_roll_joint     default +0.00  after 3 s +0.0002
+   torso_joint                default +0.00  after 3 s -0.0000
+   left_arm_pitch_joint       default +0.18  after 3 s +0.1749
+   left_arm_roll_joint        default +0.06  after 3 s +0.0551
+   left_arm_yaw_joint         default +0.00  after 3 s +0.0006
+   left_elbow_pitch_joint     default +0.78  after 3 s +0.7931
+   left_elbow_yaw_joint       default +0.00  after 3 s +0.0000
+   right_arm_pitch_joint      default +0.18  after 3 s +0.1749
+   right_arm_roll_joint       default -0.06  after 3 s -0.0551
+   right_arm_yaw_joint        default +0.00  after 3 s -0.0006
+   right_elbow_pitch_joint    default +0.78  after 3 s +0.7931
+   right_elbow_yaw_joint      default +0.00  after 3 s -0.0000
+   True (inside limits True, exact when set True, largest sag 0.0131 rad)
+
+4. moving one joint changes one matching observation entry
+   True (joints True, matches the model's IMU sensors True, nose-down gravity [ 0.1   -0.    -0.995], history oldest first True)
+
+5. standing on the gains alone, no policy, base free, 5 s (recorded, not scored)
+   fell at 1.36 s
+
+6. policy output is finite and 23 long
+   True (largest output: zero input 0.307, standing input 1.059)
+
+scored checks: {1: True, 2: True, 3: True, 4: True, 6: True}

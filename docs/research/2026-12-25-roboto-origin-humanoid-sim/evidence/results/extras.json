@@ -1,0 +1,1182 @@
+[
+ {
+  "kind": "as published",
+  "run": 0,
+  "fell_at_s": null,
+  "forward_m": 10.102561745218141,
+  "sideways_m": 0.19131465059045677,
+  "touchdowns_left_right": [
+   23,
+   23
+  ],
+  "one_foot_share": 0.945,
+  "both_feet_share": 0.055,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04095044202376578,
+  "sole_speed_mps_median_p95": [
+   0.003553480449009114,
+   0.012106266221419533
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.13078138943252088,
+   0.31270347818254207
+  ],
+  "ankle_height_range_m": [
+   0.04461052421114359,
+   0.18470438377902162
+  ]
+ },
+ {
+  "kind": "as published",
+  "run": 1,
+  "fell_at_s": null,
+  "forward_m": 9.876831918516496,
+  "sideways_m": 2.2477564287617118,
+  "touchdowns_left_right": [
+   24,
+   23
+  ],
+  "one_foot_share": 0.965,
+  "both_feet_share": 0.035,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04258229354176639,
+  "sole_speed_mps_median_p95": [
+   0.0036616508482536217,
+   0.012386756386598604
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.12358345305631241,
+   0.31667521745792493
+  ],
+  "ankle_height_range_m": [
+   0.044808535346719525,
+   0.09903823103462883
+  ]
+ },
+ {
+  "kind": "as published",
+  "run": 2,
+  "fell_at_s": null,
+  "forward_m": 10.02984888168885,
+  "sideways_m": -0.38267685453668276,
+  "touchdowns_left_right": [
+   22,
+   23
+  ],
+  "one_foot_share": 0.944,
+  "both_feet_share": 0.056,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.03886333499166383,
+  "sole_speed_mps_median_p95": [
+   0.0036833115779039746,
+   0.012362509726497417
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.11482274914858254,
+   0.2911919413135672
+  ],
+  "ankle_height_range_m": [
+   0.044614230646023434,
+   0.15372521652147952
+  ]
+ },
+ {
+  "kind": "as published",
+  "run": 3,
+  "fell_at_s": null,
+  "forward_m": 10.126090684229338,
+  "sideways_m": -0.0634332983196817,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.972,
+  "both_feet_share": 0.028,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04310216307886393,
+  "sole_speed_mps_median_p95": [
+   0.003636262652946487,
+   0.011267689845706811
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.13144931152154365,
+   0.31532900488879956
+  ],
+  "ankle_height_range_m": [
+   0.04480327903518039,
+   0.09826379945341951
+  ]
+ },
+ {
+  "kind": "as published",
+  "run": 4,
+  "fell_at_s": null,
+  "forward_m": 10.140822499875693,
+  "sideways_m": 0.8944646353768754,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.959,
+  "both_feet_share": 0.041,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.0425848225554463,
+  "sole_speed_mps_median_p95": [
+   0.003583730210662398,
+   0.011866899284924523
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.14344590529539944,
+   0.3167763658988466
+  ],
+  "ankle_height_range_m": [
+   0.0448361790473909,
+   0.09695692616830076
+  ]
+ },
+ {
+  "kind": "as published",
+  "run": 5,
+  "fell_at_s": null,
+  "forward_m": 10.161273223520293,
+  "sideways_m": -0.47366106438269373,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.967,
+  "both_feet_share": 0.033,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.043706010912472365,
+  "sole_speed_mps_median_p95": [
+   0.0035891950296511365,
+   0.011250649775663583
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.14845864377427587,
+   0.32377474364714365
+  ],
+  "ankle_height_range_m": [
+   0.04484182782351015,
+   0.09438461463395714
+  ]
+ },
+ {
+  "kind": "as published",
+  "run": 6,
+  "fell_at_s": null,
+  "forward_m": 10.084649802358108,
+  "sideways_m": -0.6778712939392475,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.971,
+  "both_feet_share": 0.029,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.044068761433826466,
+  "sole_speed_mps_median_p95": [
+   0.0037965830114966253,
+   0.011713514992655372
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.061883898731359084,
+   0.29342423627197645
+  ],
+  "ankle_height_range_m": [
+   0.04461118489591154,
+   0.12542278107280275
+  ]
+ },
+ {
+  "kind": "as published",
+  "run": 7,
+  "fell_at_s": null,
+  "forward_m": 10.101850729125507,
+  "sideways_m": 0.8030966719564723,
+  "touchdowns_left_right": [
+   24,
+   23
+  ],
+  "one_foot_share": 0.971,
+  "both_feet_share": 0.029,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04019799410590058,
+  "sole_speed_mps_median_p95": [
+   0.0036416137811095045,
+   0.012345980283913099
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1321127166601251,
+   0.3023450654027201
+  ],
+  "ankle_height_range_m": [
+   0.044810387307952004,
+   0.1016512090681917
+  ]
+ },
+ {
+  "kind": "as published",
+  "run": 8,
+  "fell_at_s": null,
+  "forward_m": 10.145227827135297,
+  "sideways_m": -0.12609244995159763,
+  "touchdowns_left_right": [
+   23,
+   25
+  ],
+  "one_foot_share": 0.967,
+  "both_feet_share": 0.033,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04354623847722269,
+  "sole_speed_mps_median_p95": [
+   0.003582768031572758,
+   0.011657827171786227
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1450204142092249,
+   0.3187802089903848
+  ],
+  "ankle_height_range_m": [
+   0.04485955814782311,
+   0.09591796173527795
+  ]
+ },
+ {
+  "kind": "as published",
+  "run": 9,
+  "fell_at_s": null,
+  "forward_m": 10.04295995168809,
+  "sideways_m": 1.6354457492455472,
+  "touchdowns_left_right": [
+   24,
+   23
+  ],
+  "one_foot_share": 0.971,
+  "both_feet_share": 0.029,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04634543094494797,
+  "sole_speed_mps_median_p95": [
+   0.0036388479353348093,
+   0.012018361907836651
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.14896667464493385,
+   0.31825086039209727
+  ],
+  "ankle_height_range_m": [
+   0.04480140789541631,
+   0.09427193364017611
+  ]
+ },
+ {
+  "kind": "wrong joint order",
+  "run": 0,
+  "fell_at_s": 0.8400000000000006
+ },
+ {
+  "kind": "wrong joint order",
+  "run": 1,
+  "fell_at_s": 0.9400000000000007
+ },
+ {
+  "kind": "wrong joint order",
+  "run": 2,
+  "fell_at_s": 0.7800000000000006
+ },
+ {
+  "kind": "wrong joint order",
+  "run": 3,
+  "fell_at_s": 1.0999999999999985
+ },
+ {
+  "kind": "wrong joint order",
+  "run": 4,
+  "fell_at_s": 0.7200000000000005
+ },
+ {
+  "kind": "wrong joint order",
+  "run": 5,
+  "fell_at_s": 1.4599999999999909
+ },
+ {
+  "kind": "wrong joint order",
+  "run": 6,
+  "fell_at_s": 0.8200000000000006
+ },
+ {
+  "kind": "wrong joint order",
+  "run": 7,
+  "fell_at_s": 1.219999999999996
+ },
+ {
+  "kind": "wrong joint order",
+  "run": 8,
+  "fell_at_s": 0.9400000000000007
+ },
+ {
+  "kind": "wrong joint order",
+  "run": 9,
+  "fell_at_s": 0.6200000000000004
+ },
+ {
+  "kind": "zero default pose",
+  "run": 0,
+  "fell_at_s": null,
+  "forward_m": 1.1931306893095908,
+  "sideways_m": -3.0402468344444182,
+  "touchdowns_left_right": [
+   35,
+   29
+  ],
+  "one_foot_share": 0.891,
+  "both_feet_share": 0.016,
+  "no_feet_share": 0.093,
+  "median_ankle_speed_in_contact_mps": 0.0862861983787257,
+  "sole_speed_mps_median_p95": [
+   0.006079066814586834,
+   0.03433423876913427
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   -0.23056828576675556,
+   -0.17647386432989684
+  ],
+  "ankle_height_range_m": [
+   0.034120501834611766,
+   0.36269672505897316
+  ]
+ },
+ {
+  "kind": "zero default pose",
+  "run": 1,
+  "fell_at_s": null,
+  "forward_m": 0.6453133894859602,
+  "sideways_m": 1.5069775141723318,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.958,
+  "both_feet_share": 0.01,
+  "no_feet_share": 0.032,
+  "median_ankle_speed_in_contact_mps": 0.06034909548372837,
+  "sole_speed_mps_median_p95": [
+   0.005213427332045929,
+   0.016443578487999804
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   -0.23678534011196772,
+   -0.20072001666144093
+  ],
+  "ankle_height_range_m": [
+   0.032904429085318765,
+   0.31615291055236555
+  ]
+ },
+ {
+  "kind": "zero default pose",
+  "run": 2,
+  "fell_at_s": null,
+  "forward_m": -1.9080575649287663,
+  "sideways_m": -1.5233437204991462,
+  "touchdowns_left_right": [
+   24,
+   24
+  ],
+  "one_foot_share": 0.958,
+  "both_feet_share": 0.016,
+  "no_feet_share": 0.026,
+  "median_ankle_speed_in_contact_mps": 0.06415343611307853,
+  "sole_speed_mps_median_p95": [
+   0.005028357373319262,
+   0.013915626346246802
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   -0.2418561496998104,
+   -0.201755976437728
+  ],
+  "ankle_height_range_m": [
+   0.04198239396263109,
+   0.24945155308352945
+  ]
+ },
+ {
+  "kind": "zero default pose",
+  "run": 3,
+  "fell_at_s": null,
+  "forward_m": -1.838901748688471,
+  "sideways_m": -0.6842617536221502,
+  "touchdowns_left_right": [
+   28,
+   33
+  ],
+  "one_foot_share": 0.927,
+  "both_feet_share": 0.012,
+  "no_feet_share": 0.061,
+  "median_ankle_speed_in_contact_mps": 0.0734826259071904,
+  "sole_speed_mps_median_p95": [
+   0.0056611501095701,
+   0.018512994953490198
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   -0.265803293163633,
+   -0.18156403720382985
+  ],
+  "ankle_height_range_m": [
+   0.03945654255602371,
+   0.2152615989789738
+  ]
+ },
+ {
+  "kind": "zero default pose",
+  "run": 4,
+  "fell_at_s": null,
+  "forward_m": -0.6362413448225397,
+  "sideways_m": 1.0395614017921646,
+  "touchdowns_left_right": [
+   28,
+   27
+  ],
+  "one_foot_share": 0.94,
+  "both_feet_share": 0.007,
+  "no_feet_share": 0.053,
+  "median_ankle_speed_in_contact_mps": 0.06572611254218506,
+  "sole_speed_mps_median_p95": [
+   0.0053260105685989136,
+   0.01967018154181179
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   -0.2305599248889754,
+   -0.18934746496009902
+  ],
+  "ankle_height_range_m": [
+   0.04107414236935253,
+   0.2890647323094296
+  ]
+ },
+ {
+  "kind": "zero default pose",
+  "run": 5,
+  "fell_at_s": null,
+  "forward_m": -0.4761498154884517,
+  "sideways_m": -1.9031545218029597,
+  "touchdowns_left_right": [
+   25,
+   25
+  ],
+  "one_foot_share": 0.961,
+  "both_feet_share": 0.007,
+  "no_feet_share": 0.032,
+  "median_ankle_speed_in_contact_mps": 0.06141850285084769,
+  "sole_speed_mps_median_p95": [
+   0.005489994843689384,
+   0.014441349924577357
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   -0.23616614520835255,
+   -0.1991224642633979
+  ],
+  "ankle_height_range_m": [
+   0.04413345066349861,
+   0.23947822649904582
+  ]
+ },
+ {
+  "kind": "zero default pose",
+  "run": 6,
+  "fell_at_s": null,
+  "forward_m": -1.8679723400022588,
+  "sideways_m": -0.2670754355035706,
+  "touchdowns_left_right": [
+   33,
+   31
+  ],
+  "one_foot_share": 0.906,
+  "both_feet_share": 0.012,
+  "no_feet_share": 0.082,
+  "median_ankle_speed_in_contact_mps": 0.0694988178388828,
+  "sole_speed_mps_median_p95": [
+   0.00513521941031682,
+   0.02593942713167844
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   -0.2488094602055783,
+   -0.17844234703808942
+  ],
+  "ankle_height_range_m": [
+   0.042373962332613035,
+   0.27091098824707505
+  ]
+ },
+ {
+  "kind": "zero default pose",
+  "run": 7,
+  "fell_at_s": null,
+  "forward_m": -1.5212084697533483,
+  "sideways_m": 0.2985663100520073,
+  "touchdowns_left_right": [
+   26,
+   30
+  ],
+  "one_foot_share": 0.927,
+  "both_feet_share": 0.016,
+  "no_feet_share": 0.057,
+  "median_ankle_speed_in_contact_mps": 0.06206046013217608,
+  "sole_speed_mps_median_p95": [
+   0.00555023054584336,
+   0.018155071085959484
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   -0.22660701568731512,
+   -0.17527761675198775
+  ],
+  "ankle_height_range_m": [
+   0.04107689294696948,
+   0.2338494133848051
+  ]
+ },
+ {
+  "kind": "zero default pose",
+  "run": 8,
+  "fell_at_s": null,
+  "forward_m": -1.7882445585514197,
+  "sideways_m": -1.5704189526455448,
+  "touchdowns_left_right": [
+   28,
+   27
+  ],
+  "one_foot_share": 0.939,
+  "both_feet_share": 0.017,
+  "no_feet_share": 0.044,
+  "median_ankle_speed_in_contact_mps": 0.07144266820315201,
+  "sole_speed_mps_median_p95": [
+   0.005356151144906487,
+   0.021277403349882318
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   -0.2210419554097915,
+   -0.16394594079340252
+  ],
+  "ankle_height_range_m": [
+   0.04283902675939277,
+   0.25291309820656116
+  ]
+ },
+ {
+  "kind": "zero default pose",
+  "run": 9,
+  "fell_at_s": null,
+  "forward_m": 1.3466827651331936,
+  "sideways_m": 0.18843880006171554,
+  "touchdowns_left_right": [
+   30,
+   27
+  ],
+  "one_foot_share": 0.932,
+  "both_feet_share": 0.013,
+  "no_feet_share": 0.055,
+  "median_ankle_speed_in_contact_mps": 0.06650172013638532,
+  "sole_speed_mps_median_p95": [
+   0.005627657544079229,
+   0.020660070086028236
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   -0.22369174575289105,
+   -0.19063996099558256
+  ],
+  "ankle_height_range_m": [
+   0.039720968692669,
+   0.2843915268388739
+  ]
+ },
+ {
+  "kind": "history newest first",
+  "run": 0,
+  "fell_at_s": 1.9799999999999798
+ },
+ {
+  "kind": "history newest first",
+  "run": 1,
+  "fell_at_s": 2.299999999999973
+ },
+ {
+  "kind": "history newest first",
+  "run": 2,
+  "fell_at_s": 1.6199999999999875
+ },
+ {
+  "kind": "history newest first",
+  "run": 3,
+  "fell_at_s": 1.919999999999981
+ },
+ {
+  "kind": "history newest first",
+  "run": 4,
+  "fell_at_s": 1.49999999999999
+ },
+ {
+  "kind": "history newest first",
+  "run": 5,
+  "fell_at_s": 2.5599999999999676
+ },
+ {
+  "kind": "history newest first",
+  "run": 6,
+  "fell_at_s": 2.079999999999978
+ },
+ {
+  "kind": "history newest first",
+  "run": 7,
+  "fell_at_s": 1.3799999999999926
+ },
+ {
+  "kind": "history newest first",
+  "run": 8,
+  "fell_at_s": 2.4599999999999698
+ },
+ {
+  "kind": "history newest first",
+  "run": 9,
+  "fell_at_s": 1.4199999999999917
+ },
+ {
+  "kind": "heading fed back",
+  "run": 0,
+  "fell_at_s": null,
+  "forward_m": 10.118752526588603,
+  "sideways_m": -0.09579129248552942,
+  "touchdowns_left_right": [
+   22,
+   23
+  ],
+  "one_foot_share": 0.945,
+  "both_feet_share": 0.055,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.040406463531864924,
+  "sole_speed_mps_median_p95": [
+   0.003640182317078849,
+   0.012528974324982489
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.12793467657098218,
+   0.30756754283078375
+  ],
+  "ankle_height_range_m": [
+   0.0446828989769828,
+   0.17835556459876162
+  ]
+ },
+ {
+  "kind": "heading fed back",
+  "run": 1,
+  "fell_at_s": null,
+  "forward_m": 10.12477239004913,
+  "sideways_m": 0.21365468383747888,
+  "touchdowns_left_right": [
+   24,
+   23
+  ],
+  "one_foot_share": 0.963,
+  "both_feet_share": 0.037,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.0425171054618498,
+  "sole_speed_mps_median_p95": [
+   0.003696666375546205,
+   0.013139143119593433
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1347218537251624,
+   0.3164506764451734
+  ],
+  "ankle_height_range_m": [
+   0.044806189235954585,
+   0.10005225658547506
+  ]
+ },
+ {
+  "kind": "heading fed back",
+  "run": 2,
+  "fell_at_s": null,
+  "forward_m": 10.06736491741976,
+  "sideways_m": -0.1468687619721587,
+  "touchdowns_left_right": [
+   23,
+   23
+  ],
+  "one_foot_share": 0.945,
+  "both_feet_share": 0.055,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.0405173029238279,
+  "sole_speed_mps_median_p95": [
+   0.0038228851011053683,
+   0.01286058627151071
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.11663459496533896,
+   0.3154948048905244
+  ],
+  "ankle_height_range_m": [
+   0.04458727499818149,
+   0.1706368790944512
+  ]
+ },
+ {
+  "kind": "heading fed back",
+  "run": 3,
+  "fell_at_s": null,
+  "forward_m": 10.111614995177863,
+  "sideways_m": 0.026942142314079653,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.963,
+  "both_feet_share": 0.037,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.041499692499203246,
+  "sole_speed_mps_median_p95": [
+   0.0037233524607929967,
+   0.012702274193156428
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.14014173237649136,
+   0.31318201500142806
+  ],
+  "ankle_height_range_m": [
+   0.044800848526067416,
+   0.1031621902998815
+  ]
+ },
+ {
+  "kind": "heading fed back",
+  "run": 4,
+  "fell_at_s": null,
+  "forward_m": 10.154861424496707,
+  "sideways_m": 0.14611236430210994,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.961,
+  "both_feet_share": 0.039,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04310362125897759,
+  "sole_speed_mps_median_p95": [
+   0.0036884353661647508,
+   0.012343506569810337
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1470963275192115,
+   0.31852366097046364
+  ],
+  "ankle_height_range_m": [
+   0.04483266922313417,
+   0.09504057194264309
+  ]
+ },
+ {
+  "kind": "heading fed back",
+  "run": 5,
+  "fell_at_s": null,
+  "forward_m": 10.131586202270368,
+  "sideways_m": -0.04514876535931922,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.967,
+  "both_feet_share": 0.033,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.042618934080223374,
+  "sole_speed_mps_median_p95": [
+   0.003681480664714134,
+   0.01227712984657719
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1396548760184892,
+   0.3208042055659482
+  ],
+  "ankle_height_range_m": [
+   0.0448318059568113,
+   0.0983564073071268
+  ]
+ },
+ {
+  "kind": "heading fed back",
+  "run": 6,
+  "fell_at_s": null,
+  "forward_m": 10.115159516801093,
+  "sideways_m": 0.01952675215147437,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.968,
+  "both_feet_share": 0.032,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04455129694353307,
+  "sole_speed_mps_median_p95": [
+   0.003700779065665027,
+   0.013305338693277559
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1375881543359852,
+   0.32803134692166813
+  ],
+  "ankle_height_range_m": [
+   0.044814582426282945,
+   0.09890309552260557
+  ]
+ },
+ {
+  "kind": "heading fed back",
+  "run": 7,
+  "fell_at_s": null,
+  "forward_m": 10.113745660399816,
+  "sideways_m": 0.21309789149480163,
+  "touchdowns_left_right": [
+   24,
+   23
+  ],
+  "one_foot_share": 0.966,
+  "both_feet_share": 0.034,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04223790830946267,
+  "sole_speed_mps_median_p95": [
+   0.0036814198837941533,
+   0.014080722100324579
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1333768315951287,
+   0.31887876846944174
+  ],
+  "ankle_height_range_m": [
+   0.044808383890320824,
+   0.10546525602595075
+  ]
+ },
+ {
+  "kind": "heading fed back",
+  "run": 8,
+  "fell_at_s": null,
+  "forward_m": 10.061235786562499,
+  "sideways_m": -0.2085125635069236,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.961,
+  "both_feet_share": 0.039,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04175424156054645,
+  "sole_speed_mps_median_p95": [
+   0.00385103340180069,
+   0.013070546352104091
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1148877278696571,
+   0.3098287972028394
+  ],
+  "ankle_height_range_m": [
+   0.04468132967982652,
+   0.10727270440816983
+  ]
+ },
+ {
+  "kind": "heading fed back",
+  "run": 9,
+  "fell_at_s": null,
+  "forward_m": 10.087869713608114,
+  "sideways_m": 0.3029284876152021,
+  "touchdowns_left_right": [
+   23,
+   23
+  ],
+  "one_foot_share": 0.969,
+  "both_feet_share": 0.031,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04368366365598621,
+  "sole_speed_mps_median_p95": [
+   0.0037961756570607393,
+   0.012565752011516045
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.11924323880709108,
+   0.31125529182869777
+  ],
+  "ankle_height_range_m": [
+   0.044727416599745495,
+   0.10985154361391786
+  ]
+ },
+ {
+  "kind": "physics step 0.001 s",
+  "run": 0,
+  "fell_at_s": null,
+  "forward_m": 10.09948713628152,
+  "sideways_m": -0.6899471169175709,
+  "touchdowns_left_right": [
+   22,
+   23
+  ],
+  "one_foot_share": 0.931,
+  "both_feet_share": 0.069,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.0361566930743538,
+  "sole_speed_mps_median_p95": [
+   0.005135126520978839,
+   0.028926754074906278
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.12484880671629274,
+   0.3063661458529838
+  ],
+  "ankle_height_range_m": [
+   0.04461326367948487,
+   0.1813855384568223
+  ]
+ },
+ {
+  "kind": "physics step 0.001 s",
+  "run": 1,
+  "fell_at_s": null,
+  "forward_m": 10.000163847769521,
+  "sideways_m": 1.7349723269383888,
+  "touchdowns_left_right": [
+   24,
+   23
+  ],
+  "one_foot_share": 0.962,
+  "both_feet_share": 0.038,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04006300734565246,
+  "sole_speed_mps_median_p95": [
+   0.0051314217960085114,
+   0.02773004664751604
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1340872938954997,
+   0.3125735164969787
+  ],
+  "ankle_height_range_m": [
+   0.04480917774624643,
+   0.10022995958727504
+  ]
+ },
+ {
+  "kind": "physics step 0.001 s",
+  "run": 2,
+  "fell_at_s": null,
+  "forward_m": 10.13951322167565,
+  "sideways_m": 0.10120685604826551,
+  "touchdowns_left_right": [
+   23,
+   23
+  ],
+  "one_foot_share": 0.937,
+  "both_feet_share": 0.063,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.03746154477872723,
+  "sole_speed_mps_median_p95": [
+   0.004940963674536164,
+   0.02842637554675023
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1326619565804628,
+   0.31518787090873995
+  ],
+  "ankle_height_range_m": [
+   0.04450253545938815,
+   0.14744982758121633
+  ]
+ },
+ {
+  "kind": "physics step 0.001 s",
+  "run": 3,
+  "fell_at_s": null,
+  "forward_m": 10.14132144325511,
+  "sideways_m": -0.9150797825428354,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.948,
+  "both_feet_share": 0.052,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.04079714765984733,
+  "sole_speed_mps_median_p95": [
+   0.005175241416036784,
+   0.028156343941871203
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.13288069664857877,
+   0.31486024039168947
+  ],
+  "ankle_height_range_m": [
+   0.044802779666196446,
+   0.10081307983074295
+  ]
+ },
+ {
+  "kind": "physics step 0.001 s",
+  "run": 4,
+  "fell_at_s": null,
+  "forward_m": 10.138058211929964,
+  "sideways_m": 0.1512584674908536,
+  "touchdowns_left_right": [
+   23,
+   23
+  ],
+  "one_foot_share": 0.948,
+  "both_feet_share": 0.052,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.03832504662403812,
+  "sole_speed_mps_median_p95": [
+   0.005258479166483747,
+   0.025204278707520004
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.13248447545081238,
+   0.31540127831559944
+  ],
+  "ankle_height_range_m": [
+   0.04483297136511161,
+   0.10151156733997674
+  ]
+ },
+ {
+  "kind": "physics step 0.001 s",
+  "run": 5,
+  "fell_at_s": null,
+  "forward_m": 10.056523250224156,
+  "sideways_m": -1.3112631714772958,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.952,
+  "both_feet_share": 0.048,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.039227307433018735,
+  "sole_speed_mps_median_p95": [
+   0.005113751835586739,
+   0.02950977939814689
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.13122003100182714,
+   0.3117699453343369
+  ],
+  "ankle_height_range_m": [
+   0.044837734692420306,
+   0.10172011791651014
+  ]
+ },
+ {
+  "kind": "physics step 0.001 s",
+  "run": 6,
+  "fell_at_s": null,
+  "forward_m": 10.112254855769802,
+  "sideways_m": -0.5546959170200139,
+  "touchdowns_left_right": [
+   23,
+   24
+  ],
+  "one_foot_share": 0.954,
+  "both_feet_share": 0.046,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.03953168737515057,
+  "sole_speed_mps_median_p95": [
+   0.0051946318885052346,
+   0.031535998456536686
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1315638657676091,
+   0.3154735837646253
+  ],
+  "ankle_height_range_m": [
+   0.04481098425580843,
+   0.10059145514317369
+  ]
+ },
+ {
+  "kind": "physics step 0.001 s",
+  "run": 7,
+  "fell_at_s": null,
+  "forward_m": 10.032090722662462,
+  "sideways_m": 1.6331762302288568,
+  "touchdowns_left_right": [
+   23,
+   23
+  ],
+  "one_foot_share": 0.959,
+  "both_feet_share": 0.041,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.03903005113211899,
+  "sole_speed_mps_median_p95": [
+   0.0050506419258721244,
+   0.029974764539632524
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.13522333069579318,
+   0.30821114146056494
+  ],
+  "ankle_height_range_m": [
+   0.0447930632119341,
+   0.10132632194428942
+  ]
+ },
+ {
+  "kind": "physics step 0.001 s",
+  "run": 8,
+  "fell_at_s": null,
+  "forward_m": 10.121655968739416,
+  "sideways_m": -0.23180559011287594,
+  "touchdowns_left_right": [
+   23,
+   23
+  ],
+  "one_foot_share": 0.934,
+  "both_feet_share": 0.066,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.03788585965000901,
+  "sole_speed_mps_median_p95": [
+   0.0051760940963278025,
+   0.028839291757855455
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1288785017792218,
+   0.31031387324064297
+  ],
+  "ankle_height_range_m": [
+   0.04460494436425927,
+   0.11479106715265575
+  ]
+ },
+ {
+  "kind": "physics step 0.001 s",
+  "run": 9,
+  "fell_at_s": null,
+  "forward_m": 10.066679073535997,
+  "sideways_m": 1.479842116987728,
+  "touchdowns_left_right": [
+   24,
+   23
+  ],
+  "one_foot_share": 0.954,
+  "both_feet_share": 0.046,
+  "no_feet_share": 0.0,
+  "median_ankle_speed_in_contact_mps": 0.03900515847668986,
+  "sole_speed_mps_median_p95": [
+   0.00490567665286649,
+   0.03763342152149059
+  ],
+  "left_knee_rad_when_left_foot_alone_min_median": [
+   0.1290981326960743,
+   0.3133988954167365
+  ],
+  "ankle_height_range_m": [
+   0.044800211674749735,
+   0.10082480513322445
+  ]
+ }
+]

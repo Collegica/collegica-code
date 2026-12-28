@@ -1,0 +1,10 @@
+Stand: run 0 upright; fallen 0/10; lowest base 0.738 m
+Turn: run 0 250 deg of 286 commanded; all runs 234 to 260; fallen 0/10
+
+variant | fallen | forward m | speed m/s | runs with drift < 1 m | largest drift m | fell while stopping
+main | 0/10 | 9.88 to 10.16 | 0.503 to 0.512 | 8/10 | 2.25 | 0/10
+extra-ankle54 | 0/10 | 9.87 to 10.17 | 0.506 to 0.512 | 8/10 | 2.21 | 0/10
+extra-amp | 0/10 | 5.65 to 6.64 | 0.341 to 0.345 | 0/10 | 3.44 | 0/10
+extra-hard | 0/10 | 9.41 to 10.06 | 0.482 to 0.510 | 3/10 | 2.27 | 0/10
+
+Speed against real time, one CPU core per run, four runs at once: 29x to 50x

@@ -1,0 +1,1 @@
+t=10.24s knee 0.434 rad, speed -0.001 rad/s; policy output -0.221; target 0.3 + 0.25*-0.221 = 0.245; torque 150*(0.245-0.434) - 5*-0.001 = -28.4 N m (limit 120)

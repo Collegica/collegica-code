@@ -31,6 +31,7 @@ between files work here as they do there.
 | [Train It Before You Use It](https://www.collegica.org/ai/small-business-ai/) | [`docs/research/2026-10-28-ai-small-business`](docs/research/2026-10-28-ai-small-business) |
 | [Rich, or Just Acting Rich?](https://www.collegica.org/finance/stop-acting-rich/) | [`docs/research/2026-10-29-stop-acting-rich`](docs/research/2026-10-29-stop-acting-rich) |
 | [The Notebook That Holds the Truth About Your Business](https://www.collegica.org/ai/business-notebook/) | [`docs/research/2026-10-30-single-source-of-truth`](docs/research/2026-10-30-single-source-of-truth) — the example business's folder, rulebook and the assistant's wiki are in `example/` |
+| [Does the Open Humanoid Walk?](https://www.collegica.org/robotics/roboto-origin-humanoid-sim/) | [`docs/research/2026-12-25-roboto-origin-humanoid-sim`](docs/research/2026-12-25-roboto-origin-humanoid-sim) — the scripts, pass marks and results are in `evidence/` |
 
 ## For agents
 
