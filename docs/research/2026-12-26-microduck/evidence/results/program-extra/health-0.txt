@@ -1,0 +1,18 @@
+robot     healthy
+  loop      50.0 of 50.0 Hz · 4103 ticks · 0 missed · last 4 ms ago
+  bus       ok
+  imu       ready
+  battery   7.40 V (50%)
+  motors    32 °C max (left_hip_yaw) · 32 °C mean
+board     zero3 (not declared)
+
+software
+  updaterd  unavailable — cannot reach updaterd at /run/updaterd.sock: No such file or directory (os error 2)
+  robotd    0.25.1 (rev unknown)
+  configd   unavailable — cannot reach configd at /run/configd.sock: No such file or directory (os error 2)
+
+! updaterd could not be asked what it is running: cannot reach updaterd at /run/updaterd.sock: No such file or directory (os error 2)
+Nothing is listening at that path. Is the service running, and is this the socket it was told to use?  systemctl status updaterd
+
+! configd could not be asked what it is running: cannot reach configd at /run/configd.sock: No such file or directory (os error 2)
+Nothing is listening at that path. Is the service running, and is this the socket it was told to use?  systemctl status configd

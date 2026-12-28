@@ -1,0 +1,33 @@
+{
+ "run": 4,
+ "walk": {
+  "passed": false,
+  "fell": false,
+  "forward": 0.0070628805600005465,
+  "sideways": 0.0017438782965847415,
+  "seconds": 8.000000000004093
+ },
+ "stand": {
+  "passed": true,
+  "seconds": 29.980000000002626,
+  "max_tilt": 3.3322382292490027,
+  "moved": 0.0031286871838927316
+ },
+ "enabled": {
+  "accepted": true,
+  "reason": "enabled \u2014 driving"
+ },
+ "sim_seconds_per_real_second": 1.000249613470481,
+ "rise": {
+  "passed": true,
+  "up_at": 5.439999999999884,
+  "max_tilt": 101.15026491814719
+ },
+ "walk-fast": {
+  "passed": false,
+  "fell": false,
+  "forward": 1.1698188257452526,
+  "sideways": 0.2399485151825404,
+  "seconds": 8.020000000003755
+ }
+}

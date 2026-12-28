@@ -1,0 +1,16 @@
+main                     stand      passed 10/10 fell 0/10   
+main                     rise       passed 10/10 fell 0/10  up at [0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24, 0.24] 
+main                     walk       passed 0/10 fell 0/10 forward 0.00..0.54 median 0.01  
+main                     walk-fast  passed 0/10 fell 0/10 forward 0.90..1.18 median 1.07  
+main                     nobrain    passed 0/10 fell 10/10   fell at [1.06, 1.0, 1.02, 0.82, 1.06, 0.88, 0.78, 1.6, 0.98, 0.86]
+simple-servos            stand      passed 10/10 fell 0/10   
+simple-servos            rise       passed 10/10 fell 0/10  up at [0.22, 0.22, 0.22, 0.22, 0.22, 0.22, 0.22, 0.22, 0.22, 0.22] 
+simple-servos            walk       passed 10/10 fell 0/10 forward 0.68..0.72 median 0.69  
+simple-servos            walk-fast  passed 0/10 fell 0/10 forward 0.84..1.09 median 1.00  
+simple-servos            nobrain    passed 0/10 fell 10/10   fell at [0.84, 0.84, 0.82, 0.86, 0.86, 0.7, 0.72, 1.08, 0.78, 0.72]
+simple-servos-no-delay   stand      passed 10/10 fell 0/10   
+simple-servos-no-delay   rise       passed 10/10 fell 0/10  up at [0.18, 0.18, 0.18, 0.19999999999999998, 0.18, 0.18, 0.18, 0.19999999999999998, 0.18, 0.18] 
+simple-servos-no-delay   walk       passed 0/10 fell 0/10 forward 0.00..0.01 median 0.00  
+simple-servos-no-delay   walk-fast  passed 0/10 fell 0/10 forward 1.09..1.16 median 1.13  
+simple-servos-no-delay   nobrain    passed 0/10 fell 10/10   fell at [0.84, 0.84, 0.82, 0.86, 0.86, 0.7, 0.72, 1.08, 0.78, 0.72]
+23 s

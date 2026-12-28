@@ -1,0 +1,12 @@
+ok   alpha_stand: joint order 
+ok   alpha_stand: rest pose largest difference 0.0003 rad
+ok   alpha_walking: joint order 
+ok   alpha_walking: rest pose largest difference 0.0003 rad
+ok   alpha_sitstand: joint order 
+ok   alpha_sitstand: rest pose largest difference 0.0003 rad
+ok   moving one joint changes only its own input 14 joints
+ok   tilting 0.2 rad nose-down moves gravity forward [ 0.199 -0.    -0.98 ]
+ok   standing brain gives ordinary answers [-0.01 -0.08 -0.05  0.11 -0.11 -0.01 -0.04 -0.07  0.    0.01  0.08  0.02
+ -0.11  0.14]
+model mass 0.821 kg, servos 15
+{'xl330m288t-MG': 5, 'xl330': 10}

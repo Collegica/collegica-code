@@ -1,0 +1,8 @@
+detailed motors, delay     standing brain only  passed 10/10  toppled past 60 degrees 0/10
+detailed motors, delay     maker's order        passed 10/10  toppled past 60 degrees 0/10
+detailed motors, no delay  standing brain only  passed 10/10  toppled past 60 degrees 10/10
+detailed motors, no delay  maker's order        passed 9/10  toppled past 60 degrees 9/10
+simple motors, delay       standing brain only  passed 10/10  toppled past 60 degrees 0/10
+simple motors, delay       maker's order        passed 10/10  toppled past 60 degrees 0/10
+simple motors, no delay    standing brain only  passed 10/10  toppled past 60 degrees 0/10
+simple motors, no delay    maker's order        passed 10/10  toppled past 60 degrees 1/10

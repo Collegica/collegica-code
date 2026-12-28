@@ -1,0 +1,48 @@
+{
+ "run": 1,
+ "walk": "alpha_walking",
+ "stand": {
+  "passed": true,
+  "seconds": 29.980000000002626,
+  "max_tilt": 3.3738981661549583,
+  "moved": 0.003079707275710822
+ },
+ "enabled": {
+  "accepted": true,
+  "reason": "enabled \u2014 driving"
+ },
+ "sim_seconds_per_real_second": 1.0001903522893725,
+ "rise": {
+  "passed": true,
+  "up_at": 5.5599999999998815,
+  "max_tilt": 113.42212927157087
+ },
+ "ask-0.20": {
+  "passed": true,
+  "fell": false,
+  "forward": 0.8689461931512428,
+  "sideways": 0.0698608180921036,
+  "seconds": 7.9800000000040825
+ },
+ "ask-0.40": {
+  "passed": false,
+  "fell": false,
+  "forward": 1.504799756455752,
+  "sideways": 0.07003413094476457,
+  "seconds": 8.000000000004093
+ },
+ "push-off": {
+  "passed": false,
+  "fell": false,
+  "forward": 1.1854255557407418,
+  "sideways": 0.2545029268299182,
+  "seconds": 7.999999999992724
+ },
+ "then-0.15": {
+  "passed": true,
+  "fell": false,
+  "forward": 0.7466815851706816,
+  "sideways": 0.12849776440529576,
+  "seconds": 7.999999999992724
+ }
+}

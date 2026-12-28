@@ -1,0 +1,74 @@
+2026-12-26T23:34:39.797650Z  WARN robotd: starting service="robotd" build=0.25.1 (rev unknown, not a CI build) exe=robotd pid=21956
+2026-12-26T23:34:39.798193Z  INFO robotd: serving robot IPC path=duck.sock mode="660" model_api=3
+2026-12-26T23:34:39.798292Z  WARN robotd: --sim: the body is in MuJoCo addr=127.0.0.1:7802
+2026-12-26T23:34:39.848708Z  INFO duck_control::sim: simulated body addr=127.0.0.1:7802 protocol=1
+2026-12-26T23:34:39.858931Z  INFO duck_control::policy: policy network loaded path=alpha_walking.onnx family=obs[1,61] -> actions[1,14] layout="legacy" mouth="robot" recurrent=false
+2026-12-26T23:34:39.868360Z  INFO duck_control::policy: policy network loaded path=alpha_stand.onnx family=obs[1,61] -> actions[1,14] layout="legacy" mouth="robot" recurrent=false
+2026-12-26T23:34:39.878447Z  INFO duck_control::policy: policy network loaded path=alpha_sitstand.onnx family=obs[1,61] -> actions[1,14] layout="legacy" mouth="robot" recurrent=false
+2026-12-26T23:34:39.878510Z  WARN robotd: policy loaded mode="walk" walk=alpha_walking.onnx stand=Some("alpha_stand.onnx") sitstand=Some("alpha_sitstand.onnx") ground_pick=None kicks=false roulade=None limp_fall=true
+2026-12-26T23:34:39.878539Z  WARN robotd: control loop running joints=15 hz=50.0 driving=true
+2026-12-26T23:34:39.879452Z  INFO robotd: no such sound card; playing and recording on ALSA's default configured=plughw:aic3104 missing=aic3104
+2026-12-26T23:34:39.879544Z  WARN robotd::pickup: pickup detection unavailable error=loading /opt/robot/daemon/current/models/pickup_detector.onnx: File at `/opt/robot/daemon/current/models/pickup_detector.onnx` does not exist
+2026-12-26T23:34:39.879739Z  WARN robotd::sound: no voice bank — sounds are skipped (run `sounds ensure-bank`) bank=/var/lib/robot/sounds
+2026-12-26T23:34:40.300057Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=501 deadman_ms=500 tripped=1
+2026-12-26T23:34:40.880983Z  INFO robotd: goal PWM set goal_pwm=885 battery_v="7.40" follows_battery=false
+2026-12-26T23:34:41.280365Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1482 deadman_ms=500 tripped=50
+2026-12-26T23:34:41.900257Z  WARN duck_control::safety: torque on=true
+2026-12-26T23:34:41.900500Z  WARN robotd: posture: seated at torque on — ramping to the seat height=45% tilt=0°
+2026-12-26T23:34:41.900520Z  WARN robotd: enabling the policy: torque on, ramping to the seat HOME_RAMP=2s
+2026-12-26T23:34:42.280224Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2482 deadman_ms=500 tripped=100
+2026-12-26T23:34:43.280878Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=3482 deadman_ms=500 tripped=150
+2026-12-26T23:34:43.900614Z  WARN robotd: at the seat pose, holding it; Start again rises
+2026-12-26T23:34:43.900680Z  WARN robotd: posture: seated — settling into the seat, then rising via the sitstand policy height=33% tilt=12°
+2026-12-26T23:34:44.280590Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=4482 deadman_ms=500 tripped=200
+2026-12-26T23:34:45.280908Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=5482 deadman_ms=500 tripped=250
+2026-12-26T23:34:46.280816Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=6482 deadman_ms=500 tripped=300
+2026-12-26T23:34:47.100197Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=0.19247776012273515
+2026-12-26T23:34:47.280082Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=7481 deadman_ms=500 tripped=350
+2026-12-26T23:34:47.380413Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5877436168575365
+2026-12-26T23:34:48.280394Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=8482 deadman_ms=500 tripped=400
+2026-12-26T23:34:48.940748Z  INFO robotd::idle_head: idle look-around started
+2026-12-26T23:34:49.280211Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=9482 deadman_ms=500 tripped=450
+2026-12-26T23:34:50.280281Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=10482 deadman_ms=500 tripped=500
+2026-12-26T23:34:51.280483Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=11482 deadman_ms=500 tripped=550
+2026-12-26T23:34:52.280369Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=12482 deadman_ms=500 tripped=600
+2026-12-26T23:34:53.280243Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=13482 deadman_ms=500 tripped=650
+2026-12-26T23:34:54.280324Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=14482 deadman_ms=500 tripped=700
+2026-12-26T23:34:55.280683Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=15482 deadman_ms=500 tripped=750
+2026-12-26T23:34:56.280289Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=16482 deadman_ms=500 tripped=800
+2026-12-26T23:34:57.280538Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=17482 deadman_ms=500 tripped=850
+2026-12-26T23:34:58.280616Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=18482 deadman_ms=500 tripped=900
+2026-12-26T23:34:59.280625Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=19482 deadman_ms=500 tripped=950
+2026-12-26T23:35:00.279923Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=20481 deadman_ms=500 tripped=1000
+2026-12-26T23:35:01.280854Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=21482 deadman_ms=500 tripped=1050
+2026-12-26T23:35:02.280574Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=22482 deadman_ms=500 tripped=1100
+2026-12-26T23:35:03.280009Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=23481 deadman_ms=500 tripped=1150
+2026-12-26T23:35:04.280889Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=24482 deadman_ms=500 tripped=1200
+2026-12-26T23:35:05.279903Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=25481 deadman_ms=500 tripped=1250
+2026-12-26T23:35:06.280881Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=26482 deadman_ms=500 tripped=1300
+2026-12-26T23:35:07.280697Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=27482 deadman_ms=500 tripped=1350
+2026-12-26T23:35:08.280110Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=28482 deadman_ms=500 tripped=1400
+2026-12-26T23:35:09.279999Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=29481 deadman_ms=500 tripped=1450
+2026-12-26T23:35:10.280134Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=30482 deadman_ms=500 tripped=1500
+2026-12-26T23:35:11.280843Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=31482 deadman_ms=500 tripped=1550
+2026-12-26T23:35:12.280077Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=32481 deadman_ms=500 tripped=1600
+2026-12-26T23:35:13.280152Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=33482 deadman_ms=500 tripped=1650
+2026-12-26T23:35:14.280392Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=34482 deadman_ms=500 tripped=1700
+2026-12-26T23:35:15.280089Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=35481 deadman_ms=500 tripped=1750
+2026-12-26T23:35:16.280376Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=36482 deadman_ms=500 tripped=1800
+2026-12-26T23:35:17.280707Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=37482 deadman_ms=500 tripped=1850
+2026-12-26T23:35:18.280049Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=38481 deadman_ms=500 tripped=1900
+2026-12-26T23:35:19.280873Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=39482 deadman_ms=500 tripped=1950
+2026-12-26T23:35:20.280076Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=40481 deadman_ms=500 tripped=2000
+2026-12-26T23:35:21.280072Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=41481 deadman_ms=500 tripped=2050
+2026-12-26T23:35:22.280535Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=42482 deadman_ms=500 tripped=2100
+2026-12-26T23:35:23.280297Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=43482 deadman_ms=500 tripped=2150
+2026-12-26T23:35:25.400729Z  INFO robotd::idle_head: idle look-around stopped spell_s=36.5
+2026-12-26T23:35:32.320496Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=504 deadman_ms=500 tripped=1
+2026-12-26T23:35:33.300057Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1484 deadman_ms=500 tripped=50
+2026-12-26T23:35:42.340317Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=507 deadman_ms=500 tripped=1
+2026-12-26T23:35:43.320740Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1488 deadman_ms=500 tripped=50
+2026-12-26T23:36:00.380376Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=515 deadman_ms=500 tripped=1
+2026-12-26T23:36:01.360196Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1495 deadman_ms=500 tripped=50
+2026-12-26T23:36:02.075714Z  INFO robotd: shutting down
+2026-12-26T23:36:02.080790Z  INFO robotd: control loop stopped

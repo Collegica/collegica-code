@@ -1,0 +1,562 @@
+[
+ {
+  "setup": "detailed motors, delay",
+  "order": "standing brain only",
+  "run": 0,
+  "passed": true,
+  "max_tilt": 6.572795839747674
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "standing brain only",
+  "run": 1,
+  "passed": true,
+  "max_tilt": 4.461731300251577
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "standing brain only",
+  "run": 2,
+  "passed": true,
+  "max_tilt": 3.994307479193268
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "standing brain only",
+  "run": 3,
+  "passed": true,
+  "max_tilt": 4.377251215181343
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "standing brain only",
+  "run": 4,
+  "passed": true,
+  "max_tilt": 7.540387189604577
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "standing brain only",
+  "run": 5,
+  "passed": true,
+  "max_tilt": 5.141113499070653
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "standing brain only",
+  "run": 6,
+  "passed": true,
+  "max_tilt": 6.287699701873276
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "standing brain only",
+  "run": 7,
+  "passed": true,
+  "max_tilt": 7.734414672704015
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "standing brain only",
+  "run": 8,
+  "passed": true,
+  "max_tilt": 4.85809422368704
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "standing brain only",
+  "run": 9,
+  "passed": true,
+  "max_tilt": 4.301115287834622
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "maker's order",
+  "run": 0,
+  "passed": true,
+  "max_tilt": 6.453434958609402
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "maker's order",
+  "run": 1,
+  "passed": true,
+  "max_tilt": 7.050533476035438
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "maker's order",
+  "run": 2,
+  "passed": true,
+  "max_tilt": 7.251889056180062
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "maker's order",
+  "run": 3,
+  "passed": true,
+  "max_tilt": 7.254220207087568
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "maker's order",
+  "run": 4,
+  "passed": true,
+  "max_tilt": 7.181353804304939
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "maker's order",
+  "run": 5,
+  "passed": true,
+  "max_tilt": 7.229649583516727
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "maker's order",
+  "run": 6,
+  "passed": true,
+  "max_tilt": 6.628495622166329
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "maker's order",
+  "run": 7,
+  "passed": true,
+  "max_tilt": 6.830741806274067
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "maker's order",
+  "run": 8,
+  "passed": true,
+  "max_tilt": 6.6366544445559095
+ },
+ {
+  "setup": "detailed motors, delay",
+  "order": "maker's order",
+  "run": 9,
+  "passed": true,
+  "max_tilt": 6.701299417640666
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "standing brain only",
+  "run": 0,
+  "passed": true,
+  "max_tilt": 89.92994631129156
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "standing brain only",
+  "run": 1,
+  "passed": true,
+  "max_tilt": 96.44731197480617
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "standing brain only",
+  "run": 2,
+  "passed": true,
+  "max_tilt": 104.06175039313321
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "standing brain only",
+  "run": 3,
+  "passed": true,
+  "max_tilt": 108.82163325164522
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "standing brain only",
+  "run": 4,
+  "passed": true,
+  "max_tilt": 89.24534271448083
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "standing brain only",
+  "run": 5,
+  "passed": true,
+  "max_tilt": 92.88815038832603
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "standing brain only",
+  "run": 6,
+  "passed": true,
+  "max_tilt": 101.78415638447599
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "standing brain only",
+  "run": 7,
+  "passed": true,
+  "max_tilt": 88.7359787223576
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "standing brain only",
+  "run": 8,
+  "passed": true,
+  "max_tilt": 89.89865417430548
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "standing brain only",
+  "run": 9,
+  "passed": true,
+  "max_tilt": 93.52558416914657
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "maker's order",
+  "run": 0,
+  "passed": true,
+  "max_tilt": 87.56614042955461
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "maker's order",
+  "run": 1,
+  "passed": true,
+  "max_tilt": 107.31722423202112
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "maker's order",
+  "run": 2,
+  "passed": false,
+  "max_tilt": 166.69547086429657
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "maker's order",
+  "run": 3,
+  "passed": true,
+  "max_tilt": 93.91181117191307
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "maker's order",
+  "run": 4,
+  "passed": true,
+  "max_tilt": 101.31198095817506
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "maker's order",
+  "run": 5,
+  "passed": true,
+  "max_tilt": 97.48145249252312
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "maker's order",
+  "run": 6,
+  "passed": true,
+  "max_tilt": 96.17006946626479
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "maker's order",
+  "run": 7,
+  "passed": true,
+  "max_tilt": 4.451151460186332
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "maker's order",
+  "run": 8,
+  "passed": true,
+  "max_tilt": 110.44392867270511
+ },
+ {
+  "setup": "detailed motors, no delay",
+  "order": "maker's order",
+  "run": 9,
+  "passed": true,
+  "max_tilt": 106.33114748329635
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "standing brain only",
+  "run": 0,
+  "passed": true,
+  "max_tilt": 5.980382886651516
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "standing brain only",
+  "run": 1,
+  "passed": true,
+  "max_tilt": 7.736089883662168
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "standing brain only",
+  "run": 2,
+  "passed": true,
+  "max_tilt": 7.112421049047179
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "standing brain only",
+  "run": 3,
+  "passed": true,
+  "max_tilt": 5.05716234674401
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "standing brain only",
+  "run": 4,
+  "passed": true,
+  "max_tilt": 6.41164372643387
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "standing brain only",
+  "run": 5,
+  "passed": true,
+  "max_tilt": 4.4942183495409305
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "standing brain only",
+  "run": 6,
+  "passed": true,
+  "max_tilt": 6.3046511528100595
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "standing brain only",
+  "run": 7,
+  "passed": true,
+  "max_tilt": 8.474691254627926
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "standing brain only",
+  "run": 8,
+  "passed": true,
+  "max_tilt": 7.957740039930401
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "standing brain only",
+  "run": 9,
+  "passed": true,
+  "max_tilt": 5.591809791028096
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "maker's order",
+  "run": 0,
+  "passed": true,
+  "max_tilt": 6.39703589906001
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "maker's order",
+  "run": 1,
+  "passed": true,
+  "max_tilt": 6.295791832280537
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "maker's order",
+  "run": 2,
+  "passed": true,
+  "max_tilt": 6.269301861568279
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "maker's order",
+  "run": 3,
+  "passed": true,
+  "max_tilt": 6.173094120421101
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "maker's order",
+  "run": 4,
+  "passed": true,
+  "max_tilt": 5.810049188476425
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "maker's order",
+  "run": 5,
+  "passed": true,
+  "max_tilt": 6.573055267459657
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "maker's order",
+  "run": 6,
+  "passed": true,
+  "max_tilt": 6.336609892001554
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "maker's order",
+  "run": 7,
+  "passed": true,
+  "max_tilt": 6.476371004330972
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "maker's order",
+  "run": 8,
+  "passed": true,
+  "max_tilt": 6.148376549345834
+ },
+ {
+  "setup": "simple motors, delay",
+  "order": "maker's order",
+  "run": 9,
+  "passed": true,
+  "max_tilt": 6.117972117918543
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "standing brain only",
+  "run": 0,
+  "passed": true,
+  "max_tilt": 5.315457837339959
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "standing brain only",
+  "run": 1,
+  "passed": true,
+  "max_tilt": 5.41859674818617
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "standing brain only",
+  "run": 2,
+  "passed": true,
+  "max_tilt": 5.918981569359446
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "standing brain only",
+  "run": 3,
+  "passed": true,
+  "max_tilt": 5.600062509529186
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "standing brain only",
+  "run": 4,
+  "passed": true,
+  "max_tilt": 5.665735204711071
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "standing brain only",
+  "run": 5,
+  "passed": true,
+  "max_tilt": 4.3045524592267
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "standing brain only",
+  "run": 6,
+  "passed": true,
+  "max_tilt": 6.106584443382428
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "standing brain only",
+  "run": 7,
+  "passed": true,
+  "max_tilt": 5.072010440427341
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "standing brain only",
+  "run": 8,
+  "passed": true,
+  "max_tilt": 5.697125332252943
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "standing brain only",
+  "run": 9,
+  "passed": true,
+  "max_tilt": 4.572447797452038
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "maker's order",
+  "run": 0,
+  "passed": true,
+  "max_tilt": 8.232459920232538
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "maker's order",
+  "run": 1,
+  "passed": true,
+  "max_tilt": 6.918491753133632
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "maker's order",
+  "run": 2,
+  "passed": true,
+  "max_tilt": 6.3930218675464285
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "maker's order",
+  "run": 3,
+  "passed": true,
+  "max_tilt": 6.93192314563897
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "maker's order",
+  "run": 4,
+  "passed": true,
+  "max_tilt": 6.5225058686827015
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "maker's order",
+  "run": 5,
+  "passed": true,
+  "max_tilt": 9.160151489483523
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "maker's order",
+  "run": 6,
+  "passed": true,
+  "max_tilt": 89.72661069324742
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "maker's order",
+  "run": 7,
+  "passed": true,
+  "max_tilt": 6.462778133019453
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "maker's order",
+  "run": 8,
+  "passed": true,
+  "max_tilt": 8.191584774184903
+ },
+ {
+  "setup": "simple motors, no delay",
+  "order": "maker's order",
+  "run": 9,
+  "passed": true,
+  "max_tilt": 7.572394863966876
+ }
+]

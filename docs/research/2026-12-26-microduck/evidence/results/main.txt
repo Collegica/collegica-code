@@ -1,0 +1,6 @@
+main                     stand      passed 10/10 fell 0/10   
+main                     rise       passed 10/10 fell 0/10  up at [0.24, 0.26, 0.26, 0.24, 0.24, 0.24, 0.24, 0.26, 0.26, 0.26] 
+main                     walk       passed 2/10 fell 0/10 forward 0.00..0.74 median 0.01  
+main                     walk-fast  passed 7/10 fell 0/10 forward 1.14..1.27 median 1.22  
+main                     nobrain    passed 0/10 fell 10/10   fell at [1.0, 1.1, 1.28, 0.82, 0.76, 1.24, 1.62, 1.32, 1.46, 1.62]
+13 s

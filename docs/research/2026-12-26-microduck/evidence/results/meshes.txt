@@ -1,0 +1,31 @@
+size differs ankle_left.stl 4978 6912 [25.5 36.5 39.5] [25.5 39.8 46.2]
+size differs ankle_right.stl 4976 7246 [25.5 36.5 39.5] [25.5 39.8 46.2]
+gone banana_pcb_locker.stl
+gone bearing_roll.stl
+same outer size bottom_head_shell.stl 20970 13768 [ 20.1  91.8 116.7] [ 20.1  91.7 116.7]
+size differs face_part.stl 11412 20968 [12.5 44.6 87.7] [25.4 44.9 88.1]
+size differs foot_left.stl 19922 20968 [16.9 40.1 54. ] [16.9 40.3 54. ]
+size differs foot_right.stl 19952 20968 [16.9 40.1 54. ] [16.9 40.3 54. ]
+size differs hip_l.stl 20970 20970 [19.  32.5 34.5] [19.  32.3 34.2]
+same outer size jaw.stl 9918 15080 [29.4 68.7 91.4] [29.4 68.7 91.4]
+size differs jaw_soft.stl 6726 6738 [ 8.4 32.2 87.7] [ 8.3 31.4 88.1]
+size differs left_shell.stl 20970 20970 [33.7 41.7 80.9] [36.8 43.4 81.1]
+gone leg.stl
+gone m12_lens_holder.stl
+gone motor_support.stl
+size differs neck.stl 1468 4356 [ 2. 11. 20.] [ 5.  10.9 23. ]
+size differs neck_pitch.stl 7120 20970 [18.  27.7 35. ] [18.  28.8 35.6]
+gone noenoeil.stl
+size differs power_support.stl 12832 20968 [17.  54.5 83.5] [55.3 58.  72.8]
+size differs right_shell.stl 20970 20968 [31.8 41.7 80.9] [31.8 43.4 81.1]
+size differs soft_mouth_top.stl 7870 10014 [ 3.3 32.6 87.8] [ 3.3 32.8 88.2]
+gone sole_left.stl
+gone sole_right.stl
+same outer size top_head_shell.stl 16120 20970 [ 46.3  91.8 122.7] [ 46.4  91.8 122.8]
+size differs trunk_base.stl 3698 8600 [ 3. 36. 57.] [ 5.  36.6 57. ]
+size differs upper_leg_left.stl 12250 11900 [28.  47.7 61. ] [28.  48.2 61. ]
+size differs upper_leg_right.stl 12250 12232 [28.  47.7 61. ] [28.  48.2 61. ]
+gone upper_leg_rigidity_plate.stl
+size differs yaw2roll.stl 12404 20970 [20.5 23.  25.8] [23.6 26.6 38.9]
+same outer size yaw_roll_motion.stl 5814 7874 [22.5 34.  35.9] [22.5 34.  35.9]
+30 old 43 new; identical 0 size>0.1mm 17 same size other triangles 4 gone 9 | of the changed, over 1 mm: 10

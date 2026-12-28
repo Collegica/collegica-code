@@ -1,0 +1,32 @@
+2026-12-26T23:30:24.715392Z  WARN robotd: starting service="robotd" build=0.25.1 (rev unknown, not a CI build) exe=robotd pid=21162
+2026-12-26T23:30:24.716705Z  INFO robotd: serving robot IPC path=/tmp/duck0/duck.sock mode="660" model_api=3
+2026-12-26T23:30:24.716829Z  WARN robotd: --sim: the body is in MuJoCo addr=127.0.0.1:7801
+2026-12-26T23:30:25.546290Z  INFO duck_control::sim: simulated body addr=127.0.0.1:7801 protocol=1
+2026-12-26T23:30:25.557917Z  INFO duck_control::policy: policy network loaded path=alpha_walking.onnx family=obs[1,61] -> actions[1,14] layout="legacy" mouth="robot" recurrent=false
+2026-12-26T23:30:25.567471Z  INFO duck_control::policy: policy network loaded path=alpha_stand.onnx family=obs[1,61] -> actions[1,14] layout="legacy" mouth="robot" recurrent=false
+2026-12-26T23:30:25.576982Z  INFO duck_control::policy: policy network loaded path=alpha_sitstand.onnx family=obs[1,61] -> actions[1,14] layout="legacy" mouth="robot" recurrent=false
+2026-12-26T23:30:25.577050Z  WARN robotd: policy loaded mode="walk" walk=alpha_walking.onnx stand=Some("alpha_stand.onnx") sitstand=Some("alpha_sitstand.onnx") ground_pick=None kicks=false roulade=None limp_fall=true
+2026-12-26T23:30:25.577083Z  WARN robotd: control loop running joints=15 hz=50.0 driving=true
+2026-12-26T23:30:25.577999Z  INFO robotd: no such sound card; playing and recording on ALSA's default configured=plughw:aic3104 missing=aic3104
+2026-12-26T23:30:25.578193Z  WARN robotd::pickup: pickup detection unavailable error=loading /opt/robot/daemon/current/models/pickup_detector.onnx: File at `/opt/robot/daemon/current/models/pickup_detector.onnx` does not exist
+2026-12-26T23:30:25.578455Z  WARN robotd::sound: no voice bank — sounds are skipped (run `sounds ensure-bank`) bank=/var/lib/robot/sounds
+2026-12-26T23:30:26.579101Z  INFO robotd: goal PWM set goal_pwm=885 battery_v="7.40" follows_battery=false
+2026-12-26T23:30:26.819176Z  WARN duck_control::safety: torque on=true
+2026-12-26T23:30:26.819503Z  WARN robotd: posture: seated at torque on — ramping to the seat height=45% tilt=0°
+2026-12-26T23:30:26.819548Z  WARN robotd: enabling the policy: torque on, ramping to the seat HOME_RAMP=2s
+2026-12-26T23:30:28.819363Z  WARN robotd: at the seat pose, holding it; Start again rises
+2026-12-26T23:30:28.819449Z  WARN robotd: posture: seated — settling into the seat, then rising via the sitstand policy height=33% tilt=12°
+2026-12-26T23:30:32.019431Z  WARN duck_control::safety: the fall verdict changed fallen=true gravity_z=0.1957530183048391
+2026-12-26T23:30:32.278880Z  WARN duck_control::safety: the fall verdict changed fallen=false gravity_z=-0.5007930836390004
+2026-12-26T23:30:33.839487Z  INFO robotd::idle_head: idle look-around started
+2026-12-26T23:31:10.319109Z  INFO robotd::idle_head: idle look-around stopped spell_s=36.5
+2026-12-26T23:31:17.239270Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=505 deadman_ms=500 tripped=1
+2026-12-26T23:31:18.218444Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1485 deadman_ms=500 tripped=50
+2026-12-26T23:31:19.218508Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=2485 deadman_ms=500 tripped=100
+2026-12-26T23:31:19.699159Z  INFO robotd::idle_head: idle look-around started
+2026-12-26T23:31:20.218520Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=3485 deadman_ms=500 tripped=150
+2026-12-26T23:31:21.978843Z  INFO robotd::idle_head: idle look-around stopped spell_s=2.3
+2026-12-26T23:31:29.259086Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=506 deadman_ms=500 tripped=1
+2026-12-26T23:31:30.239148Z  WARN duck_control::safety: intents went stale — the velocity command is zeroed intent_age_ms=1486 deadman_ms=500 tripped=50
+2026-12-26T23:31:30.968335Z  INFO robotd: shutting down
+2026-12-26T23:31:30.979416Z  INFO robotd: control loop stopped
