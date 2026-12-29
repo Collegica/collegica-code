@@ -32,10 +32,10 @@ as *Fixed or Variable*: arithmetic, not advice.
 ## Added 2026-10-27: how the money reaches the family
 
 A section on the path from death benefit to heirs (company → capital dividend
-→ estate → will), the deemed sale of shares at death, and an anonymous worked
-example: a sole Ontario shareholder with a six-year-old heir and an online
-will. The example is a real reader's situation, used with permission and
-stripped of names, places, services and dates. Its legal points rest on
+→ estate → will), the deemed sale of shares at death, and a worked example: a
+sole Ontario shareholder with a young child and a simple will. The example is
+written as a hypothetical and does not describe any particular person, so
+publishing it does not rest on anyone's consent. Its legal points rest on
 ITA s. 70(5) and 70(5.3) (policy valued at cash surrender value at death) and
 s. 112(3.2) (stop-loss on capital dividends, partial relief for estates),
 both read on Justice Laws 2026-10-27, plus Ontario's estate administration

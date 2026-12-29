@@ -63,9 +63,10 @@ your own machine. Nothing is uploaded.
 > **Illustrative numbers**
 >
 >
-> Every figure in this article is invented, chosen to match the worked example
-> in the planning article: a person whose year costs `$X = $60,000`. The tool
-> was developed on real accounts; those numbers stay where they belong.
+> Every figure, name and household detail in the examples is invented, chosen to
+> match the worked example in the planning article: a person whose year costs
+> `$X = $60,000`. The tool was developed on real accounts; no amounts, counts or
+> household details from them appear here.
 
 ## Only one of six kinds of money movement is spending
 
@@ -81,11 +82,9 @@ six reasons, and a bank feed shows them all identically:
 | **Income** | Named explicitly, because an e-transfer from an employer looks like every other e-transfer. |
 | **Spending** | What is left. This is the number. |
 
-During development, every one of the first five was counted as spending at
-some point. The recurring figure fell by about 7% between the first run and
-the last, and almost the whole gap was classification, not arithmetic. That is
-the general lesson: **a budget tool's hard problem is taxonomy, not
-summation.**
+Each of the first five is easy to count as spending, and the gap that leaves is
+classification, not arithmetic. That is the general lesson: **a budget tool's
+hard problem is taxonomy, not summation.**
 
 ## What it reads
 
@@ -103,9 +102,8 @@ If a bank offers only PDF statements, a companion importer converts them to
 the same shape — and **refuses any statement it cannot reconcile against the
 totals printed on the statement itself.** That check is what makes the
 numbers trustworthy: a parsing bug and a real transaction look identical
-until you have a figure the bank itself asserts to compare against. Thirty-two
-statements across four institutions reconciled before the tool was allowed to
-draw a conclusion from any of them.
+until you have a figure the bank itself asserts to compare against. Every
+statement has to reconcile before the tool draws a conclusion from it.
 
 ### The normalised shape
 
@@ -155,7 +153,7 @@ categories:
 # --- A monthly obligation whose payment date wobbles across month-end -----
 level:
   - match: 'withdrawal.*interac'
-    note: support payment — made on the last day of the month
+    note: daycare fee — paid on the last day of the month
 
 # --- Things only you can classify, pinned to date and amount --------------
 dated:
@@ -173,9 +171,9 @@ one_off:
 Three of those sections exist because of specific failures:
 
 - **`level`** — a payment made on the last day of the month sometimes clears
-  on the 1st of the next. Bucketed by clearing date, some months looked empty
-  and others double, and the monthly spread read 57%–134% of the median when
-  the spending was steady. An obligation listed here is charged at its monthly
+  on the 1st of the next. Bucketed by clearing date, some months look empty
+  and others double, and the monthly spread can read 50%–150% of the median when
+  the spending is steady. An obligation listed here is charged at its monthly
   rate — what was actually paid, divided by the months observed. The tool
   refuses to level anything with fewer than three payments, because this is a
   fix for a calendar artefact, not a way to smooth real variation.
@@ -220,7 +218,7 @@ files 4   transactions 512   duplicates dropped 3
 categorised 97% of spending
 observed 2026-01-01 to 2026-08-31  (8 complete month(s))
 
-LEVELLED    $950/month — support payment — made on the last day of the month
+LEVELLED    $950/month — daycare fee — paid on the last day of the month
             $7,600 over 9 transfer(s) in 8 months, charged monthly
             instead of on the dates they cleared
 
@@ -258,17 +256,16 @@ Read the structure, not the numbers. Three things are doing the work:
 **Recurring is a median of complete months.** Only months fully inside the
 observed window count — a partial month understates. The median, not the
 mean, so one strange month cannot drag the year. And the spread is printed:
-90%–109% is a number you can plan on; 57%–134% is a warning, and the tool
+90%–109% is a number you can plan on; 50%–150% is a warning, and the tool
 says so rather than averaging through it.
 
 **Irregular items are decisions, not averages.** Anything large that does not
-repeat is held out and listed. In the real sample, one car repair was close to
-a full month of everything else; averaged in, it would have added a month and
-a half of imaginary spending to the year. Ignored, it would have hidden a real
-expense. So it is neither — it is put in front of you.
+repeat is held out and listed. In the sample above, the car repair is most of a
+month's recurring spending; averaged into eight months and multiplied by twelve,
+it would add $5,700 to the year. Ignored, it would hide a real expense. So it is neither — it is put in front of you.
 
 **A measurement is labelled as one.** The planning figure is recurring plus
-what you have stated. Nothing is extrapolated from seven weeks and printed in
+what you have stated. Nothing is extrapolated from a few weeks and printed in
 the same typeface as a measurement. The first version of the tool did exactly
 that, and the correction — *"is that an estimate? you don't have the whole
 year"* — is the single most important line in its history.
@@ -327,32 +324,28 @@ and the rules file is yours.
 
 ## What building it taught
 
-The tool was developed against one person's real accounts over a few days,
-and every wrong number it produced along the way came from the same place.
+The tool was developed against real accounts, and the lessons are these.
 
-**Almost nothing that mattered was in the statements.** That a large cheque
-was a loan to a friend; that a series of e-transfers was a family obligation;
-that a monthly fund purchase was savings — none of that is inferable, and
-every attempt to infer it was wrong. Lending inferred from an e-transfer
-pattern came to more than twice what had actually been lent. So the tool's
-skill has to be *asking well, not guessing well*: surface what it cannot
-classify, ranked by dollars, and turn each answer into a durable rule with
-the reason attached.
+**Much of what matters is not in the statements.** A statement cannot say whether
+a large cheque was a loan, whether a run of e-transfers is a standing
+obligation, or whether a monthly fund purchase is savings. Guessing from the
+pattern goes wrong. So the tool's skill has to be *asking well, not guessing
+well*: surface what it cannot classify, ranked by dollars, and turn each answer
+into a durable rule with the reason attached.
 
 **Reconciliation is what separates parsing from knowing.** Without a figure
 the bank itself asserts, there is no way to tell a regex bug from a real
-transaction. There were several: a stripped leading minus sign that turned a
-refund into a charge; column offsets read once instead of per page that
-overstated one month's withdrawals threefold. Each was caught only because a
-statement refused to reconcile.
+transaction. A stripped minus sign turns a refund into a charge; column offsets
+read once instead of per page put amounts in the wrong column. A statement that
+refuses to reconcile is how you catch it.
 
 **Variance in the bookkeeping looks exactly like variance in the life.** A
 tool that reports a swing has to be able to say whether the world moved or
 the calendar did. False alarms are why people stop using budgeting tools.
 
-**Load everything before concluding anything.** With only the credit cards
-imported, card payments looked like spending with no income behind them, and
-the loans looked like a large unexplained hole. Partial data does not give
+**Load everything before concluding anything.** With only some accounts
+imported, payments between them look like spending with no income behind them,
+and money lent looks like an unexplained hole. Partial data does not give
 partial conclusions; it gives confident wrong ones.
 
 ## Then: the prompts
@@ -404,7 +397,7 @@ home.
 My annual spending is $X = $60,000, measured from eight complete months
 of statements (monthly spread 90%-109% of median, so I trust it).
 
-Of that, 0.19X is a fixed family obligation and 0.69X is the mortgage
+Of that, 0.19X is a fixed childcare fee and 0.69X is the mortgage
 plus everything else recurring. Savings are currently 0.10X a year.
 Income is 1.9X. One irregular item this year, 0.06X, was a car repair I
 have judged one-time. I hold 0.05X in loans to a friend, unsecured.
@@ -413,7 +406,7 @@ Known yearly items not yet in a monthly figure: home insurance 0.024X,
 municipal tax 0.046X.
 
 1. Is the emergency floor of 0.25-0.5X reasonable given the fixed
-   obligation, or should it be larger?
+   childcare fee, or should it be larger?
 2. My savings rate is low for my income. Show me what 0.15X and 0.25X a
    year would each do over ten years at 4% real, and what I would have to
    give up to get there.
