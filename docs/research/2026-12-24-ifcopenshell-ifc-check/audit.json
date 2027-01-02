@@ -1,0 +1,62 @@
+{
+ "Duplex_A_20110907": {
+  "schedule": 295,
+  "psets": 2329,
+  "quantities": 21,
+  "validation": {},
+  "A102": {
+   "source": [
+    "#56=IFCRECTANGLEPROFILEDEF(.AREA.,$,#55,4.782999999999987,5.782999999999996);",
+    "#59=IFCEXTRUDEDAREASOLID(#56,#58,#9,2.581);",
+    "#65=IFCSHAPEREPRESENTATION(#27,'Body','SweptSolid',(#59));",
+    "#66=IFCPRODUCTDEFINITIONSHAPE($,$,(#65));",
+    "#68=IFCQUANTITYAREA('GSA BIM Area',$,$,30.14164524999992);",
+    "#69=IFCELEMENTQUANTITY('0TnLbAMunB8BqfZMTM2K4n',#33,'GSA Space Areas',$,'GSA BIM Area',(#68));",
+    "#70=IFCRELDEFINESBYPROPERTIES('3JCODKsnPDnQCwOVmiNtvy',#33,$,$,(#67),#69);",
+    "#67=IFCSPACE('0BTBFw6f90Nfh9rP1dlXr2',#33,'A102','',$,#53,#66,'Living Room',.ELEMENT.,.INTERNAL.,$);"
+   ],
+   "profile": 27.660088999999907,
+   "stored": 30.14164524999992,
+   "delta_pct": 8.971613395748745
+  }
+ },
+ "Clinic_Architectural": {
+  "schedule": 3298,
+  "psets": 27516,
+  "quantities": 269,
+  "validation": {
+   "IfcMaterialLayer.ToMaterialLayerSet": 4,
+   "IfcExtrudedAreaSolid.StyledByItem": 89
+  }
+ },
+ "Clinic_Structural": {
+  "schedule": 1100,
+  "psets": 13822,
+  "quantities": 0,
+  "validation": {
+   "IfcMaterialLayer.ToMaterialLayerSet": 2
+  }
+ },
+ "Clinic_HVAC": {
+  "schedule": 11363,
+  "psets": 32793,
+  "quantities": 260,
+  "validation": {
+   "RepresentationMaps": 10
+  }
+ },
+ "1807_EP_AR_v18": {
+  "schedule": 2862,
+  "psets": 10188,
+  "quantities": 1026,
+  "validation": {},
+  "grids": [
+   [
+    "1H2s9IBD6pu931S6f7FDpD",
+    [
+     "GeometricCurveSet"
+    ]
+   ]
+  ]
+ }
+}

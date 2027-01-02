@@ -1,0 +1,2 @@
+AttributeError: 'NoneType' object has no attribute 'data_dir'
+AttributeError: Calling operator "bpy.ops.bim.load_project" error, could not be found

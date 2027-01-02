@@ -1,0 +1,103 @@
+{
+ "rooms": {
+  "Duplex_A_20110907": {
+   "simple_outline": 17,
+   "within_0_1_pct": 17,
+   "within_1_pct": 17,
+   "walls_used": 57,
+   "walls_in_file": 57,
+   "largest_misses": {
+    "A103": -0.075,
+    "B104": -0.053,
+    "A202": -0.029,
+    "B202": -0.029,
+    "B203": -0.029,
+    "A203": -0.029,
+    "B103": 0.008,
+    "A104": -0.0,
+    "B205": -0.0,
+    "R301": 0.0
+   }
+  },
+  "Clinic_Architectural": {
+   "simple_outline": 264,
+   "within_0_1_pct": 225,
+   "within_1_pct": 255,
+   "walls_used": 1078,
+   "walls_in_file": 1080,
+   "largest_misses": {
+    "3R04": 8.661,
+    "3R02": 8.657,
+    "2R01": 3.784,
+    "2R02": 2.529,
+    "2C22": -2.357,
+    "3D01": -1.958,
+    "2D03": -1.934,
+    "3R01": 1.776,
+    "1F01": -1.434,
+    "2D04A": -0.798
+   }
+  }
+ },
+ "plans": {
+  "Duplex_A_20110907": {
+   "Level 1": [
+    7.966,
+    16.966
+   ],
+   "Level 2": [
+    7.966,
+    16.966
+   ],
+   "Roof": [
+    7.966,
+    16.966
+   ]
+  },
+  "Clinic_Architectural": {
+   "Roof - Main": [
+    47.226,
+    46.326
+   ],
+   "Second Floor": [
+    52.126,
+    56.366
+   ],
+   "First Floor": [
+    52.2595,
+    65.8072
+   ]
+  }
+ },
+ "A102": {
+  "floor": 27.660088999999903,
+  "to_wall_middle": 30.141645249999897,
+  "stored": 30.14164524999992
+ },
+ "clinic": {
+  "room_numbers_in_both": 247,
+  "same_floor": 244,
+  "stored_differs_over_1_pct": 244,
+  "room_1EC1": {
+   "architecture": [
+    50.95083500000132,
+    54.68369450000269
+   ],
+   "hvac": [
+    50.95083500000118,
+    50.9508350000011
+   ]
+  }
+ },
+ "beams": {
+  "compared": 94,
+  "flagged": 11,
+  "mesh_error_pct": [
+   0.106
+  ],
+  "flagged_ifc5d_error_pct": [
+   1.45,
+   5.2
+  ]
+ }
+}

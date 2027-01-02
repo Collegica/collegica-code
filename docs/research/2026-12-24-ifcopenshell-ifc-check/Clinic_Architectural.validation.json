@@ -1,0 +1,653 @@
+[
+ {
+  "attribute": "IfcMaterialLayer.ToMaterialLayerSet",
+  "instance": "#31918=IfcMaterialLayer(#30227,0.016,$)",
+  "level": "error",
+  "message": "With inverse:\n    ToMaterialLayerSet : IfcMaterialLayerSet FOR MaterialLayers\nValue:\n    [\n      1. #142812=IfcMaterialLayerSet((#31918,#31917,#31918),'Basic Wall:Interior - Rated 1-HR (92mm Stud)')\n      2. #142812=IfcMaterialLayerSet((#31918,#31917,#31918),'Basic Wall:Interior - Rated 1-HR (92mm Stud)')\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcMaterialLayer.ToMaterialLayerSet",
+  "instance": "#31917=IfcMaterialLayer(#11433,0.092,$)",
+  "level": "error",
+  "message": "With inverse:\n    ToMaterialLayerSet : IfcMaterialLayerSet FOR MaterialLayers\nValue:\n    [\n      1. #40002=IfcMaterialLayerSet((#5698,#31917,#5698),'Basic Wall:Interior - Partition (92mm Stud)')\n      2. #142812=IfcMaterialLayerSet((#31918,#31917,#31918),'Basic Wall:Interior - Rated 1-HR (92mm Stud)')\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcMaterialLayer.ToMaterialLayerSet",
+  "instance": "#28093=IfcMaterialLayer(#11433,0.152,$)",
+  "level": "error",
+  "message": "With inverse:\n    ToMaterialLayerSet : IfcMaterialLayerSet FOR MaterialLayers\nValue:\n    [\n      1. #40341=IfcMaterialLayerSet((#118164,#118165,#118166,#28093,#5698),'Basic Wall:Exterior - Insul Panel on Mtl. Stud')\n      2. #127603=IfcMaterialLayerSet((#28093,#5698),'Basic Wall:Interior - Furring (152 mm Stud)')\n      3. #142813=IfcMaterialLayerSet((#5698,#28093,#5698),'Basic Wall:Interior - Plumbing (152mm Stud)')\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13616=IfcExtrudedAreaSolid(#121146,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185617=IfcStyledItem(#13616,(#21),$)\n      2. #185621=IfcStyledItem(#13616,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13615=IfcExtrudedAreaSolid(#28087,#28255,#2,2.10996063418769)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185609=IfcStyledItem(#13615,(#100),$)\n      2. #185610=IfcStyledItem(#13615,(#100),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13613=IfcExtrudedAreaSolid(#121091,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185534=IfcStyledItem(#13613,(#21),$)\n      2. #185537=IfcStyledItem(#13613,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13612=IfcExtrudedAreaSolid(#31955,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185529=IfcStyledItem(#13612,(#21),$)\n      2. #185532=IfcStyledItem(#13612,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13611=IfcExtrudedAreaSolid(#121056,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185488=IfcStyledItem(#13611,(#21),$)\n      2. #185492=IfcStyledItem(#13611,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13610=IfcExtrudedAreaSolid(#121055,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185487=IfcStyledItem(#13610,(#21),$)\n      2. #185491=IfcStyledItem(#13610,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13609=IfcExtrudedAreaSolid(#121054,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185486=IfcStyledItem(#13609,(#21),$)\n      2. #185490=IfcStyledItem(#13609,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13608=IfcExtrudedAreaSolid(#121053,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185485=IfcStyledItem(#13608,(#21),$)\n      2. #185489=IfcStyledItem(#13608,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13607=IfcExtrudedAreaSolid(#121048,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185480=IfcStyledItem(#13607,(#21),$)\n      2. #185493=IfcStyledItem(#13607,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13606=IfcExtrudedAreaSolid(#121040,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185471=IfcStyledItem(#13606,(#21),$)\n      2. #185473=IfcStyledItem(#13606,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13605=IfcExtrudedAreaSolid(#121035,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185464=IfcStyledItem(#13605,(#21),$)\n      2. #185466=IfcStyledItem(#13605,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13604=IfcExtrudedAreaSolid(#121034,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185463=IfcStyledItem(#13604,(#21),$)\n      2. #185465=IfcStyledItem(#13604,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13603=IfcExtrudedAreaSolid(#121002,#3,#2,4.679999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185428=IfcStyledItem(#13603,(#21),$)\n      2. #185431=IfcStyledItem(#13603,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13602=IfcExtrudedAreaSolid(#120998,#3,#2,4.679999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185423=IfcStyledItem(#13602,(#21),$)\n      2. #185426=IfcStyledItem(#13602,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13601=IfcExtrudedAreaSolid(#79,#142177,#2,1.305999999999998)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185294=IfcStyledItem(#13601,(#50),$)\n      2. #185405=IfcStyledItem(#13601,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13600=IfcExtrudedAreaSolid(#79,#142168,#2,1.306000000000002)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185291=IfcStyledItem(#13600,(#50),$)\n      2. #185402=IfcStyledItem(#13600,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13599=IfcExtrudedAreaSolid(#79,#142157,#2,1.221666666666667)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185286=IfcStyledItem(#13599,(#50),$)\n      2. #185397=IfcStyledItem(#13599,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13598=IfcExtrudedAreaSolid(#79,#142152,#2,1.221666666666667)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185284=IfcStyledItem(#13598,(#50),$)\n      2. #185395=IfcStyledItem(#13598,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13597=IfcExtrudedAreaSolid(#79,#142150,#2,1.246666666666666)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185283=IfcStyledItem(#13597,(#50),$)\n      2. #185394=IfcStyledItem(#13597,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13596=IfcExtrudedAreaSolid(#79,#142145,#2,1.221666666666667)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185281=IfcStyledItem(#13596,(#50),$)\n      2. #185392=IfcStyledItem(#13596,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13595=IfcExtrudedAreaSolid(#120921,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185238=IfcStyledItem(#13595,(#21),$)\n      2. #185264=IfcStyledItem(#13595,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13594=IfcExtrudedAreaSolid(#120919,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185235=IfcStyledItem(#13594,(#21),$)\n      2. #185236=IfcStyledItem(#13594,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13593=IfcExtrudedAreaSolid(#120907,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185216=IfcStyledItem(#13593,(#21),$)\n      2. #185227=IfcStyledItem(#13593,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13592=IfcExtrudedAreaSolid(#120906,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185214=IfcStyledItem(#13592,(#21),$)\n      2. #185225=IfcStyledItem(#13592,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13591=IfcExtrudedAreaSolid(#120799,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185098=IfcStyledItem(#13591,(#21),$)\n      2. #185106=IfcStyledItem(#13591,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13590=IfcExtrudedAreaSolid(#120775,#3,#2,3.)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185069=IfcStyledItem(#13590,(#21),$)\n      2. #185121=IfcStyledItem(#13590,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13589=IfcExtrudedAreaSolid(#120771,#3,#2,3.)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185065=IfcStyledItem(#13589,(#21),$)\n      2. #185070=IfcStyledItem(#13589,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13588=IfcExtrudedAreaSolid(#120750,#3,#2,2.5)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185038=IfcStyledItem(#13588,(#21),$)\n      2. #185039=IfcStyledItem(#13588,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13587=IfcExtrudedAreaSolid(#120749,#3,#2,3.)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185037=IfcStyledItem(#13587,(#21),$)\n      2. #185054=IfcStyledItem(#13587,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13586=IfcExtrudedAreaSolid(#120745,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185027=IfcStyledItem(#13586,(#21),$)\n      2. #185213=IfcStyledItem(#13586,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13585=IfcExtrudedAreaSolid(#5697,#61143,#2,2.)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185010=IfcStyledItem(#13585,(#50),$)\n      2. #185015=IfcStyledItem(#13585,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13584=IfcExtrudedAreaSolid(#120725,#3,#2,1.650000000004451)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184994=IfcStyledItem(#13584,(#21),$)\n      2. #184998=IfcStyledItem(#13584,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13583=IfcExtrudedAreaSolid(#120724,#3,#2,1.650000000004451)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184993=IfcStyledItem(#13583,(#21),$)\n      2. #184995=IfcStyledItem(#13583,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13582=IfcExtrudedAreaSolid(#79,#141832,#2,0.8131055139365839)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184950=IfcStyledItem(#13582,(#50),$)\n      2. #185382=IfcStyledItem(#13582,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13581=IfcExtrudedAreaSolid(#79,#141824,#2,0.8131055139365839)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184948=IfcStyledItem(#13581,(#50),$)\n      2. #185379=IfcStyledItem(#13581,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13580=IfcExtrudedAreaSolid(#79,#141804,#2,1.22)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184942=IfcStyledItem(#13580,(#50),$)\n      2. #184944=IfcStyledItem(#13580,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13579=IfcExtrudedAreaSolid(#79,#141736,#2,0.9868944860634161)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184912=IfcStyledItem(#13579,(#50),$)\n      2. #185375=IfcStyledItem(#13579,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13578=IfcExtrudedAreaSolid(#79,#141730,#2,0.9868944860634161)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184909=IfcStyledItem(#13578,(#50),$)\n      2. #185381=IfcStyledItem(#13578,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13577=IfcExtrudedAreaSolid(#57313,#141623,#2,0.15)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184860=IfcStyledItem(#13577,(#50),$)\n      2. #185356=IfcStyledItem(#13577,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13576=IfcExtrudedAreaSolid(#57311,#141619,#42,0.15)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184858=IfcStyledItem(#13576,(#50),$)\n      2. #185354=IfcStyledItem(#13576,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13575=IfcExtrudedAreaSolid(#57310,#141617,#2,0.15)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184857=IfcStyledItem(#13575,(#50),$)\n      2. #185353=IfcStyledItem(#13575,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13574=IfcExtrudedAreaSolid(#57309,#141615,#2,0.15)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184856=IfcStyledItem(#13574,(#50),$)\n      2. #185352=IfcStyledItem(#13574,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13573=IfcExtrudedAreaSolid(#57308,#141613,#2,0.15)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184855=IfcStyledItem(#13573,(#50),$)\n      2. #185351=IfcStyledItem(#13573,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13572=IfcExtrudedAreaSolid(#57307,#141611,#2,0.15)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184854=IfcStyledItem(#13572,(#50),$)\n      2. #185350=IfcStyledItem(#13572,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13571=IfcExtrudedAreaSolid(#57306,#141609,#2,0.15)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184853=IfcStyledItem(#13571,(#50),$)\n      2. #185349=IfcStyledItem(#13571,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13570=IfcExtrudedAreaSolid(#57304,#141605,#2,0.15)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184851=IfcStyledItem(#13570,(#50),$)\n      2. #185347=IfcStyledItem(#13570,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13569=IfcExtrudedAreaSolid(#57303,#141603,#2,0.15)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184850=IfcStyledItem(#13569,(#50),$)\n      2. #185346=IfcStyledItem(#13569,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13568=IfcExtrudedAreaSolid(#79,#141371,#2,1.147693347546598)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184791=IfcStyledItem(#13568,(#50),$)\n      2. #185322=IfcStyledItem(#13568,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13567=IfcExtrudedAreaSolid(#79,#141365,#2,1.147693347546598)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184789=IfcStyledItem(#13567,(#50),$)\n      2. #185324=IfcStyledItem(#13567,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13566=IfcExtrudedAreaSolid(#79,#13531,#2,0.9999999999999998)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184783=IfcStyledItem(#13566,(#50),$)\n      2. #184784=IfcStyledItem(#13566,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13565=IfcExtrudedAreaSolid(#79,#141276,#2,1.026666666666626)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184763=IfcStyledItem(#13565,(#50),$)\n      2. #184765=IfcStyledItem(#13565,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13564=IfcExtrudedAreaSolid(#79,#141273,#2,1.00166666666663)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184762=IfcStyledItem(#13564,(#50),$)\n      2. #184764=IfcStyledItem(#13564,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13563=IfcExtrudedAreaSolid(#79,#141236,#2,0.4)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184745=IfcStyledItem(#13563,(#50),$)\n      2. #184746=IfcStyledItem(#13563,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13562=IfcExtrudedAreaSolid(#79,#141169,#2,0.04000000000000011)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184694=IfcStyledItem(#13562,(#50),$)\n      2. #184703=IfcStyledItem(#13562,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13561=IfcExtrudedAreaSolid(#79,#141163,#2,2.4)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184691=IfcStyledItem(#13561,(#50),$)\n      2. #184706=IfcStyledItem(#13561,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13560=IfcExtrudedAreaSolid(#79,#13531,#2,1.000000000000007)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184679=IfcStyledItem(#13560,(#50),$)\n      2. #184681=IfcStyledItem(#13560,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13559=IfcExtrudedAreaSolid(#79,#141102,#2,1.535)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184662=IfcStyledItem(#13559,(#50),$)\n      2. #184671=IfcStyledItem(#13559,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13554=IfcExtrudedAreaSolid(#120550,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184400=IfcStyledItem(#13554,(#21),$)\n      2. #184401=IfcStyledItem(#13554,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13553=IfcExtrudedAreaSolid(#120533,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184382=IfcStyledItem(#13553,(#21),$)\n      2. #184384=IfcStyledItem(#13553,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13552=IfcExtrudedAreaSolid(#120475,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184315=IfcStyledItem(#13552,(#21),$)\n      2. #184318=IfcStyledItem(#13552,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13551=IfcExtrudedAreaSolid(#120474,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184314=IfcStyledItem(#13551,(#21),$)\n      2. #184317=IfcStyledItem(#13551,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13550=IfcExtrudedAreaSolid(#79,#140243,#2,2.399999999999999)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184271=IfcStyledItem(#13550,(#50),$)\n      2. #185318=IfcStyledItem(#13550,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13549=IfcExtrudedAreaSolid(#79,#140237,#2,1.461041120263375)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184269=IfcStyledItem(#13549,(#50),$)\n      2. #184270=IfcStyledItem(#13549,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13548=IfcExtrudedAreaSolid(#79,#140225,#2,1.436041120263379)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184264=IfcStyledItem(#13548,(#50),$)\n      2. #184265=IfcStyledItem(#13548,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13547=IfcExtrudedAreaSolid(#120394,#3,#2,4.577999999999983)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184213=IfcStyledItem(#13547,(#21),$)\n      2. #184215=IfcStyledItem(#13547,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13546=IfcExtrudedAreaSolid(#120360,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184177=IfcStyledItem(#13546,(#21),$)\n      2. #184179=IfcStyledItem(#13546,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13545=IfcExtrudedAreaSolid(#120344,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184160=IfcStyledItem(#13545,(#21),$)\n      2. #184162=IfcStyledItem(#13545,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13544=IfcExtrudedAreaSolid(#120337,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184152=IfcStyledItem(#13544,(#21),$)\n      2. #184154=IfcStyledItem(#13544,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13543=IfcExtrudedAreaSolid(#120334,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184148=IfcStyledItem(#13543,(#21),$)\n      2. #184150=IfcStyledItem(#13543,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13542=IfcExtrudedAreaSolid(#120294,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184100=IfcStyledItem(#13542,(#21),$)\n      2. #184101=IfcStyledItem(#13542,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13541=IfcExtrudedAreaSolid(#120226,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184026=IfcStyledItem(#13541,(#21),$)\n      2. #184029=IfcStyledItem(#13541,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13540=IfcExtrudedAreaSolid(#31924,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184016=IfcStyledItem(#13540,(#21),$)\n      2. #184018=IfcStyledItem(#13540,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13539=IfcExtrudedAreaSolid(#120214,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184006=IfcStyledItem(#13539,(#21),$)\n      2. #184008=IfcStyledItem(#13539,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13538=IfcExtrudedAreaSolid(#31923,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #183929=IfcStyledItem(#13538,(#21),$)\n      2. #183948=IfcStyledItem(#13538,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13537=IfcExtrudedAreaSolid(#120130,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #183908=IfcStyledItem(#13537,(#21),$)\n      2. #183911=IfcStyledItem(#13537,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#13536=IfcExtrudedAreaSolid(#120121,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #183898=IfcStyledItem(#13536,(#21),$)\n      2. #183934=IfcStyledItem(#13536,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#9092=IfcExtrudedAreaSolid(#79,#142170,#2,1.330999999999998)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185292=IfcStyledItem(#9092,(#50),$)\n      2. #185293=IfcStyledItem(#9092,(#50),$)\n      3. #185404=IfcStyledItem(#9092,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#9091=IfcExtrudedAreaSolid(#79,#141368,#2,1.172693347546596)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184790=IfcStyledItem(#9091,(#50),$)\n      2. #184792=IfcStyledItem(#9091,(#50),$)\n      3. #185325=IfcStyledItem(#9091,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#9090=IfcExtrudedAreaSolid(#79,#13531,#2,1.)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184655=IfcStyledItem(#9090,(#50),$)\n      2. #184656=IfcStyledItem(#9090,(#50),$)\n      3. #184658=IfcStyledItem(#9090,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#9089=IfcExtrudedAreaSolid(#79,#140228,#2,2.399999999999999)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184266=IfcStyledItem(#9089,(#50),$)\n      2. #185313=IfcStyledItem(#9089,(#50),$)\n      3. #185314=IfcStyledItem(#9089,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#9088=IfcExtrudedAreaSolid(#120220,#3,#2,4.468000000004451)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184014=IfcStyledItem(#9088,(#21),$)\n      2. #184017=IfcStyledItem(#9088,(#21),$)\n      3. #184019=IfcStyledItem(#9088,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#9087=IfcExtrudedAreaSolid(#120206,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #183996=IfcStyledItem(#9087,(#21),$)\n      2. #184000=IfcStyledItem(#9087,(#21),$)\n      3. #184004=IfcStyledItem(#9087,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#9086=IfcExtrudedAreaSolid(#120091,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #183864=IfcStyledItem(#9086,(#21),$)\n      2. #183865=IfcStyledItem(#9086,(#21),$)\n      3. #183866=IfcStyledItem(#9086,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcMaterialLayer.ToMaterialLayerSet",
+  "instance": "#5698=IfcMaterialLayer(#27989,0.016,$)",
+  "level": "error",
+  "message": "With inverse:\n    ToMaterialLayerSet : IfcMaterialLayerSet FOR MaterialLayers\nValue:\n    [\n      1. #32521=IfcMaterialLayerSet((#118167,#5698),'Basic Wall:Interior - Furring (38 mm Stud)')\n      2. #40002=IfcMaterialLayerSet((#5698,#31917,#5698),'Basic Wall:Interior - Partition (92mm Stud)')\n      3. #40002=IfcMaterialLayerSet((#5698,#31917,#5698),'Basic Wall:Interior - Partition (92mm Stud)')\n      4. #40341=IfcMaterialLayerSet((#118164,#118165,#118166,#28093,#5698),'Basic Wall:Exterior - Insul Panel on Mtl. Stud')\n      5. #127603=IfcMaterialLayerSet((#28093,#5698),'Basic Wall:Interior - Furring (152 mm Stud)')\n      6. #142813=IfcMaterialLayerSet((#5698,#28093,#5698),'Basic Wall:Interior - Plumbing (152mm Stud)')\n      7. #142813=IfcMaterialLayerSet((#5698,#28093,#5698),'Basic Wall:Interior - Plumbing (152mm Stud)')\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#4334=IfcExtrudedAreaSolid(#5697,#61142,#2,2.)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185008=IfcStyledItem(#4334,(#50),$)\n      2. #185009=IfcStyledItem(#4334,(#50),$)\n      3. #185013=IfcStyledItem(#4334,(#50),$)\n      4. #185014=IfcStyledItem(#4334,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#3682=IfcExtrudedAreaSolid(#28102,#3,#2,4.46800000000445)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185212=IfcStyledItem(#3682,(#21),$)\n      2. #185218=IfcStyledItem(#3682,(#21),$)\n      3. #185219=IfcStyledItem(#3682,(#21),$)\n      4. #185223=IfcStyledItem(#3682,(#21),$)\n      5. #185248=IfcStyledItem(#3682,(#21),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#2263=IfcExtrudedAreaSolid(#28087,#28255,#2,1.200000000000004)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185583=IfcStyledItem(#2263,(#100),$)\n      2. #185585=IfcStyledItem(#2263,(#100),$)\n      3. #185587=IfcStyledItem(#2263,(#100),$)\n      4. #185589=IfcStyledItem(#2263,(#100),$)\n      5. #185591=IfcStyledItem(#2263,(#100),$)\n      6. #185594=IfcStyledItem(#2263,(#100),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#2261=IfcExtrudedAreaSolid(#79,#141117,#2,1.499999999999997)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #184668=IfcStyledItem(#2261,(#50),$)\n      2. #184669=IfcStyledItem(#2261,(#50),$)\n      3. #184677=IfcStyledItem(#2261,(#50),$)\n      4. #184678=IfcStyledItem(#2261,(#50),$)\n      5. #184680=IfcStyledItem(#2261,(#50),$)\n      6. #184682=IfcStyledItem(#2261,(#50),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#1127=IfcExtrudedAreaSolid(#2240,#2250,#2,2.10996063418769)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185601=IfcStyledItem(#1127,(#100),$)\n      2. #185603=IfcStyledItem(#1127,(#100),$)\n      3. #185604=IfcStyledItem(#1127,(#100),$)\n      4. #185605=IfcStyledItem(#1127,(#100),$)\n      5. #185606=IfcStyledItem(#1127,(#100),$)\n      6. #185607=IfcStyledItem(#1127,(#100),$)\n      7. #185608=IfcStyledItem(#1127,(#100),$)\n      8. #185611=IfcStyledItem(#1127,(#100),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcExtrudedAreaSolid.StyledByItem",
+  "instance": "#1126=IfcExtrudedAreaSolid(#2240,#2250,#2,1.200000000000004)",
+  "level": "error",
+  "message": "With inverse:\n    StyledByItem : SET [0:1] OF IfcStyledItem FOR Item\nValue:\n    [\n      1. #185581=IfcStyledItem(#1126,(#100),$)\n      2. #185582=IfcStyledItem(#1126,(#100),$)\n      3. #185584=IfcStyledItem(#1126,(#100),$)\n      4. #185586=IfcStyledItem(#1126,(#100),$)\n      5. #185590=IfcStyledItem(#1126,(#100),$)\n      6. #185592=IfcStyledItem(#1126,(#100),$)\n      7. #185593=IfcStyledItem(#1126,(#100),$)\n      8. #185595=IfcStyledItem(#1126,(#100),$)\n    ]\nNot valid\n",
+  "type": "schema"
+ }
+]

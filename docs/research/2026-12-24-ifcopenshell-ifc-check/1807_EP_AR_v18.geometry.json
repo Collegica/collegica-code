@@ -1,0 +1,36 @@
+{
+ "shapes": 2846,
+ "visible": 1958,
+ "closed": 1813,
+ "represented_missing": {
+  "IfcGrid": 1
+ },
+ "visible_span": [
+  60.470473,
+  43.951045,
+  19.738287
+ ],
+ "svg": {},
+ "glb": {
+  "products": 1958,
+  "missing": {
+   "IfcOpeningElement": 603,
+   "IfcSpace": 285
+  },
+  "extra": [],
+  "max_mm": 0.001769978553056717,
+  "over_mm": 0,
+  "tri_diff": 0
+ },
+ "obj": {
+  "products": 1958,
+  "missing": {
+   "IfcOpeningElement": 603,
+   "IfcSpace": 285
+  },
+  "extra": [],
+  "max_mm": 4.656612873077393e-06,
+  "over_mm": 0,
+  "tri_diff": 0
+ }
+}

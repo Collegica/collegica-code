@@ -1,0 +1,72 @@
+[
+ {
+  "attribute": "RepresentationMaps",
+  "instance": "#275686=IfcPipeSegmentType('1UQxgjFRn7IR740odrfVLS',#1,'Pipe Types:Standard:744729',$,'',$,(),'142438','Pipe Types:Standard:744729',.NOTDEFINED.)",
+  "level": "error",
+  "message": "With attribute:\n    <attribute RepresentationMaps?: <list [1:?] of <entity IfcRepresentationMap>>>\nValue:\n    ()\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "RepresentationMaps",
+  "instance": "#110535=IfcDuctSegmentType('1UQxgjFRn7IR740odrfVLM',#1,'Flex Duct Round:Flex - Round:576877',$,'',$,(),'142444','Flex Duct Round:Flex - Round:576877',.NOTDEFINED.)",
+  "level": "error",
+  "message": "With attribute:\n    <attribute RepresentationMaps?: <list [1:?] of <entity IfcRepresentationMap>>>\nValue:\n    ()\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "RepresentationMaps",
+  "instance": "#110534=IfcDuctSegmentType('3tBjav8Fj5SB8_YFKe6Fbc',#1,'Rectangular Duct:Radius Elbows / Tees:576236',$,'',$,(),'142431','Rectangular Duct:Radius Elbows / Tees:576236',.NOTDEFINED.)",
+  "level": "error",
+  "message": "With attribute:\n    <attribute RepresentationMaps?: <list [1:?] of <entity IfcRepresentationMap>>>\nValue:\n    ()\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "RepresentationMaps",
+  "instance": "#110533=IfcDuctSegmentType('3tBjav8Fj5SB8_YFKe6Fbb',#1,'Round Duct:Taps / Short Radius:588484',$,'',$,(),'142428','Round Duct:Taps / Short Radius:588484',.NOTDEFINED.)",
+  "level": "error",
+  "message": "With attribute:\n    <attribute RepresentationMaps?: <list [1:?] of <entity IfcRepresentationMap>>>\nValue:\n    ()\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "RepresentationMaps",
+  "instance": "#110532=IfcDuctSegmentType('3tBjav8Fj5SB8_YFKe6FbY',#1,'Rectangular Duct:Mitered Elbows / Taps:577357',$,'',$,(),'142427','Rectangular Duct:Mitered Elbows / Taps:577357',.NOTDEFINED.)",
+  "level": "error",
+  "message": "With attribute:\n    <attribute RepresentationMaps?: <list [1:?] of <entity IfcRepresentationMap>>>\nValue:\n    ()\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "RepresentationMaps",
+  "instance": "#110531=IfcDuctSegmentType('3nqCOIp7z3aPCQbA5dZF8x',#1,'Round Duct:Circular duct:710254',$,'',$,(),'555509','Round Duct:Circular duct:710254',.NOTDEFINED.)",
+  "level": "error",
+  "message": "With attribute:\n    <attribute RepresentationMaps?: <list [1:?] of <entity IfcRepresentationMap>>>\nValue:\n    ()\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "RepresentationMaps",
+  "instance": "#110530=IfcDuctSegmentType('3tBjav8Fj5SB8_YFKe6FbW',#1,'Rectangular Duct:Radius Elbows / Taps:585454',$,'',$,(),'142425','Rectangular Duct:Radius Elbows / Taps:585454',.NOTDEFINED.)",
+  "level": "error",
+  "message": "With attribute:\n    <attribute RepresentationMaps?: <list [1:?] of <entity IfcRepresentationMap>>>\nValue:\n    ()\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "RepresentationMaps",
+  "instance": "#110529=IfcDuctSegmentType('3tBjav8Fj5SB8_YFKe6Fba',#1,'Round Duct:Tees:595296',$,'',$,(),'142429','Round Duct:Tees:595296',.NOTDEFINED.)",
+  "level": "error",
+  "message": "With attribute:\n    <attribute RepresentationMaps?: <list [1:?] of <entity IfcRepresentationMap>>>\nValue:\n    ()\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "RepresentationMaps",
+  "instance": "#110528=IfcDuctSegmentType('3tBjav8Fj5SB8_YFKe6Fbd',#1,'Round Duct:Taps:576861',$,'',$,(),'142430','Round Duct:Taps:576861',.NOTDEFINED.)",
+  "level": "error",
+  "message": "With attribute:\n    <attribute RepresentationMaps?: <list [1:?] of <entity IfcRepresentationMap>>>\nValue:\n    ()\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "RepresentationMaps",
+  "instance": "#110527=IfcDuctSegmentType('3tBjav8Fj5SB8_YFKe6FbZ',#1,'Rectangular Duct:Mitered Elbows / Tees:625800',$,'',$,(),'142426','Rectangular Duct:Mitered Elbows / Tees:625800',.NOTDEFINED.)",
+  "level": "error",
+  "message": "With attribute:\n    <attribute RepresentationMaps?: <list [1:?] of <entity IfcRepresentationMap>>>\nValue:\n    ()\nNot valid\n",
+  "type": "schema"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "attribute": "IfcMaterialLayer.ToMaterialLayerSet",
+  "instance": "#88226=IfcMaterialLayer(#23017,0.15,$)",
+  "level": "error",
+  "message": "With inverse:\n    ToMaterialLayerSet : IfcMaterialLayerSet FOR MaterialLayers\nValue:\n    [\n      1. #218235=IfcMaterialLayerSet((#88226),'Floor:150mm Slab on Grade')\n      2. #218237=IfcMaterialLayerSet((#88226),'Floor:150mm Exterior Slab on Grade')\n    ]\nNot valid\n",
+  "type": "schema"
+ },
+ {
+  "attribute": "IfcMaterialLayer.ToMaterialLayerSet",
+  "instance": "#80428=IfcMaterialLayer(#82415,0.038,$)",
+  "level": "error",
+  "message": "With inverse:\n    ToMaterialLayerSet : IfcMaterialLayerSet FOR MaterialLayers\nValue:\n    [\n      1. #221003=IfcMaterialLayerSet((#218228,#80428),'Floor:64mm Concrete With 38mm Metal Deck')\n      2. #229561=IfcMaterialLayerSet((#218234,#218232,#80428),'Basic Roof:EPDM Membrane on Rigid Insul on Metal Deck')\n      3. #229562=IfcMaterialLayerSet((#218231,#80428,#218233),'Basic Roof:Standing Seam Metal Roof')\n    ]\nNot valid\n",
+  "type": "schema"
+ }
+]

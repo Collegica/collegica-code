@@ -1,0 +1,136 @@
+{
+ "1807_EP_AR_v18": {
+  "stored": {
+   "Component Quantities": 1026
+  },
+  "checked": {
+   "AR_Ruum/120_Pindala": [
+    273,
+    10,
+    1.1376917314055879
+   ],
+   "NetFloorArea": [
+    285,
+    0,
+    2.7700919336126617e-08
+   ],
+   "NetVolume": [
+    655,
+    0,
+    9.38479782774948e-06
+   ],
+   "Sum of component volumes": [
+    671,
+    474,
+    40.29853618415237
+   ],
+   "NetSurfaceArea": [
+    74,
+    0,
+    1.1193850291135732e-07
+   ]
+  },
+  "AR_Ruum/120_Pindala": {
+   "spaces": 285,
+   "comma_decimal": 273,
+   "other_text": {
+    "0.000": 10,
+    "18-5": 1,
+    "7.7": 1
+   },
+   "within_0.05_m2": 273,
+   "max_abs_delta_m2": 0.049999998127042034
+  }
+ },
+ "Clinic_Architectural": {
+  "stored": {
+   "GSA Space Areas": 269
+  },
+  "checked": {
+   "NetVolume": [
+    1129,
+    0,
+    9.599467887255742e-08
+   ],
+   "GSA BIM Area": [
+    269,
+    267,
+    44.10554713970092
+   ],
+   "NetFloorArea": [
+    269,
+    0,
+    5.551115123125783e-14
+   ],
+   "NetSurfaceArea": [
+    9,
+    0,
+    0.0
+   ]
+  }
+ },
+ "Clinic_HVAC": {
+  "stored": {
+   "GSA Space Areas": 260
+  },
+  "checked": {
+   "GSA BIM Area": [
+    260,
+    0,
+    0.0105095228270069
+   ],
+   "NetFloorArea": [
+    263,
+    0,
+    4.440892098500626e-14
+   ],
+   "NetVolume": [
+    263,
+    0,
+    1.567634910770721e-11
+   ]
+  }
+ },
+ "Clinic_Structural": {
+  "stored": {},
+  "checked": {
+   "NetVolume": [
+    218,
+    11,
+    5.088136015875766
+   ],
+   "NetSurfaceArea": [
+    94,
+    12,
+    13.554990634087671
+   ]
+  }
+ },
+ "Duplex_A_20110907": {
+  "stored": {
+   "GSA Space Areas": 21
+  },
+  "checked": {
+   "NetVolume": [
+    92,
+    0,
+    1.2378986724570495e-11
+   ],
+   "NetSurfaceArea": [
+    12,
+    0,
+    9.992007221626409e-14
+   ],
+   "GSA BIM Area": [
+    19,
+    19,
+    29.394650368033616
+   ],
+   "NetFloorArea": [
+    19,
+    0,
+    1.6653345369377348e-13
+   ]
+  }
+ }
+}

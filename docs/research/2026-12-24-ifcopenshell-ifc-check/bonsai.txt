@@ -1,0 +1,30 @@
+Duplex_A_20110907.ifc exit 0
+Import finished in 1.38 seconds
+Scheduled 295
+Export finished in 0.51 seconds
+        9.65 real         4.79 user         1.05 sys
+           556515328  maximum resident set size
+Clinic_Architectural.ifc exit 0
+Import finished in 14.89 seconds
+Scheduled 3298
+Export finished in 3.40 seconds
+       26.62 real        18.36 user         2.39 sys
+           895680512  maximum resident set size
+Clinic_Structural.ifc exit 0
+Import finished in 7.04 seconds
+Scheduled 1100
+Export finished in 6.80 seconds
+       22.79 real        12.55 user         2.85 sys
+           928006144  maximum resident set size
+Clinic_HVAC.ifc exit 0
+Import finished in 14.54 seconds
+Scheduled 11363
+Export finished in 10.08 seconds
+       39.51 real        17.33 user         3.82 sys
+          1252425728  maximum resident set size
+1807_EP_AR_v18.ifc exit 0
+Import finished in 14.03 seconds
+Scheduled 2862
+Export finished in 3.05 seconds
+       28.17 real        26.70 user         2.52 sys
+           871514112  maximum resident set size

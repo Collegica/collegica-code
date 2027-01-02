@@ -1,0 +1,42 @@
+{
+ "classes": {
+  "IfcBeam": 738,
+  "IfcBuilding": 1,
+  "IfcBuildingStorey": 4,
+  "IfcColumn": 195,
+  "IfcFooting": 96,
+  "IfcOpeningElement": 7,
+  "IfcRailing": 3,
+  "IfcRamp": 1,
+  "IfcRampFlight": 1,
+  "IfcRoof": 12,
+  "IfcSite": 1,
+  "IfcSlab": 13,
+  "IfcStair": 1,
+  "IfcStairFlight": 1,
+  "IfcWallStandardCase": 26
+ },
+ "elements": 1094,
+ "geometry_with_mesh_checks": [
+  38.341,
+  266960896
+ ],
+ "ifc5d": [
+  3.423,
+  282624000
+ ],
+ "ifc5d_threads": 1,
+ "open": [
+  0.362,
+  188301312
+ ],
+ "products": 1100,
+ "scales": {
+  "AREA": 1.0,
+  "LENGTH": 1.0,
+  "VOLUME": 1.0
+ },
+ "schema": "IFC2X3",
+ "validation": 2,
+ "walls": 26
+}

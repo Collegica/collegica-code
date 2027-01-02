@@ -1,0 +1,38 @@
+{
+ "classes": {
+  "IfcBuilding": 1,
+  "IfcBuildingStorey": 4,
+  "IfcDistributionPort": 7390,
+  "IfcEnergyConversionDevice": 3,
+  "IfcFlowController": 115,
+  "IfcFlowFitting": 1590,
+  "IfcFlowMovingDevice": 8,
+  "IfcFlowSegment": 1548,
+  "IfcFlowTerminal": 440,
+  "IfcSite": 1,
+  "IfcSpace": 263
+ },
+ "elements": 3704,
+ "geometry_with_mesh_checks": [
+  79.661,
+  319700992
+ ],
+ "ifc5d": [
+  1.902,
+  360038400
+ ],
+ "ifc5d_threads": 1,
+ "open": [
+  0.984,
+  250085376
+ ],
+ "products": 11363,
+ "scales": {
+  "AREA": 1e-06,
+  "LENGTH": 0.001,
+  "VOLUME": 1e-09
+ },
+ "schema": "IFC2X3",
+ "validation": 10,
+ "walls": 0
+}

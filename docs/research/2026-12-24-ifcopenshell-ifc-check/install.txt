@@ -1,0 +1,13 @@
+Thu Dec 24 15:22:01 UTC 2026
+ProductName:		macOS
+ProductVersion:		27.3.1
+BuildVersion:		26C91
+arm64
+Python 3.13.13
+IfcOpenShell IfcConvert 0.9.0post1+b5e509b
+5ee3033932f5baed6a251bb0577f1cd7e3fad0c73c1f4f1b34989815407e5667  bonsai_py313-0.9.0-post1-macos-arm64.zip
+094b5c2dd4f861216464b86762676cb18f894250a71930e1fcc9a463547ac648  ifcconvert-0.9.0post1-macosm164.zip
+Successfully installed bcf-client-0.9.0 blinker-1.9.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 defusedxml-0.7.1 elementpath-5.1.4 flask-3.1.3 idna-3.22 ifc5d-0.9.0 ifcopenshell-0.9.0.post1 ifctester-0.9.0 isodate-0.7.2 itsdangerous-2.2.0 jinja2-3.1.6 lark-1.3.1 markupsafe-3.0.4 numpy-2.5.5 odfpy-1.4.1 pyparsing-3.3.4 pystache-0.6.8 python-dateutil-4.0.0 requests-2.34.2 shapely-2.2.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.1 werkzeug-3.1.9 xmlschema-4.3.2 xsdata-26.12
+Successfully installed attrs-26.1.0 bpy-5.2.6 cattrs-26.2.1 cython-3.3.2 pillow-13.0.0 zstandard-0.26.0
+Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 alembic-1.20.0 attrs-26.1.0 bcf-client-0.9.0.post1 bidict-0.24.1 blinker-1.9.0 bonsai-0.9.0.post1 bpypolyskel-0.0.1 brickschema-0.8.0 brickschema-rdflib-sqlalchemy-0.7.1 bsdd-0.9.0.post1 cachebox-5.2.3 cjio-0.9.0 click-8.5.0 deepdiff-9.1.0 defusedxml-0.7.1 elementpath-5.1.4 et-xmlfile-2.0.0 ezdxf-1.4.4 flask-3.1.3 fonttools-4.67.0 frozenlist-1.8.0 gitdb-4.0.12 gitpython-3.2.1 h11-0.16.0 html5rdf-1.2.1 idna-3.20 ifc4d-0.9.0.post1 ifc5d-0.9.0.post1 ifccityjson-0.9.0.post1 ifcclash-0.9.0.post1 ifccsv-0.9.0.post1 ifcdiff-0.9.0.post1 ifcfm-0.9.0.post1 ifcjson-0.1.0 ifcopenshell-0.9.0.post1 ifcpatch-0.9.0.post1 ifctester-0.9.0.post1 iniconfig-2.3.1 isodate-0.7.2 itsdangerous-2.2.0 jinja2-3.1.6 lark-1.3.1 lxml-6.1.3 mako-1.4.3 markdown-it-py-4.2.0 markupsafe-3.0.4 mdurl-0.1.2 multidict-7.1.0 natsort-8.4.0 networkx-3.7 odfpy-1.4.1 openpyxl-3.1.5 orderly-set-5.5.0 owlrl-7.6.2 packaging-26.3 pandas-3.0.6 pillow-12.3.0 platformdirs-4.13.0 pluggy-1.7.0 prettytable-3.18.0 propcache-0.5.4 pygments-2.21.0 pyp6xer-1.16.0 pyparsing-3.3.3 pyradiance-1.3.0 pyshacl-0.40.1 pyshifty-0.5.1 pystache-0.6.8 pytest-9.1.1 python-dateutil-2.9.0.post0 python-engineio-4.14.0 python-socketio-5.17.0 pytz-2026.5 rdflib-7.6.0 reasonable-0.4.4 shapely-2.2.0 simple-websocket-1.1.0 six-1.17.0 smmap-5.0.3 sqlalchemy-2.1.4 svgwrite-1.4.3 typing-extensions-4.16.0 tzfpy-2.1.1 wcwidth-0.9.2 werkzeug-3.1.9 wsproto-1.3.2 xmlschema-4.3.2 xsdata-26.2 yarl-1.25.1
+Successfully installed scipy-1.18.1 svgpathtools-1.8.0 svgwrite-1.4.3

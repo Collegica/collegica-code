@@ -1,0 +1,46 @@
+{
+ "classes": {
+  "IfcBuilding": 1,
+  "IfcBuildingStorey": 4,
+  "IfcCovering": 250,
+  "IfcCurtainWall": 31,
+  "IfcDoor": 254,
+  "IfcFlowTerminal": 102,
+  "IfcFurnishingElement": 118,
+  "IfcMember": 534,
+  "IfcOpeningElement": 403,
+  "IfcPlate": 172,
+  "IfcRailing": 9,
+  "IfcSite": 1,
+  "IfcSlab": 3,
+  "IfcSpace": 269,
+  "IfcStair": 3,
+  "IfcStairFlight": 6,
+  "IfcWall": 15,
+  "IfcWallStandardCase": 1065,
+  "IfcWindow": 58
+ },
+ "elements": 3023,
+ "geometry_with_mesh_checks": [
+  28.065,
+  414826496
+ ],
+ "ifc5d": [
+  4.945,
+  414826496
+ ],
+ "ifc5d_threads": 1,
+ "open": [
+  0.365,
+  152453120
+ ],
+ "products": 3298,
+ "scales": {
+  "AREA": 1.0,
+  "LENGTH": 1.0,
+  "VOLUME": 1.0
+ },
+ "schema": "IFC2X3",
+ "validation": 93,
+ "walls": 1080
+}

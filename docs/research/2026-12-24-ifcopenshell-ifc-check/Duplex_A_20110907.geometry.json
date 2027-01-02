@@ -1,0 +1,47 @@
+{
+ "shapes": 286,
+ "visible": 215,
+ "closed": 167,
+ "represented_missing": {},
+ "visible_span": [
+  9.283,
+  26.565468,
+  8.1848
+ ],
+ "svg": {
+  "storey-7b7032cc-b822-417b-9aea-6429f95d6512": [
+   7.966,
+   16.966
+  ],
+  "storey-7b7032cc-b822-417b-9aea-6429f95d6693": [
+   7.966,
+   16.966
+  ],
+  "storey-7b7032cc-b822-417b-9aea-6429f95f770e": [
+   7.966,
+   16.966
+  ]
+ },
+ "glb": {
+  "products": 215,
+  "missing": {
+   "IfcOpeningElement": 50,
+   "IfcSpace": 21
+  },
+  "extra": [],
+  "max_mm": 0.0007629394218611196,
+  "over_mm": 0,
+  "tri_diff": 0
+ },
+ "obj": {
+  "products": 215,
+  "missing": {
+   "IfcOpeningElement": 50,
+   "IfcSpace": 21
+  },
+  "extra": [],
+  "max_mm": 4.796163466380676e-11,
+  "over_mm": 0,
+  "tri_diff": 0
+ }
+}

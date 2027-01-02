@@ -1,0 +1,32 @@
+{
+ "shapes": 1085,
+ "visible": 1078,
+ "closed": 426,
+ "represented_missing": {},
+ "visible_span": [
+  55.685,
+  77.099503,
+  16.019972
+ ],
+ "svg": {},
+ "glb": {
+  "products": 1078,
+  "missing": {
+   "IfcOpeningElement": 7
+  },
+  "extra": [],
+  "max_mm": 0.0018920898341434622,
+  "over_mm": 0,
+  "tri_diff": 0
+ },
+ "obj": {
+  "products": 1078,
+  "missing": {
+   "IfcOpeningElement": 7
+  },
+  "extra": [],
+  "max_mm": 4.973799150320701e-11,
+  "over_mm": 0,
+  "tri_diff": 0
+ }
+}
