@@ -1,0 +1,461 @@
+# 2026-12-23T18:23:40-05:00 https://www.summitly.ca/api/mcp
+## tools/call {"name": "calculate_land_transfer_tax", "arguments": {"price": 650000, "toronto": true, "firstTimeBuyer": true}}
+{
+ "content": [
+  {
+   "type": "text",
+   "text": "{\"result\":{\"provincial\":9475,\"municipal\":9475,\"provincialRebate\":4000,\"municipalRebate\":4475,\"total\":10475,\"firstTimeBuyerRefundMax\":{\"ontario\":4000,\"toronto\":4475},\"asOf\":\"2017-01-01\",\"sources\":[{\"title\":\"Calculating land transfer tax — Government of Ontario\",\"url\":\"https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax\"},{\"title\":\"Municipal Land Transfer Tax rates and fees — City of Toronto\",\"url\":\"https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/\"}]},\"page\":\"https://www.summitly.ca/calculators/land-transfer-tax?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=calculate_land_transfer_tax\",\"disclaimer\":\"Estimate only, not financial advice.\"}"
+  }
+ ],
+ "structuredContent": {
+  "result": {
+   "provincial": 9475,
+   "municipal": 9475,
+   "provincialRebate": 4000,
+   "municipalRebate": 4475,
+   "total": 10475,
+   "firstTimeBuyerRefundMax": {
+    "ontario": 4000,
+    "toronto": 4475
+   },
+   "asOf": "2017-01-01",
+   "sources": [
+    {
+     "title": "Calculating land transfer tax — Government of Ontario",
+     "url": "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax"
+    },
+    {
+     "title": "Municipal Land Transfer Tax rates and fees — City of Toronto",
+     "url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/"
+    }
+   ]
+  },
+  "page": "https://www.summitly.ca/calculators/land-transfer-tax?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=calculate_land_transfer_tax",
+  "disclaimer": "Estimate only, not financial advice."
+ },
+ "isError": false
+}
+
+# 2026-12-23T18:23:43-05:00 https://www.summitly.ca/api/mcp
+## tools/call {"name": "calculate_closing_costs", "arguments": {"price": 650000, "downPayment": 40000, "toronto": true, "firstTimeBuyer": true}}
+{
+ "content": [
+  {
+   "type": "text",
+   "text": "{\"result\":{\"provincialLtt\":9475,\"municipalLtt\":9475,\"provincialRebate\":4000,\"municipalRebate\":4475,\"lttAfterRebates\":10475,\"legal\":2000,\"inspection\":550,\"titleInsurance\":350,\"disbursements\":600,\"cmhcPst\":1952,\"total\":15927,\"assumptions\":\"Legal, inspection, title insurance and disbursement figures are starting assumptions, not quotes.\",\"asOf\":\"2017-01-01\",\"sources\":[{\"title\":\"Calculating land transfer tax — Government of Ontario\",\"url\":\"https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax\"},{\"title\":\"Municipal Land Transfer Tax rates and fees — City of Toronto\",\"url\":\"https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/\"}]},\"page\":\"https://www.summitly.ca/buy/closing-costs?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=calculate_closing_costs\",\"disclaimer\":\"Estimate only, not financial advice.\"}"
+  }
+ ],
+ "structuredContent": {
+  "result": {
+   "provincialLtt": 9475,
+   "municipalLtt": 9475,
+   "provincialRebate": 4000,
+   "municipalRebate": 4475,
+   "lttAfterRebates": 10475,
+   "legal": 2000,
+   "inspection": 550,
+   "titleInsurance": 350,
+   "disbursements": 600,
+   "cmhcPst": 1952,
+   "total": 15927,
+   "assumptions": "Legal, inspection, title insurance and disbursement figures are starting assumptions, not quotes.",
+   "asOf": "2017-01-01",
+   "sources": [
+    {
+     "title": "Calculating land transfer tax — Government of Ontario",
+     "url": "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax"
+    },
+    {
+     "title": "Municipal Land Transfer Tax rates and fees — City of Toronto",
+     "url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/"
+    }
+   ]
+  },
+  "page": "https://www.summitly.ca/buy/closing-costs?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=calculate_closing_costs",
+  "disclaimer": "Estimate only, not financial advice."
+ },
+ "isError": false
+}
+
+# 2026-12-23T18:23:47-05:00 https://mcp.dibz.ca/claude
+## tools/call {"name": "calculate_costs", "arguments": {"price": 650000, "city": "Toronto", "toronto": true, "firstTime": true, "downPayment": 40000, "kind": "condo"}}
+{
+ "content": [
+  {
+   "type": "text",
+   "text": "At $650,000 in Toronto: down payment $40,000 (6.15%), land transfer tax $10,475, cash to close about $55,277, monthly mortgage payment $3,438 at 4.29% (Avg. new insured 5-yr fixed · Bank of Canada · Oct 2026) over 25 years, including $24,400 of mortgage insurance on the loan. Income to qualify: about $131,352 a year (stress test at 6.29%). Under 20% down, the mortgage needs default insurance (CMHC or another insurer); the premium is added to the loan. Estimates from published rates, not advice. A lender, lawyer or licensed agent confirms the real numbers. Source: Dibz home cost calculator, https://dibz.ca/mortgage?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=calculate_costs_source"
+  }
+ ],
+ "structuredContent": {
+  "price": 650000,
+  "toronto": true,
+  "firstTime": true,
+  "foreign": false,
+  "kind": "condo",
+  "downPayment": 40000,
+  "downPct": 6.15,
+  "minDownPayment": 40000,
+  "insured": true,
+  "insurancePremium": 24400,
+  "loan": 634400,
+  "amortYears": 25,
+  "rate": {
+   "pct": 4.29,
+   "label": "Avg. new insured 5-yr fixed · Bank of Canada · Oct 2026",
+   "asOf": "2026-10-01",
+   "source": "boc-new"
+  },
+  "monthlyPayment": 3438,
+  "landTransferTax": 10475,
+  "closing": [
+   {
+    "label": "Down payment",
+    "amount": 40000
+   },
+   {
+    "label": "Ontario land transfer tax",
+    "amount": 9475
+   },
+   {
+    "label": "Toronto municipal land transfer tax",
+    "amount": 9475
+   },
+   {
+    "label": "Ontario first-time buyer refund",
+    "amount": -4000
+   },
+   {
+    "label": "Toronto first-time buyer rebate",
+    "amount": -4475
+   },
+   {
+    "label": "Sales tax on mortgage insurance (8%)",
+    "amount": 1952
+   },
+   {
+    "label": "Lawyer (estimate)",
+    "amount": 1500
+   },
+   {
+    "label": "Title insurance (estimate)",
+    "amount": 400
+   },
+   {
+    "label": "Status certificate",
+    "amount": 100
+   },
+   {
+    "label": "Appraisal (estimate)",
+    "amount": 350
+   },
+   {
+    "label": "Adjustments with the seller (estimate)",
+    "amount": 500
+   }
+  ],
+  "cashToClose": 55277,
+  "monthly": [
+   {
+    "label": "Mortgage payment",
+    "amount": 3438
+   },
+   {
+    "label": "Heat (estimate)",
+    "amount": 100
+   },
+   {
+    "label": "Home insurance (estimate)",
+    "amount": 35
+   }
+  ],
+  "monthlyTotal": 3573,
+  "stressTest": {
+   "qualifyingRate": 6.29,
+   "incomeToQualify": 131352
+  },
+  "notes": [
+   "Under 20% down, the mortgage needs default insurance (CMHC or another insurer); the premium is added to the loan.",
+   "Estimates from published rates, not advice. A lender, lawyer or licensed agent confirms the real numbers."
+  ],
+  "attribution": "Rates: Bank of Canada (free at bankofcanada.ca). Averages, not offers.",
+  "calculatorUrl": "https://dibz.ca/land-transfer-tax-calculator/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=calculate_costs",
+  "mortgageUrl": "https://dibz.ca/mortgage?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=calculate_costs",
+  "moreUrl": "https://dibz.ca/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=calculate_costs_more"
+ }
+}
+
+# 2026-12-23T18:23:50-05:00 https://www.summitly.ca/api/mcp
+## tools/call {"name": "calculate_land_transfer_tax", "arguments": {"price": 900000, "toronto": true, "firstTimeBuyer": true}}
+{
+ "content": [
+  {
+   "type": "text",
+   "text": "{\"result\":{\"provincial\":14475,\"municipal\":14475,\"provincialRebate\":4000,\"municipalRebate\":4475,\"total\":20475,\"firstTimeBuyerRefundMax\":{\"ontario\":4000,\"toronto\":4475},\"asOf\":\"2017-01-01\",\"sources\":[{\"title\":\"Calculating land transfer tax — Government of Ontario\",\"url\":\"https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax\"},{\"title\":\"Municipal Land Transfer Tax rates and fees — City of Toronto\",\"url\":\"https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/\"}]},\"page\":\"https://www.summitly.ca/calculators/land-transfer-tax?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=calculate_land_transfer_tax\",\"disclaimer\":\"Estimate only, not financial advice.\"}"
+  }
+ ],
+ "structuredContent": {
+  "result": {
+   "provincial": 14475,
+   "municipal": 14475,
+   "provincialRebate": 4000,
+   "municipalRebate": 4475,
+   "total": 20475,
+   "firstTimeBuyerRefundMax": {
+    "ontario": 4000,
+    "toronto": 4475
+   },
+   "asOf": "2017-01-01",
+   "sources": [
+    {
+     "title": "Calculating land transfer tax — Government of Ontario",
+     "url": "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax"
+    },
+    {
+     "title": "Municipal Land Transfer Tax rates and fees — City of Toronto",
+     "url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/"
+    }
+   ]
+  },
+  "page": "https://www.summitly.ca/calculators/land-transfer-tax?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=calculate_land_transfer_tax",
+  "disclaimer": "Estimate only, not financial advice."
+ },
+ "isError": false
+}
+
+# 2026-12-23T18:23:53-05:00 https://www.summitly.ca/api/mcp
+## tools/call {"name": "calculate_closing_costs", "arguments": {"price": 900000, "downPayment": 65000, "toronto": true, "firstTimeBuyer": true}}
+{
+ "content": [
+  {
+   "type": "text",
+   "text": "{\"result\":{\"provincialLtt\":14475,\"municipalLtt\":14475,\"provincialRebate\":4000,\"municipalRebate\":4475,\"lttAfterRebates\":20475,\"legal\":2000,\"inspection\":550,\"titleInsurance\":350,\"disbursements\":600,\"cmhcPst\":2672,\"total\":26647,\"assumptions\":\"Legal, inspection, title insurance and disbursement figures are starting assumptions, not quotes.\",\"asOf\":\"2017-01-01\",\"sources\":[{\"title\":\"Calculating land transfer tax — Government of Ontario\",\"url\":\"https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax\"},{\"title\":\"Municipal Land Transfer Tax rates and fees — City of Toronto\",\"url\":\"https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/\"}]},\"page\":\"https://www.summitly.ca/buy/closing-costs?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=calculate_closing_costs\",\"disclaimer\":\"Estimate only, not financial advice.\"}"
+  }
+ ],
+ "structuredContent": {
+  "result": {
+   "provincialLtt": 14475,
+   "municipalLtt": 14475,
+   "provincialRebate": 4000,
+   "municipalRebate": 4475,
+   "lttAfterRebates": 20475,
+   "legal": 2000,
+   "inspection": 550,
+   "titleInsurance": 350,
+   "disbursements": 600,
+   "cmhcPst": 2672,
+   "total": 26647,
+   "assumptions": "Legal, inspection, title insurance and disbursement figures are starting assumptions, not quotes.",
+   "asOf": "2017-01-01",
+   "sources": [
+    {
+     "title": "Calculating land transfer tax — Government of Ontario",
+     "url": "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax"
+    },
+    {
+     "title": "Municipal Land Transfer Tax rates and fees — City of Toronto",
+     "url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/"
+    }
+   ]
+  },
+  "page": "https://www.summitly.ca/buy/closing-costs?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=calculate_closing_costs",
+  "disclaimer": "Estimate only, not financial advice."
+ },
+ "isError": false
+}
+
+# 2026-12-23T18:23:57-05:00 https://mcp.dibz.ca/claude
+## tools/call {"name": "calculate_costs", "arguments": {"price": 900000, "city": "Toronto", "toronto": true, "firstTime": true, "downPayment": 65000, "kind": "condo"}}
+{
+ "content": [
+  {
+   "type": "text",
+   "text": "At $900,000 in Toronto: down payment $65,000 (7.22%), land transfer tax $20,475, cash to close about $90,997, monthly mortgage payment $4,706 at 4.29% (Avg. new insured 5-yr fixed · Bank of Canada · Oct 2026) over 25 years, including $33,400 of mortgage insurance on the loan. Income to qualify: about $178,666 a year (stress test at 6.29%). Under 20% down, the mortgage needs default insurance (CMHC or another insurer); the premium is added to the loan. Estimates from published rates, not advice. A lender, lawyer or licensed agent confirms the real numbers. Source: Dibz home cost calculator, https://dibz.ca/mortgage?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=calculate_costs_source"
+  }
+ ],
+ "structuredContent": {
+  "price": 900000,
+  "toronto": true,
+  "firstTime": true,
+  "foreign": false,
+  "kind": "condo",
+  "downPayment": 65000,
+  "downPct": 7.22,
+  "minDownPayment": 65000,
+  "insured": true,
+  "insurancePremium": 33400,
+  "loan": 868400,
+  "amortYears": 25,
+  "rate": {
+   "pct": 4.29,
+   "label": "Avg. new insured 5-yr fixed · Bank of Canada · Oct 2026",
+   "asOf": "2026-10-01",
+   "source": "boc-new"
+  },
+  "monthlyPayment": 4706,
+  "landTransferTax": 20475,
+  "closing": [
+   {
+    "label": "Down payment",
+    "amount": 65000
+   },
+   {
+    "label": "Ontario land transfer tax",
+    "amount": 14475
+   },
+   {
+    "label": "Toronto municipal land transfer tax",
+    "amount": 14475
+   },
+   {
+    "label": "Ontario first-time buyer refund",
+    "amount": -4000
+   },
+   {
+    "label": "Toronto first-time buyer rebate",
+    "amount": -4475
+   },
+   {
+    "label": "Sales tax on mortgage insurance (8%)",
+    "amount": 2672
+   },
+   {
+    "label": "Lawyer (estimate)",
+    "amount": 1500
+   },
+   {
+    "label": "Title insurance (estimate)",
+    "amount": 400
+   },
+   {
+    "label": "Status certificate",
+    "amount": 100
+   },
+   {
+    "label": "Appraisal (estimate)",
+    "amount": 350
+   },
+   {
+    "label": "Adjustments with the seller (estimate)",
+    "amount": 500
+   }
+  ],
+  "cashToClose": 90997,
+  "monthly": [
+   {
+    "label": "Mortgage payment",
+    "amount": 4706
+   },
+   {
+    "label": "Heat (estimate)",
+    "amount": 100
+   },
+   {
+    "label": "Home insurance (estimate)",
+    "amount": 35
+   }
+  ],
+  "monthlyTotal": 4841,
+  "stressTest": {
+   "qualifyingRate": 6.29,
+   "incomeToQualify": 178666
+  },
+  "notes": [
+   "Under 20% down, the mortgage needs default insurance (CMHC or another insurer); the premium is added to the loan.",
+   "Estimates from published rates, not advice. A lender, lawyer or licensed agent confirms the real numbers."
+  ],
+  "attribution": "Rates: Bank of Canada (free at bankofcanada.ca). Averages, not offers.",
+  "calculatorUrl": "https://dibz.ca/land-transfer-tax-calculator/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=calculate_costs",
+  "mortgageUrl": "https://dibz.ca/mortgage?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=calculate_costs",
+  "moreUrl": "https://dibz.ca/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=calculate_costs_more"
+ }
+}
+
+# 2026-12-23T18:24:00-05:00 https://www.summitly.ca/api/mcp
+## tools/call {"name": "search_guides", "arguments": {"query": "Ontario rent deposit and damage deposit", "limit": 3}}
+{
+ "content": [
+  {
+   "type": "text",
+   "text": "{\"guides\":[{\"slug\":\"after-accepting-an-offer-ontario\",\"title\":\"What Happens After You Accept an Offer in Ontario?\",\"category\":\"Selling\",\"answer\":\"Once you accept an offer in Ontario, the buyer pays the deposit, usually into the listing brokerage's trust account, and has the agreed number of days to satisfy or waive any conditions. When the conditions are met in writing, the deal is firm. Your lawyer then prepares the closing, pays out your mortgage on closing day, and sends you the balance once the keys are released.\",\"updated\":\"2026-09-29\",\"url\":\"https://www.summitly.ca/guides/after-accepting-an-offer-ontario?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=search_guides\"},{\"slug\":\"tarion-new-home-warranty-ontario\",\"title\":\"Tarion and HCRA: Ontario's New Home Warranty Explained\",\"category\":\"Buying\",\"answer\":\"Every new home in Ontario comes with a warranty backed by Tarion. It covers defects in work and materials for one year, water penetration and key systems for two years, and major structural defects for seven years. Tarion also protects deposits and pays up to $7,500 for delayed closings. Builders must be licensed by the Home Construction Regulatory Authority (HCRA).\",\"updated\":\"2026-09-28\",\"url\":\"https://www.summitly.ca/guides/tarion-new-home-warranty-ontario?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=search_guides\"},{\"slug\":\"pre-construction-condos-ontario\",\"title\":\"Buying a Pre-Construction Condo in Ontario: What to Know\",\"category\":\"Buying\",\"answer\":\"Buying a pre-construction condo in Ontario means buying from the builder's floor plan before it's built. Expect deposits paid in stages on a schedule the builder sets, a 10-day cooling-off period to review documents, an interim 'occupancy' period before final closing, and closing costs that can include development charge levies and HST considerations. Read the agreement carefully — especially deposit structure, closing-cost caps and assignment rights.\",\"updated\":\"2026-09-28\",\"url\":\"https://www.summitly.ca/guides/pre-construction-condos-ontario?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=search_guides\"}]}"
+  }
+ ],
+ "structuredContent": {
+  "guides": [
+   {
+    "slug": "after-accepting-an-offer-ontario",
+    "title": "What Happens After You Accept an Offer in Ontario?",
+    "category": "Selling",
+    "answer": "Once you accept an offer in Ontario, the buyer pays the deposit, usually into the listing brokerage's trust account, and has the agreed number of days to satisfy or waive any conditions. When the conditions are met in writing, the deal is firm. Your lawyer then prepares the closing, pays out your mortgage on closing day, and sends you the balance once the keys are released.",
+    "updated": "2026-09-29",
+    "url": "https://www.summitly.ca/guides/after-accepting-an-offer-ontario?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=search_guides"
+   },
+   {
+    "slug": "tarion-new-home-warranty-ontario",
+    "title": "Tarion and HCRA: Ontario's New Home Warranty Explained",
+    "category": "Buying",
+    "answer": "Every new home in Ontario comes with a warranty backed by Tarion. It covers defects in work and materials for one year, water penetration and key systems for two years, and major structural defects for seven years. Tarion also protects deposits and pays up to $7,500 for delayed closings. Builders must be licensed by the Home Construction Regulatory Authority (HCRA).",
+    "updated": "2026-09-28",
+    "url": "https://www.summitly.ca/guides/tarion-new-home-warranty-ontario?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=search_guides"
+   },
+   {
+    "slug": "pre-construction-condos-ontario",
+    "title": "Buying a Pre-Construction Condo in Ontario: What to Know",
+    "category": "Buying",
+    "answer": "Buying a pre-construction condo in Ontario means buying from the builder's floor plan before it's built. Expect deposits paid in stages on a schedule the builder sets, a 10-day cooling-off period to review documents, an interim 'occupancy' period before final closing, and closing costs that can include development charge levies and HST considerations. Read the agreement carefully — especially deposit structure, closing-cost caps and assignment rights.",
+    "updated": "2026-09-28",
+    "url": "https://www.summitly.ca/guides/pre-construction-condos-ontario?utm_source=ai-assistant&utm_medium=mcp&utm_campaign=search_guides"
+   }
+  ]
+ },
+ "isError": false
+}
+
+# 2026-12-23T18:24:03-05:00 https://mcp.dibz.ca/claude
+## tools/call {"name": "find_guides", "arguments": {"topic": "rent deposit and damage deposit"}}
+{
+ "content": [
+  {
+   "type": "text",
+   "text": "Pre-construction condos in Ontario (2026): deposits, fees, rules: Buying a pre-construction condo in Ontario - how the 10-day cooling-off period works, how deposits are protected, and what interim occupancy fees can include. https://dibz.ca/blog/pre-construction-condos-ontario/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides\nHow much is the deposit on a house in Ontario? (2026): No Ontario rule sets the size of a home deposit. See when it's due (often within 24 hours), who holds it, how it's protected and how you get it back. https://dibz.ca/blog/deposit-on-a-house-ontario/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides\nGTA asking rent report: October 2026: Median asking rents for 14,195 homes for rent in Toronto and the GTA on October 24, 2026, by city, type of rental and bedrooms. Updated monthly, with a free CSV. https://dibz.ca/blog/gta-asking-rent-report-october-2026/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides\nBasement apartments for rent in the GTA (2026): prices and what to check: What basement apartments rent for in Toronto, Brampton, Mississauga and 14 more GTA cities in 2026, how they compare with condos, and how to check that a unit is legal and safe. https://dibz.ca/blog/basement-apartments-for-rent-gta/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides\nPet-friendly rentals in Toronto (2026): rules, rents and tips: How many Toronto and GTA condo rentals allow pets in 2026, what pet-friendly units cost, your rights under Ontario law, condo pet rules and how to rent with a dog or cat. https://dibz.ca/blog/pet-friendly-rentals-toronto/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides"
+  }
+ ],
+ "structuredContent": {
+  "view": "guides",
+  "topic": "rent deposit and damage deposit",
+  "articles": [
+   {
+    "title": "Pre-construction condos in Ontario (2026): deposits, fees, rules",
+    "url": "https://dibz.ca/blog/pre-construction-condos-ontario/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides",
+    "description": "Buying a pre-construction condo in Ontario - how the 10-day cooling-off period works, how deposits are protected, and what interim occupancy fees can include.",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "How much is the deposit on a house in Ontario? (2026)",
+    "url": "https://dibz.ca/blog/deposit-on-a-house-ontario/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides",
+    "description": "No Ontario rule sets the size of a home deposit. See when it's due (often within 24 hours), who holds it, how it's protected and how you get it back.",
+    "date": "2026-11-10"
+   },
+   {
+    "title": "GTA asking rent report: October 2026",
+    "url": "https://dibz.ca/blog/gta-asking-rent-report-october-2026/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides",
+    "description": "Median asking rents for 14,195 homes for rent in Toronto and the GTA on October 24, 2026, by city, type of rental and bedrooms. Updated monthly, with a free CSV.",
+    "date": "2026-10-24"
+   },
+   {
+    "title": "Basement apartments for rent in the GTA (2026): prices and what to check",
+    "url": "https://dibz.ca/blog/basement-apartments-for-rent-gta/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides",
+    "description": "What basement apartments rent for in Toronto, Brampton, Mississauga and 14 more GTA cities in 2026, how they compare with condos, and how to check that a unit is legal and safe.",
+    "date": "2026-10-18"
+   },
+   {
+    "title": "Pet-friendly rentals in Toronto (2026): rules, rents and tips",
+    "url": "https://dibz.ca/blog/pet-friendly-rentals-toronto/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides",
+    "description": "How many Toronto and GTA condo rentals allow pets in 2026, what pet-friendly units cost, your rights under Ontario law, condo pet rules and how to rent with a dog or cat.",
+    "date": "2026-10-18"
+   }
+  ],
+  "tools": [],
+  "allUrl": "https://dibz.ca/blog/?via=claude_app&utm_source=claude&utm_medium=app&utm_campaign=claude_app&utm_content=find_guides"
+ }
+}
+

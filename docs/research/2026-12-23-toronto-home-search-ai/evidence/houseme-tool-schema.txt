@@ -1,0 +1,147 @@
+# 2026-12-23T18:29:15-05:00 tools/list only; no tool was called
+{
+ "name": "ask_paige",
+ "description": "Ask Paige — HouseMe.ai's AI real-estate expert — anything about buying, selling or renting homes in her live-data markets: Ontario, Canada (Toronto/GTA) and the Mid-Atlantic US (DC, Maryland, Virginia and neighboring states). She searches live listings, explains market stats, and answers with real data. Returns her reply, any listings she surfaced (with URLs), a conversation_id to continue the thread, and a continue_url your user can open to keep chatting with Paige directly. NOTE: this runs a full AI turn — slower (5-15s) and daily-capped. For plain inventory lookups use search_listings, which is instant and uncapped.",
+ "inputSchema": {
+  "type": "object",
+  "properties": {
+   "message": {
+    "type": "string",
+    "description": "What to ask Paige, in natural language."
+   },
+   "market": {
+    "type": "string",
+    "enum": [
+     "ca",
+     "us"
+    ],
+    "description": "Which market the user cares about: 'ca' = Ontario/Toronto, 'us' = DC/Maryland/Virginia. Defaults to 'ca'."
+   },
+   "conversation_id": {
+    "type": "string",
+    "description": "Pass the conversation_id from a previous call to continue the same thread with full context."
+   }
+  },
+  "required": [
+   "message"
+  ]
+ }
+}
+{
+ "name": "search_listings",
+ "description": "PREFERRED for inventory questions: a direct query against live MLS data — instant, structured, and with no rate limit. Coverage: Ontario, Canada and the Mid-Atlantic US. Returns the full matching set (address, price, beds, baths, sqft, type, status and a URL each) for you to summarise for your user. Use this instead of ask_paige whenever the request is 'what is available'.",
+ "inputSchema": {
+  "type": "object",
+  "properties": {
+   "location": {
+    "type": "string",
+    "description": "City or neighborhood, e.g. 'Rockville, MD' or 'Mississauga'."
+   },
+   "market": {
+    "type": "string",
+    "enum": [
+     "ca",
+     "us"
+    ]
+   },
+   "max_price": {
+    "type": "number"
+   },
+   "min_price": {
+    "type": "number"
+   },
+   "min_beds": {
+    "type": "number"
+   },
+   "min_baths": {
+    "type": "number"
+   },
+   "property_type": {
+    "type": "string",
+    "description": "e.g. 'detached house', 'condo', 'townhouse', 'single-level / rambler'"
+   },
+   "keywords": {
+    "type": "string",
+    "description": "Accepted but NOT applied as a filter by this tool. For anything beyond location, price, beds, baths and type ('big backyard', 'near transit', 'newly renovated') use ask_paige."
+   },
+   "conversation_id": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "location"
+  ]
+ }
+}
+{
+ "name": "home_valuation",
+ "description": "Ask what a specific home is worth. Give the full street address (with city and state/province). Paige pulls market data and, in the Mid-Atlantic US, comparable sales. For an Ontario home this API returns area market figures only: individual sold, leased and off-market records, days on market and price history are for registered users on houseme.ai. For a complete written report the user can open the continue_url.",
+ "inputSchema": {
+  "type": "object",
+  "properties": {
+   "address": {
+    "type": "string",
+    "description": "Full address, e.g. '18625 Autumn Mist Dr, Germantown, MD'."
+   },
+   "market": {
+    "type": "string",
+    "enum": [
+     "ca",
+     "us"
+    ]
+   },
+   "conversation_id": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "address"
+  ]
+ }
+}
+{
+ "name": "connect_with_agent",
+ "description": "Connect the user with a licensed local real-estate expert (free, no obligation). ONLY call this after the user has explicitly agreed to be contacted and has provided their real name plus an email or phone number. Set user_consented to true only if that consent was actually given.",
+ "inputSchema": {
+  "type": "object",
+  "properties": {
+   "name": {
+    "type": "string",
+    "description": "The user's real name."
+   },
+   "email": {
+    "type": "string"
+   },
+   "phone": {
+    "type": "string"
+   },
+   "area": {
+    "type": "string",
+    "description": "The city/area they're interested in."
+   },
+   "message": {
+    "type": "string",
+    "description": "Context for the agent: what the user is looking for."
+   },
+   "market": {
+    "type": "string",
+    "enum": [
+     "ca",
+     "us"
+    ]
+   },
+   "user_consented": {
+    "type": "boolean",
+    "description": "true ONLY if the user explicitly agreed to be contacted by a HouseMe expert."
+   },
+   "conversation_id": {
+    "type": "string"
+   }
+  },
+  "required": [
+   "name",
+   "area",
+   "user_consented"
+  ]
+ }
+}

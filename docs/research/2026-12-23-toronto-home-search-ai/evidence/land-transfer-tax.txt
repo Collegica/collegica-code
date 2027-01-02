@@ -1,0 +1,2 @@
+price=650000 ontario=9475 toronto=9475 before_refunds=18950 first_time_refunds=8475 net=10475
+price=900000 ontario=14475 toronto=14475 before_refunds=28950 first_time_refunds=8475 net=20475

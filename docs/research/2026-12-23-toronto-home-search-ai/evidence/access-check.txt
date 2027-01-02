@@ -1,0 +1,61 @@
+# 2026-12-23T18:24:19-0500
+chimney.ai/ 200 https://chimney.ai/
+chimney.ai/llms.txt 404 https://chimney.ai/llms.txt
+chimney.ai/.well-known/mcp.json 404 https://chimney.ai/.well-known/mcp.json
+houseme.ai/ 200 https://houseme.ai/
+houseme.ai/llms.txt 200 https://houseme.ai/llms.txt
+houseme.ai/.well-known/mcp.json 404 https://houseme.ai/.well-known/mcp.json
+tepian.ai/ 200 https://tepian.ai/
+tepian.ai/llms.txt 404 https://tepian.ai/llms.txt
+tepian.ai/.well-known/mcp.json 404 https://tepian.ai/.well-known/mcp.json
+propsmart.ca/ 200 https://propsmart.ca/
+propsmart.ca/llms.txt 200 https://propsmart.ca/llms.txt
+propsmart.ca/.well-known/mcp.json 404 https://propsmart.ca/.well-known/mcp.json
+dibz.ca/ 200 https://dibz.ca/
+dibz.ca/llms.txt 200 https://dibz.ca/llms.txt
+dibz.ca/.well-known/mcp.json 200 https://dibz.ca/.well-known/mcp.json
+www.aily.ca/ 200 https://www.aily.ca/
+www.aily.ca/llms.txt 404 https://www.aily.ca/llms.txt
+www.aily.ca/.well-known/mcp.json 404 https://www.aily.ca/.well-known/mcp.json
+www.summitly.ca/ 200 https://www.summitly.ca/
+www.summitly.ca/llms.txt 200 https://www.summitly.ca/llms.txt
+www.summitly.ca/.well-known/mcp.json 200 https://www.summitly.ca/.well-known/mcp.json
+valery.ca/ 403 https://valery.ca/
+valery.ca/llms.txt 200 https://valery.ca/llms.txt
+valery.ca/.well-known/mcp.json 404 https://valery.ca/.well-known/mcp.json
+wahi.com/ 200 https://johnstonanddaniel.com/?redirect_source=wahi
+wahi.com/llms.txt 200 https://johnstonanddaniel.com/?redirect_source=wahi
+wahi.com/.well-known/mcp.json 200 https://johnstonanddaniel.com/?redirect_source=wahi
+housesigma.com/ 200 https://housesigma.com/
+housesigma.com/llms.txt 200 https://housesigma.com/llms.txt
+housesigma.com/.well-known/mcp.json 404 https://housesigma.com/.well-known/mcp.json
+www.realtor.ca/ 403 https://www.realtor.ca/
+www.realtor.ca/llms.txt 403 https://www.realtor.ca/llms.txt
+www.realtor.ca/.well-known/mcp.json 403 https://www.realtor.ca/.well-known/mcp.json
+www.houseful.ca/ 200 https://www.houseful.ca/
+www.houseful.ca/llms.txt 404 https://www.houseful.ca/llms.txt
+www.houseful.ca/.well-known/mcp.json 404 https://www.houseful.ca/.well-known/mcp.json
+www.zolo.ca/ 403 https://www.zolo.ca/
+www.zolo.ca/llms.txt 403 https://www.zolo.ca/llms.txt
+www.zolo.ca/.well-known/mcp.json 403 https://www.zolo.ca/.well-known/mcp.json
+www.zoocasa.com/ 200 https://www.zoocasa.com/
+www.zoocasa.com/llms.txt 404 https://www.zoocasa.com/llms.txt
+www.zoocasa.com/.well-known/mcp.json 404 https://www.zoocasa.com/.well-known/mcp.json
+liv.rent/ 200 https://liv.rent/
+liv.rent/llms.txt 404 https://liv.rent/llms.txt
+liv.rent/.well-known/mcp.json 404 https://liv.rent/.well-known/mcp.json
+rentals.ca/ 403 https://rentals.ca/
+rentals.ca/llms.txt 404 https://rentals.ca/llms.txt
+rentals.ca/.well-known/mcp.json 404 https://rentals.ca/.well-known/mcp.json
+www.zumper.com/ 200 https://www.zumper.com/
+www.zumper.com/llms.txt 200 https://www.zumper.com/llms.txt
+www.zumper.com/.well-known/mcp.json 200 https://www.zumper.com/
+www.padmapper.com/ 200 https://www.padmapper.com/
+www.padmapper.com/llms.txt 404 https://www.padmapper.com/llms.txt
+www.padmapper.com/.well-known/mcp.json 200 https://www.padmapper.com/
+
+# Note added 2026-12-23 after review. A 200 status above does not show that a file exists.
+# dibz.ca/.well-known/mcp.json: the saved response is an HTML page, not an MCP manifest.
+# www.zumper.com/.well-known/mcp.json and www.padmapper.com/.well-known/mcp.json: redirected to the
+# home page. The home pages and these responses are titled "Client Challenge", so whether
+# either site publishes a manifest is unverified.

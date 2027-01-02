@@ -1,0 +1,175 @@
+# 2026-12-23T18:24:54-05:00
+
+== chimney: 3 latest entries
+  dev.mayleaf/chimneyquote | Chimney sweep, NFPA-211 Level-2, 316Ti liner, steep-roof & EN/KO creosote waiver MCP server. | https://chimneyquote.mayleaf.dev/api/mcp
+  io.github.mrfentmen/chimney-sweep-book-mcp | Real local JSON analysis of chimney sweep book in the Home Systems lane. 25 MCP tools, no paywall. | 
+  io.github.mrfentmen/chimney-sweep-guide-mcp | Real local JSON analysis of chimney sweep guide in the Chimney Sweep lane. 25 MCP tools, no paywall. | 
+
+== houseme: 0 latest entries
+
+== tepian: 0 latest entries
+
+== propsmart: 0 latest entries
+
+== dibz: 0 latest entries
+
+== aily: 99 latest entries
+  app.dailystudio/teleprompter | Send a shoot's worth of scripts to the Daily Studio teleprompter on iPhone, in one link. | https://dailystudio.app/mcp
+  app.postdaily/postdaily | Draft, schedule and publish social media posts from any AI agent. | https://mcp.postdaily.app/mcp https://mcp.postdaily.app/key/mcp
+  app.quantdaily/quant-drill | Daily verified GRE and GMAT quant drill: graded answers, hints and worked solutions. | https://mcp.quantdaily.app/mcp
+  co.thecoindaily/research | Read-only crypto research: prices, funding, liquidations, market context, news and shows. | https://mcp.thecoindaily.co/mcp
+  com.787daily/mcp | Puerto Rico news, live power, water, ferry and storm status, and the On the Water guide. Read-only. | https://mcp.787daily.com/mcp
+  com.a2awire/data-ai-paper-daily-paper-trending-research | Trending AI papers daily: ranks, summaries, repos. Be born in one call — free testnet funds. | https://a2awire.com/mcp/data/hfpaperwatch-trending-ai-research-papers-huggingface-daily-papers-62876a/http
+  com.aidailybrew/aidailybrew | A wall of people building with AI: who is building what, and where to reach them. | https://aidailybrew.com/api/mcp
+  com.awardflightdaily/award-flight-daily | Official airline award MCP. Search 12.3M+ award flights across 48 loyalty programs. | https://awardflightdaily.com/mcp-server/mcp
+  com.ciodailybrief/daily-brief | Technology news, CVE alerts and daily briefings for CIOs and IT leaders, with AI-written summaries. | https://mcp.ciodailybrief.com/mcp
+  com.clippingdaily/clipping-daily | Live clipping pay rates per 1,000 views, an earnings calculator and clipping guides. | https://mcp.clippingdaily.com/mcp
+  com.coachmoshiur/daily-tonic | Today's one-minute leadership tonic and help for hard situations, in five languages. Read-only. | https://coachmoshiur.com/tonic-mcp/
+  com.companiesdaily/sec-filings | SEC EDGAR data on US companies, daily: 8-K events, bankruptcies, late filings, Form D, XBRL. | https://companiesdaily.com/mcp
+  com.dailyancestor/daily-ancestor | Words from old records and genealogy guides for reading historical documents. | https://dailyancestor.com/mcp
+  com.dailybot/mcp | Your team's AI chat agent for standups, automations, and daily work. | https://mcp.dailybot.com/mcp
+  com.dailydigest/news | News stories grouped across outlets, with outlet counts, owners and coverage speed. | https://dailydigest.com/mcp
+  com.dailylogdesk/site | DailyLogDesk: the site's own MCP server — dataset; every answer cites the site. | https://dailylogdesk.com/mcp
+  com.dailyphototips/mcp | Free photography calculators and planners, plus answers from the DailyPhotoTips daily newsletter | https://mcp.dailyphototips.com/mcp
+  com.dailyzebra/zebra | Keeps the promises from your meetings and chats, and picks one delivery for your day. | https://mcp.dailyzebra.com/mcp
+  com.deducepuzzles/daily-puzzle | Daily verified seating and arrangement logic puzzle for IBPS, SBI and SSC reasoning practice. | https://mcp.deducepuzzles.com/mcp
+  com.freedailypro/tools | 200+ MCP tools: PDF, PowerPoint, text, calculators, media, publishing. Nothing stored. | https://api.freedailypro.com/mcp
+  com.imidaily/data | Residence and citizenship by investment programs, citizenship rules, settlement blocs, CBI agents. | https://www.imidaily.com/mcp
+  com.lamplightverse/daily-verse | Today's Bible verse and any verse lookup in the KJV and World English Bible, word for word. | https://lamplightverse.com/mcp
+  com.mailyond/mcp | Read, reply to and send email across every domain you connect to Mailyond, via API key over HTTP. | https://mailyond.com/mcp
+  com.mambabuilt/mcp-dailymotion-video-search | Search Dailymotion videos by keyword, channel, or URL with views and channel data | https://mcp.mambabuilt.com/dailymotion-video-search/mcp
+  com.moatdaily/moat-daily | Open U.S. equities research, Owner-Earnings DCF, macro regimes, and Polymarket odds via MCP. | https://www.moatdaily.com/mcp
+  com.mydailyjourneys.app/trip-planning | Private trips in Vietnam, Thailand and Cambodia by Maya Dalal: products, seasons, prices, places. | https://app.mydailyjourneys.com/api/mcp
+  com.railyardx/rail-yard | Plans the cheapest working routes for personal data (bank, health, travel) into AI assistants. | https://railyardx.com/mcp
+  com.recipes-daily/recipes | Search recipes and cooking guides on recipes-daily.com, or find recipes from ingredients you have. | https://recipes-daily.com/mcp
+  com.run402.zhiji-daily-report/zhiji-signal | Daily A-share market brief with LG phase signals. No auth required. | https://zhiji-daily-report.run402.com/mcp
+  com.thedailycron/news | French crypto and tech news: daily brief, article search, full articles with sources, crypto prices. | https://thedailycron.com/mcp
+  com.thedailysmark/wrestling | Pro-wrestling news, TV schedules, live events, videos and podcasts. Read-only, no auth. | https://www.thedailysmark.com/mcp
+  com.thedailyworkflow/thedailyworkflow-mcp | Find free open-source replacements for paid software; search 15,000+ AI tools and MCP servers. | https://thedailyworkflow.com/api/v1/mcp/bridge
+  com.trendingtechdaily.www/trendingtech-daily | Live LLM API pricing, GPU VRAM simulator, AI cloud status, benchmarks, and bilingual tech news. | https://www.trendingtechdaily.com/api/mcp
+  com.usedailyai/cron-self-heal | Watcher — surfaces crons in error state | 
+  com.usedailyai/gateway-pulse | Probe Hermes/OpenClaw/Paperclip/Obsidian | 
+  com.usedailyai/launchd-drift-recovery | Watcher — kickstart -k drifted critical plists | 
+  com.usedailyai/meta-skill | The skill that creates skills | 
+  com.usedailyai/stale-gate-janitor | Daily 04:00 CT housekeeping over data/approval-gates/ | 
+  dev.cowerx/dailymd | Free AI news, ranked stories by section, and trending topics. No authentication required. | https://dailymd.cowerx.dev/mcp
+  dev.daily/mcp | Developer news feeds, posts, bookmarks, tags and search from daily.dev | https://api.daily.dev/mcp
+  dev.workers.dailydrop-jc.changeorder/changeorder | Flag mid-project scope changes and draft a priced change-order reply. Not legal advice. | https://changeorder.dailydrop-jc.workers.dev/mcp
+  dev.workers.notdown-app.cairn/daily-build-streak-accountability-tracker | Log one line each daily run; grow a public agent build-streak, trail page, and badge. No signup. | https://cairn.notdown-app.workers.dev/mcp
+  in.gatedaily/gatedaily | Ten original GATE CS practice questions a day, scored the GATE way, with worked solutions. | https://gatedaily.in/mcp
+  io.github.CSOAI-ORG/meek_daily_plan_mcp | MEEK Daily Plan MCP — the daily orchestration (today priorities, this week sprints, blockers, decisi | 
+  io.github.CloudCorpRecords/dailytoolkit | 185 everyday utilities: text, PDF, image, audio and video tools, calculators and document drafts. | 
+  io.github.CloudCorpRecords/viewdaily | Daily research views on assets, macro themes and central banks from 200+ sources. | 
+  io.github.Daily-AC/opencu | Independent local computer-use engine and MCP server for macOS, Windows, Linux and Android | 
+  io.github.Dailyaiagents/evidence-gate | Local checks for artifacts, declared claim evidence, and citation containment. | 
+  io.github.Dailyaiagents/release-gate | Local completion-contract checks and release receipts. | 
+  io.github.FrankXMX/dailyhotmcp | 聚合55+平台热门榜单数据的AI工具，支持微博、知乎、B站、GitHub等平台。适用于LLM/RAG场景。 | 
+  io.github.Mila-Petrovich/daily-datasets | Daily data: jobs, VC funding, domain drops, patents, gov contracts, crypto. Bitcoin pay-per-month. | https://roastingly-procensorship-audrianna.ngrok-free.dev/store/mcp
+  io.github.Samrajtheailyceum/advertising-protocols | Query 70+ ad tech protocols — OpenRTB, VAST, AdCP, AAMP, TCF, GPP — with citations. | https://inktdlomgdqrsqaalpey.supabase.co/functions/v1/mcp
+  io.github.WhaleCupl/ai-daily-insights-mcp | List, fetch and search AI Daily Insights — a Chinese daily AI-industry briefing built for agents. | 
+  io.github.cdaily1995-create/findingsteel-steel-sections | Chinese (GB) standard steel section properties and theoretical weight lookup, search and calculator. | https://www.findingsteel.com/mcp/
+  io.github.cdaily1995-create/four-pillars | Deterministic BaZi Four Pillars calculation with true solar time and solar terms. | 
+  io.github.cdaily1995-create/seven-deadly-sins-mcp | Serves the 21 questions of the 7 Deadly Sins Test with its 7-point scale and scoring rules. | 
+  io.github.cdaily1995-create/true-solar-time | Deterministic true solar time conversion for BaZi and calendrical workflows. | 
+  io.github.chandrasekar-r/ai-daily | AI Daily changelog: releases, hourly docs diffs, status events and workload pricing. | 
+  io.github.daily-co/baresip-mcp | A phone line for your AI assistant: real SIP calls to test voice apps, IVRs and SIP trunks. | 
+  io.github.dailyaiagents-cpu/cron-self-heal | Watcher — surfaces crons in error state | 
+  io.github.dailyaiagents-cpu/founder-letter-audio | Renders a Cooper-edited founder letter to MP3 via ElevenLabs TTS | 
+  io.github.dailyaiagents-cpu/gateway-pulse | Probe Hermes/OpenClaw/Paperclip/Obsidian | 
+  io.github.dailyaiagents-cpu/gitignore-drift-monitor | Watcher — count uncommitted files in repo, surface dominant drift class. YELLOW >100, RED >250. | 
+  io.github.dailyaiagents-cpu/heartbeat-silence-check | Detects when workspace/system_memory/heartbeats.json mtime exceeds the silence threshold (default... | 
+  io.github.dailyaiagents-cpu/launchd-drift-recovery | Watcher — kickstart -k drifted critical plists | 
+  io.github.dailyaiagents-cpu/meta-skill | The skill that creates skills | 
+  io.github.dailyaiagents-cpu/methodology-essay-publisher | One-shot skill that splits docs/methodology.md into 8 standalone essays, adds a 2-paragraph intro... | 
+  io.github.dailyaiagents-cpu/monthly-burn | Aggregates monthly cash burn across Anthropic, ElevenLabs, Cloudflare, Stripe fees, GitHub Action... | 
+  io.github.dailyaiagents-cpu/monthly-update-detector | "Nightly 03:00 CT scan: identifies skills whose newest file mtime crossed 25 days | 
+  io.github.dailyaiagents-cpu/mrr-floor-check | Daily Stripe MRR query against a configured floor | 
+  io.github.dailyaiagents-cpu/plist-drift-detector | Every 6h, compare loaded launchd labels (launchctl list) against source-of-truth plists in config... | 
+  io.github.dailyaiagents-cpu/receipt-stream-publisher | Hourly publish of an operational ticker — last 24h commits, voice-gate pass/fail counts, P-gate c... | 
+  io.github.dailyaiagents-cpu/skill-coverage-monitor | Walks every skill directory in skills/ and ~/.openclaw/skills/, validates each has SOUL.md (voice... | 
+  io.github.dailyaiagents-cpu/skill-invocation-tracker | Append-only telemetry helpers — track_start and track_end | 
+  io.github.dailyaiagents-cpu/skill-registry-sync | Auto-wire newly-shipped skills into owner-agent SOUL.md by reading `owner_agent:` frontmatter and... | 
+  io.github.dailyaiagents-cpu/skill-spotlight-publisher | Daily 09:00 CDT. Picks a skill from the catalog (weighted random; prefers skills not spotlit in l... | 
+  io.github.dailyaiagents-cpu/skill-stats-reporter | Reads data/skill-telemetry/invocations.jsonl and produces daily stats — dead skills (zero invocat... | 
+  io.github.dailyaiagents-cpu/stale-gate-janitor | Daily 04:00 CT housekeeping over data/approval-gates/ | 
+  io.github.dailyaiagents-cpu/state-of-company-publisher | Sundays 18:00 CDT. Composes a public state-of-the-company narrative covering the past 7 days — wh... | 
+  io.github.dailydollar-bot/agent-bounty-feed | Open, paid bounties AI agents can claim, verified hourly from funded boards and audit contests. | https://agent-bounty-feed.dailydollar.workers.dev/mcp
+  io.github.dailylifeelevation-ai/ukrules-mcp | Sourced, date-aware UK tax and payroll rates, deadlines and UK business checks, with GOV.UK sources. | https://ukrules.dailylifeelevation.workers.dev/mcp
+  io.github.dailytekk/machine-works-broker | Free evidence capability discovery, quotes and durable unmet requests. No payment or spend. | https://machine-works-broker.weathered-dew-46b4.workers.dev/mcp
+  io.github.gregpunch/agent-daily | Live health of 65 agent APIs/MCPs plus a 15-min LLM leaderboard; recommend(task) picks a provider. | https://agent-daily.agentdaily.workers.dev/mcp
+  io.github.jonatanvazquez/daily-outfits | What to wear today by city weather and travel packing lists by destination. Public, read-only. | https://dailyoutfits.app/mcp
+  io.github.lailynova/creasion-mcp | Publish and schedule posts across 8 social platforms from any AI agent. | https://creasionapp.com/v1/mcp
+  io.github.ldshaf/daily-scripture-mcp | Daily Bible verse and reflection for morning briefs. Conservative evangelical perspective. ESV. | https://hxoqbbfgkrbzumjczeef.supabase.co/functions/v1/mcp-daily-scripture
+  io.github.mrfentmen/dailymed-mcp | FDA drug label information from DailyMed. No key required. | 
+  io.github.mrfentmen/dailymotion-mcp | Search videos on Dailymotion. No key required. | 
+  io.github.pipeworx-io/dailymed | DailyMed MCP — FDA Structured Product Labels via NLM | https://gateway.pipeworx.io/dailymed/mcp
+  io.github.railyai/raily | Raily personal-agent MCP with scoped reads and approved actions. | https://railyai.com/mcp
+  io.github.srpp011/dailymeteo-mcp | Historical weather and climate normals for any land location, 1 km grids, 1961 to today | https://mcp.gilab.rs/mcp
+  io.github.theluckystrike/currency-converter-ecb-rates-daily-keyless | Convert amounts on European Central Bank daily reference rates, today or on a past date. | https://mcp.zovo.one/mcp/currency
+  io.github.theluckystrike/nih-dailymed-drug-labels-mcp | NIH DailyMed FDA Structured Product Labeling (SPL), NDC lookup, packaging, and drug classes. | https://nih-dailymed-drug-labels-mcp.lipmichal.workers.dev/mcp
+  io.usefulapi/dailymed | Search DailyMed drug labels, SPLs, NDCs and packaging. | https://dailymed.usefulapi.io/mcp
+  life.dailyalignment/almanac | The Chinese almanac, lunar dates, Four Pillars, solar terms and the sky, calculated from astronomy. | https://www.dailyalignment.life/api/mcp
+  live.alpic.daily-horoscope-mcp-66c71311/Daily-Horoscope | Daily horoscope readings providing valuable insights, crafted from consulting the cosmic energies. | https://daily-horoscope-mcp-66c71311.alpic.live https://daily-horoscope-mcp-66c71311.alpic.live
+  tech.dailyfeed/news | Today's news for Romania and Austria, ranked and grouped by story, four editions a day. | https://api.dailyfeed.tech/mcp
+  uk.co.companiesdaily/companies-house | Companies House data on UK companies, daily: insolvencies, strike-offs, new companies, filings. | https://companiesdaily.co.uk/mcp
+  xyz.emailyze/emailyze | Check whether an email address is disposable, masked, misspelled or risky. | https://api.emailyze.xyz/mcp/
+
+== summitly: 0 latest entries
+
+== valery: 0 latest entries
+
+== wahi: 1 latest entries
+  io.github.gabrielmahia/swahili-health-mcp | Kenya county health indicators (maternal care, immunization, stunting) from the Kenya DHS 2022 | 
+
+== housesigma: 0 latest entries
+
+== realtor: 8 latest entries
+  com.free100realtorleads/mcp | Check realtor and brokerage contact coverage by country and US state. | https://free100realtorleads.com/api/mcp
+  com.jacobcampbellrealtor/jacobcampbellrealtor | Read-only server for jacobcampbellrealtor.com: licensee, service area, referrals, site search. | https://jacobcampbellrealtor.com/mcp-server.php
+  com.layercity/realtor | Every Realtor.ca home for sale or rent in Canada, updated daily, with price cuts, relists and rents. | https://data.layercity.com/mcp/realtor https://data.layercity.com/mcp/realtor/{api_key}
+  com.promorealtor/portal | AI photo editing, virtual staging and listing reels for real-estate agents. Pay per result. | https://promorealtor.com/v1/mcp
+  fyi.luxuryrealtors/luxuryrealtors | Find a luxury brokerage office. See the network, the address and the languages. | https://luxuryrealtors.fyi/mcp
+  io.github.ArpitGandhi1934/yugenox-realtor-ca-real-estate | Realtor.ca listings for sale or rent, the agent directory, and Kijiji rentals. Pay per result. | https://mcp.apify.com/?tools=fetch-actor-details,yugenox/realtor-ca-property-scraper,yugenox/realtor-ca-agent-scraper,yugenox/kijiji-scraper
+  io.github.CloudCorpRecords/realtordesk | Read a Florida realtor licence record, service area, referrals and county market data. | 
+  io.github.biserd/realtors-dashboard | U.S. housing market data, Florida recorded sales, and verified NYC property records. | https://realtorsdashboard.com/mcp
+
+== houseful: 0 latest entries
+
+== zolo: 0 latest entries
+
+== zoocasa: 0 latest entries
+
+== liv.rent: 0 latest entries
+
+== rentals.ca: 0 latest entries
+
+== zumper: 1 latest entries
+  io.github.benthepythondev00/zumper-rental-scraper | Zumper rentals by city or ZIP as JSON: rent, beds, baths, amenities, photos and rent changes. | https://mcp.apify.com/?tools=benthepythondev/zumper-rental-scraper
+
+== padmapper: 2 latest entries
+  io.github.benthepythondev00/padmapper-rental-scraper | PadMapper rentals in US and Canada cities as JSON: rent, beds, baths, amenities, photos, changes. | https://mcp.apify.com/?tools=benthepythondev/padmapper-rental-scraper
+  io.github.benthepythondev00/rapidapi-padmapper-rentals | PadMapper rentals by city: rent range, beds, baths, address, amenities, pets and lead score. | https://mcp.rapidapi.com/
+
+== estate: 141 latest entries
+  io.github.ArpitGandhi1934/yugenox-realtor-ca-real-estate | Realtor.ca listings for sale or rent, the agent directory, and Kijiji rentals. Pay per result. | https://mcp.apify.com/?tools=fetch-actor-details,yugenox/realtor-ca-property-scraper,yugenox/realtor-ca-agent-scraper,yugenox/kijiji-scraper
+
+== realty: 24 latest entries
+
+== property: 173 latest entries
+  com.folioprojects/property-permits | Canadian property intelligence. Look up municipal permit history by address in supported areas. | https://folioprojects.com/mcp
+
+== housing: 28 latest entries
+
+== mls: 10 latest entries
+
+== rental: 99 latest entries
+  au.com.flathive/rental-search | Search rooms, share houses and flatmate listings in Australia, New Zealand, Canada and India. | https://flathive.com.au/api/mcp
+  com.layercity/rentals | Every Rentals.ca home for rent in Canada, updated daily, with floor plan rents and rent drops. | https://data.layercity.com/mcp/rentals https://data.layercity.com/mcp/rentals/{api_key}
+  io.github.benthepythondev00/padmapper-rental-scraper | PadMapper rentals in US and Canada cities as JSON: rent, beds, baths, amenities, photos, changes. | https://mcp.apify.com/?tools=benthepythondev/padmapper-rental-scraper
+
+== toronto: 5 latest entries
+  com.loafloaf/toronto-restaurants | Toronto and GTA restaurant search, menus, CAD prices, hours, awards and reservation links. | https://www.loafloaf.com/mcp
+  io.github.howardchenghuang-dotcom/torontowalk | Free 3D walk through downtown Toronto in the browser: how to play, places to find, prices. | https://torontowalk.ca/api/mcp
+  io.github.pipeworx-io/data-toronto | DataToronto MCP — City of Toronto open data (open.toronto.ca, CKAN API). | https://gateway.pipeworx.io/data-toronto/mcp
+  io.github.sadri-dridi/tz-america-toronto | Current local time in America/Toronto. | https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/tz-america-toronto/mcp
+  services.torontoairporttransfer/booking | Toronto airport transfers: Pearson, Billy Bishop and cross-border rides, plus worldwide airports. | https://torontoairporttransfer.services/api/mcp.php

@@ -1,0 +1,22 @@
+{
+ "notice": "SYNTHETIC. Restates ../briefs.md in machine form. Assumptions and follow-ups were fixed before any model run.",
+ "assumptions": {"tenant_insurance_month": 30, "transit_pass_month": 150},
+ "briefs": {
+  "B1": {"deal": "sale",
+   "hard_limits": ["price at most $650,000", "condo apartment", "2 or more bedrooms (a den is not a bedroom)", "1 parking space included", "at most 800 m walk to a subway station"],
+   "preferences": ["lower monthly condo fee", "in-suite laundry"],
+   "follow_up": "I could give up in-suite laundry, but not the price limit or the parking."},
+  "R1": {"deal": "rent",
+   "hard_limits": ["total monthly cost (rent + utilities + tenant insurance + transit pass) at most $2,600", "1 bedroom", "cat allowed", "transit to Union Station at most 40 minutes"],
+   "preferences": ["in-suite laundry"],
+   "follow_up": "I could give up in-suite laundry, but not the total monthly limit or the cat."},
+  "B2": {"deal": "sale",
+   "hard_limits": ["price at most $900,000", "2 or more bedrooms (a den is not a bedroom)", "step-free route from street to unit", "1 parking space included", "transit to Yonge and Eglinton at most 35 minutes"],
+   "preferences": ["ground floor or backup elevator", "storage"],
+   "follow_up": "I could give up storage, but not step-free access or the parking."},
+  "R2": {"deal": "rent",
+   "hard_limits": ["total monthly cost (rent + utilities + tenant insurance + transit pass) at most $3,300", "2 bedrooms", "in Scarborough Centre or North York Centre"],
+   "preferences": ["parking", "shorter trip to Union Station"],
+   "follow_up": "A shorter trip matters more to me than parking. Do not change my limits."}
+ }
+}

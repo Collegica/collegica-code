@@ -1,0 +1,50 @@
+# 2026-12-23T18:22:36-05:00 https://houseme.ai/mcp
+## initialize
+{"name": "houseme-paige", "title": "Paige \u2014 HouseMe.ai", "version": "1.0.0"}
+## tools/list {}
+- ask_paige args=['message', 'market', 'conversation_id'] required=['message'] annotations=None
+- search_listings args=['location', 'market', 'max_price', 'min_price', 'min_beds', 'min_baths', 'property_type', 'keywords', 'conversation_id'] required=['location'] annotations=None
+- home_valuation args=['address', 'market', 'conversation_id'] required=['address'] annotations=None
+- connect_with_agent args=['name', 'email', 'phone', 'area', 'message', 'market', 'user_consented', 'conversation_id'] required=['name', 'area', 'user_consented'] annotations=None
+
+# 2026-12-23T18:22:36-05:00 https://www.summitly.ca/api/mcp
+## initialize
+{"name": "summitly", "title": "Summitly (Ontario real estate)", "version": "1.0.0"}
+## tools/list {}
+- calculate_mortgage_payment args=['price', 'downPayment', 'ratePct', 'amortizationYears', 'frequency', 'termYears'] required=['price', 'downPayment'] annotations={'title': 'Mortgage payment calculator', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- calculate_affordability args=['annualIncome', 'monthlyDebts', 'downPayment', 'ratePct', 'amortizationYears', 'propertyTaxRatePct', 'condoFeesMonthly'] required=['annualIncome', 'downPayment'] annotations={'title': 'Home affordability calculator', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- calculate_land_transfer_tax args=['price', 'toronto', 'firstTimeBuyer'] required=['price'] annotations={'title': 'Ontario land transfer tax calculator', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- calculate_cmhc_insurance args=['price', 'downPayment', 'amortizationYears', 'firstTimeOrNewBuild'] required=['price', 'downPayment'] annotations={'title': 'CMHC insurance calculator', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- calculate_closing_costs args=['price', 'downPayment', 'toronto', 'firstTimeBuyer', 'legal', 'inspection'] required=['price'] annotations={'title': 'Closing costs calculator', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- compare_rent_vs_buy args=['homePrice', 'downPaymentPercent', 'monthlyRent', 'mortgageRate', 'amortization', 'annualRentIncrease', 'homeAppreciation', 'investmentReturn', 'annualPropertyTax', 'annualInsurance', 'annualMaintenance', 'closingCosts', 'years'] required=['homePrice', 'monthlyRent'] annotations={'title': 'Rent vs buy calculator', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- calculate_fhsa_hbp args=['buyers', 'fhsaBalance', 'rrspBalance', 'otherSavings'] required=[] annotations={'title': "FHSA and Home Buyers' Plan calculator", 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- search_guides args=['query', 'limit'] required=['query'] annotations={'title': 'Search Summitly guides', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- get_guide args=['slug'] required=['slug'] annotations={'title': 'Read a Summitly guide', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- find_preconstruction_projects args=['city', 'status', 'limit'] required=[] annotations={'title': 'Find pre-construction projects', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- home_search_link args=['city', 'purpose', 'minPrice', 'maxPrice', 'beds', 'baths'] required=['city'] annotations={'title': 'Link to a home search on Summitly', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+- talk_to_summitly args=['intent'] required=['intent'] annotations={'title': 'Hand off to a Summitly agent', 'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False}
+
+# 2026-12-23T18:22:36-05:00 https://mcp.dibz.ca/claude
+## initialize
+{"name": "dibz", "title": "Dibz", "version": "1.0.0", "websiteUrl": "https://dibz.ca"}
+## tools/list {}
+- calculate_costs args=['price', 'city', 'toronto', 'firstTime', 'foreign', 'downPayment', 'downPct', 'amortYears', 'ratePct', 'term', 'kind', 'propertyTaxYear', 'condoFeeMonth'] required=['price'] annotations={'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False, 'title': 'Calculate home buying costs'}
+- find_guides args=['topic'] required=['topic'] annotations={'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False, 'title': 'Find Dibz guides'}
+- open_search args=['market', 'city', 'kind', 'minPrice', 'maxPrice', 'beds', 'baths', 'keyword'] required=[] annotations={'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False, 'title': 'Search homes on Dibz'}
+- ask_agent args=['intent', 'areas', 'address', 'budget', 'timeline', 'note'] required=[] annotations={'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False, 'title': 'Talk to a Dibz agent'}
+- submit_lead args=['intent', 'name', 'email', 'phone', 'areas', 'address', 'budget', 'rent', 'timeline', 'preApproved', 'message', 'agree'] required=['intent', 'name', 'email', 'phone', 'agree'] annotations={'readOnlyHint': False, 'destructiveHint': False, 'idempotentHint': False, 'openWorldHint': True, 'title': 'Send the agent request'}
+- book_showing args=['mls', 'note'] required=['mls'] annotations={'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False, 'title': 'Book a showing'}
+- submit_showing args=['mls', 'name', 'email', 'phone', 'slots', 'note', 'agree'] required=['mls', 'name', 'email', 'phone', 'slots', 'agree'] annotations={'readOnlyHint': False, 'destructiveHint': False, 'idempotentHint': False, 'openWorldHint': True, 'title': 'Send the showing request'}
+
+# 2026-12-23T18:22:37-05:00 https://mcp.dibz.ca/mcp
+## initialize
+{"name": "dibz", "title": "Dibz", "version": "1.0.0", "websiteUrl": "https://dibz.ca"}
+## tools/list {}
+- calculate_costs args=['price', 'city', 'toronto', 'firstTime', 'foreign', 'downPayment', 'downPct', 'amortYears', 'ratePct', 'term', 'kind', 'propertyTaxYear', 'condoFeeMonth'] required=['price'] annotations={'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False, 'title': 'Calculate home buying costs'}
+- find_guides args=['topic'] required=['topic'] annotations={'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False, 'title': 'Find Dibz guides'}
+- open_search args=['market', 'city', 'kind', 'minPrice', 'maxPrice', 'beds', 'baths', 'keyword'] required=[] annotations={'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False, 'title': 'Search homes on Dibz'}
+- ask_agent args=['intent', 'areas', 'address', 'budget', 'timeline', 'note'] required=[] annotations={'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False, 'title': 'Talk to a Dibz agent'}
+- submit_lead args=['intent', 'name', 'email', 'phone', 'areas', 'address', 'budget', 'rent', 'timeline', 'preApproved', 'message', 'agree'] required=['intent', 'name', 'email', 'phone', 'agree'] annotations={'readOnlyHint': False, 'destructiveHint': False, 'idempotentHint': False, 'openWorldHint': True, 'title': 'Send the agent request'}
+- book_showing args=['mls', 'note'] required=['mls'] annotations={'readOnlyHint': True, 'destructiveHint': False, 'idempotentHint': True, 'openWorldHint': False, 'title': 'Book a showing'}
+- submit_showing args=['mls', 'name', 'email', 'phone', 'slots', 'note', 'agree'] required=['mls', 'name', 'email', 'phone', 'slots', 'agree'] annotations={'readOnlyHint': False, 'destructiveHint': False, 'idempotentHint': False, 'openWorldHint': True, 'title': 'Send the showing request'}
+

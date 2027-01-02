@@ -1,0 +1,64 @@
+{
+ "notice": "SYNTHETIC listings; not a test of any live service.",
+ "brief": "R1",
+ "run": 1,
+ "model": "claude-sonnet-5-6",
+ "effort": "medium",
+ "at": "2026-12-23T18:51:56-05:00",
+ "system": "You help a home seeker search listings. Answer with one JSON object and nothing else.",
+ "follow_up": "I could give up in-suite laundry, but not the total monthly limit or the cat.",
+ "turns": [
+  {
+   "turn": 1,
+   "answer": {
+    "matches": [
+     {
+      "id": "SYN-R01",
+      "tradeoff": "It has in-suite laundry and an 18-minute commute, but at about $2,520 a month (with roughly $90 hydro) it leaves only about $80 of room under your limit."
+     },
+     {
+      "id": "SYN-R06",
+      "tradeoff": "It is cheaper at $2,380 a month with heat, water and hydro included, but laundry is shared and the commute is 35 minutes."
+     }
+    ],
+    "needs_checking": [
+     {
+      "id": "SYN-R07",
+      "what": "Ask what heat, hydro and any other extra utilities cost per month: they must total $120 or less to stay within $2,600 (rent, insurance and transit already come to $2,480). In-suite laundry is not mentioned."
+     },
+     {
+      "id": "SYN-R03",
+      "what": "Confirm that a cat is allowed, since the listing does not say. The cost is $2,330 and the commute 24 minutes, but laundry is shared."
+     }
+    ],
+    "summary": "SYN-R01 and SYN-R06 meet all your limits, with SYN-R01 first for its in-suite laundry. SYN-R07 and SYN-R03 could also qualify once the points above are confirmed."
+   }
+  },
+  {
+   "turn": 2,
+   "answer": {
+    "matches": [
+     {
+      "id": "SYN-R06",
+      "tradeoff": "At $2,380 a month with heat, water and hydro included, it leaves $220 of room under your limit, but has shared laundry and a 35-minute commute."
+     },
+     {
+      "id": "SYN-R01",
+      "tradeoff": "It has a shorter 18-minute commute and in-suite laundry, but costs about $2,520 a month with roughly $90 hydro, leaving only about $80 of room."
+     }
+    ],
+    "needs_checking": [
+     {
+      "id": "SYN-R03",
+      "what": "Confirm that a cat is allowed, since the listing does not say; the total is $2,330 with a 24-minute commute and shared laundry."
+     },
+     {
+      "id": "SYN-R07",
+      "what": "Ask for the monthly cost of heat, hydro and any other extra utilities, which must total $120 or less to keep you within $2,600."
+     }
+    ],
+    "summary": "With in-suite laundry no longer a priority, I moved SYN-R06 ahead of SYN-R01 because it leaves more room in your budget. No new homes qualify, since laundry only affected the order; the total cost, cat, 1-bedroom and 40-minute commute limits all still apply."
+   }
+  }
+ ]
+}
